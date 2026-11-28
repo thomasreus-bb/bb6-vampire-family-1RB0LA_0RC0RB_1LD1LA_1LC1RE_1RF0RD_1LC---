@@ -311,3 +311,30 @@ context "gap 3 at the front with r ∈ {1, 3} ⇒ the next gap is 5" exactly; co
 **Next step.** Middle ground between exact neighbours and wildcards: special windows with coarse classes for
 normal neighbours (gaps 4 / 6 / ≥ 8 even, blocks 6 / 12 / other even), plus chain tokens; then verify the closed set
 with the exact symbolic step.
+
+## Part 6 (28 Nov 2026, evening): semi-manual invariant
+
+Idea: a short list of global conditions instead of a learned language; the machine only checks one Bell step
+for **all** front prefixes of a broad class (front ≥ 3, blocks ≥ 5, any gaps, any r, any N parity, prefixes
+extended only when the step reads further, up to 5 runs; heuristic oracle `cycb`). Tools: `local83b.py`,
+`local83c.py`.
+
+**Facts from the broad check (`local83b.py`, 435,000 prefixes, fronts ≥ 4, other blocks ≥ 6):**
+- no HALT in one Bell; the new front is never ≤ 2;
+- the new front is 3 or 4 **only** by the even-N rule (r = 1, N even: front 4 → 3, 5 → 4; afterwards N odd,
+  r' = 1);
+- new blocks ≤ 5 (not at the front) are always a 5 directly behind a gap 1;
+- gaps 1 are created from gaps 2, 3, 5 or 9 in the first two gaps (many contexts).
+
+**Candidate invariant and the counterexamples found so far** (`local83c.py`):
+
+| version | conditions | counterexample (one Bell) |
+|---|---|---|
+| 1 | N even ⇒ r = 1; front ≥ 4 (front 3 only with r = 1, N odd); non-front blocks ≥ 6 except a 5 behind a gap 1 | odd front, gap 1, 5, r = 1 → a 4 behind a gap 1; r = 2 with front 5 → N even with r = 2 |
+| 2 | + the 5 behind a gap 1 only at position 2 with even front and r ≠ 2; front 3, 4 ⇒ r = 1, N odd; front 5 ⇒ r = 1 | r = 2, odd front, gap 6 → N even with r' = 2 |
+| 3 | + r = 2 ⇒ front 6 | odd front with a gap ≡ 2 (mod 4) (or gap 4 with r = 1) → r' = 2 with front ≠ 6 |
+
+The counterexamples are inputs that probably never occur (e.g. odd fronts followed by a gap ≡ 2 mod 4), so the
+next condition has to describe which gaps can follow odd fronts. Each round of this refinement takes about
+10 minutes of computation; when no counterexample is left, the transitions are verified with the exact
+symbolic step and the conditions give the proof (HALT needs front 3 with r = 2 or front ≤ 2, excluded by I3).
