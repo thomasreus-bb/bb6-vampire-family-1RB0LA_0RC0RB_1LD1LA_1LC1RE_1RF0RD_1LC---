@@ -338,3 +338,42 @@ The counterexamples are inputs that probably never occur (e.g. odd fronts follow
 next condition has to describe which gaps can follow odd fronts. Each round of this refinement takes about
 10 minutes of computation; when no counterexample is left, the transitions are verified with the exact
 symbolic step and the conditions give the proof (HALT needs front 3 with r = 2 or front ≤ 2, excluded by I3).
+
+## Part 7 (29 Nov 2026): refinement rounds and a near-HALT path
+
+**Refinement rounds** (`local83d.py`, one Bell for all front prefixes up to 5 runs of the class allowed by the
+conditions, heuristic oracle `cycb`). Conditions after 11 rounds:
+
+| | condition |
+|---|---|
+| I2 | N even ⇒ r = 1 |
+| I3 | front ≥ 4; front 4 ⇒ r = 1 and N odd; front 5 ⇒ r = 1 and N even |
+| I4 | r = 2 ⇒ front 6 and the first gap is odd |
+| I5 | every odd block ≥ 7 is followed by a gap ≡ 1 (mod 4) |
+| I6 | a gap 1 at a position ≥ 3 has an odd block ≥ 7 in front of it and a block ≥ 7 behind it |
+| I7 | an even block is followed by an even gap, except front 6 with r = 2 |
+| I8 | a gap 1 directly behind the front with r ≠ 2 is followed by a block ≥ 7 |
+| I9 | odd blocks behind the front are ≥ 11 |
+| I1 | blocks behind the front are ≥ 6, except a 5 at position 2 behind a gap 1 (even front, r ≠ 2) |
+
+Remaining counterexamples (889 of 11,237 checked prefixes in round 11) come mainly from one realistic state.
+
+**The near-HALT path.** Exact steps (both residues of N):
+
+    front ≡ 0 (mod 4), 0^2, 6 2 6 2 6, 20 …   r = 1  →  r' = 2:  6 0^3 11 0^5 6 0^16 …   (gap-2 chain of length 2)
+    6 0^3 11 0^5 6 …                            r = 2  →  r' ∈ {1, 3}:  6 0^3 20 0^1 6 …
+    6 0^3 20 0^1 6 …                            r = 1  →  34 0^1 5 …        (a 5 behind a gap 1)
+                                                r = 3  →  6 0^4 26 0^1 5 …   (buried 26 1 5)
+
+So **a 5 behind a gap 1 can be produced from a chain `6 2 6 2 6`** (the coin model never produced it in 1.2 M
+Bells, but chains of length 2 do occur). What happens next depends on the gap in front of the block X before
+`0^1 5`:
+- gap 4 (as produced): all branches safe — P(HALT within 12 Bells) = 0 from `34 1 5 …`, `40 1 5 …`,
+  `6 4 26 1 5 …`, `6 3 20 1 6 …`, `6 3 11 5 6 …` (exact over all residue branches);
+- gap ≡ 2 (mod 4), e.g. `A 0^6 26 0^1 5`: **HALT with probability up to 1/8 within 10 Bells** (r = 1 makes the
+  gap 2, and the gap-2 rule then meets the gap 1).
+
+**Consequence.** The proof has to show an additional invariant: a block followed by `0^1 5` is always preceded by
+a gap ≡ 0 (mod 4) (r = 3 keeps the gap 4 in front of it, r = 1 merges it into the front). If such a gap could ever
+be ≡ 2 (mod 4), no. 83 would halt with probability 1 in the random model. This is the next condition to add and
+check.
