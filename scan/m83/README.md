@@ -466,3 +466,24 @@ followed by small gaps in any position) that the machine never produces.
 
 **Next step.** Use a narrower deep tail that matches the orbit (deep blocks 6 and 12, even gaps) and prove that it is
 preserved, so that the buried residues cannot form; or add the observed residue types to the base world.
+
+### Part 11: narrower tail model W
+
+**Orbit statistics of the deep tape** (`coindeep.py`, 240,000 coin-model states, positions ≥ 4):
+- blocks: 6 (≈ 90 %), 12 (≈ 10 %), even ≥ 14 (≈ 0.4 %), 11 (≈ 0.01 %); **never 8 or 10**;
+- gaps: always even behind an even block, and exactly 5 behind an 11.
+
+At position 2 (the first block behind the front) the same holds, plus a few odd blocks ≥ 13 (14 of 240,000).
+
+**World W:** the front as in E′; behind the front only the blocks 6, 12, even ≥ 14 and 11; gap 5 behind an 11, even
+gaps otherwise. The symbolic closure with tail W (`excsym3.py`) again finds no HALT, but it grows as before
+(55,147 states after 11 levels).
+
+**Residues:** the new excursion states mostly carry an **odd block ≥ 13 followed by a gap 1** at depth ≥ 4. Such a
+front configuration (for example `75 0^1 6`, which does occur in the orbit) is pushed deeper when an exit creates
+new blocks in front of it (exit-1 lemma: `F 0^2 b → 6 0^(b−3) 6 …`), and then it stays as a buried residue.
+So the residues are not only artefacts of the over-approximation: every front configuration can be buried. A
+closed description therefore needs the set of front configurations to be closed under "being buried and later
+eaten again". This is the same open problem as before, in a different form.
+
+Status: no HALT found in any exact symbolic computation; no closed invariant yet.
