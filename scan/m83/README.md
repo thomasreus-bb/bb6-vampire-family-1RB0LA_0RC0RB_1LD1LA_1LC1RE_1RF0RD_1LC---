@@ -433,3 +433,36 @@ P(HALT within 10 Bells) = 0, so the clusters are not dangerous in themselves; th
 (b) one lemma per exit type saying that the excursion returns to E′ without HALT. (b) cannot be done by blind
 enumeration; it needs symbolic excursion lemmas in the style of the chain lemma (the excursion of exit 1 with
 a general gap 2b−3 and a general E′ tail), or a coarser abstraction of the values in the front region.
+
+### Part 10: exact symbolic excursion lemmas and the symbolic closure
+
+`symbell.py` accepts symbolic run lengths (linear expressions in variables ≥ 0), so lemmas for whole families
+can be proved exactly by one symbolic run per residue class of N.
+
+**Exit-1 lemma (exact).** For F ≡ 0 (mod 4), F ≥ 8, b even ≥ 6, g ≡ 0 (mod 4), g ≥ 4, any c, both residues of N:
+
+    r = 1:  F 0^2 b 0^g c …   →   r' = 2:  6 0^(b−3) 6 0^(g−4) c …      (N' odd)
+
+(g ≡ 2 (mod 4) needs a split: g = 2 is the chain case.)
+
+**Loop lemma (exact).** For X = 12 + 6j (any j ≥ 0) and any tail:
+
+    r = 3:  6 0^4 X 0^1 11 …   →   r' ∈ {1, 3}:  6 0^4 (X+6) 0^1 11 …
+    r = 1:  6 0^4 X 0^1 11 …   →   r' ∈ {1, 3}:  (X+14) 0^1 11 …
+
+This explains the long excursions seen in the exact all-branch traces (`exc1.py`: from exit 1 with fronts 8, 12,
+40 and many b, g, c — no HALT, no read of the tail, but excursions of up to 12 Bells and more, mostly this loop).
+
+**Symbolic closure (`excsym2.py`).** Exact successors by `symbell` (with automatic case splits), abstract values
+(exact ≤ 12, residue classes mod 4 above), tail = an arbitrary E′ tail introduced lazily with generic classes, cut
+after the last non-E′ element. Result: no HALT and no error in about 40,000 exact transitions, but the set of
+excursion states grows without bound (31,357 → 84,342 seen states after 12 levels, still growing).
+
+**Why it grows.** The excursion states are mostly E′ fronts with a **buried residue** behind them: an odd block
+followed by a gap 1, or a block 6 followed by a gap ≡ 1 (mod 4). These residues stay until the front eats them,
+so they combine with every front state. They do not occur in the orbit (E′ holds for 99.8 % of the orbit
+states), so they come from the over-approximation: an arbitrary E′ tail allows configurations (odd blocks
+followed by small gaps in any position) that the machine never produces.
+
+**Next step.** Use a narrower deep tail that matches the orbit (deep blocks 6 and 12, even gaps) and prove that it is
+preserved, so that the buried residues cannot form; or add the observed residue types to the base world.
