@@ -405,3 +405,31 @@ The current version (rules relaxed accordingly) accepts all 240,000 orbit states
 
 Status: I10 is confirmed locally; the invariant as a whole is not yet closed. The open clusters concern the
 front region only (positions 0–2), where an exact finite case analysis with the symbolic step is feasible.
+
+### Part 9: front region — base world and excursions
+
+**Patching the front rules does not converge.** Relaxing the four front clusters of Part 8 (version f) raised
+the counterexamples from 285 to 583; every relaxation admits new front shapes. Exact all-branch HALT horizons
+(`front1.py`, `front2.py`) for the cluster states themselves (fronts 4–15 and large, r ∈ {1, 3}) give
+P(HALT within 10 Bells) = 0, so the clusters are not dangerous in themselves; the problem is only the description.
+
+**Change of approach: base world plus excursions.**
+- **Base world E′:** N odd, r ∈ {1, 3}; every block is even ≥ 6 or odd ≥ 11; a gap behind an odd block is
+  ≡ 1 (mod 4) and ≥ 5; all other gaps are even.
+- **Orbit:** 239,552 of 240,000 coin-model states (99.8 %) lie in E′ (`coinvalh.py`). The remaining states are
+  almost all r = 2 states `6 0^3 6 …` (single-Bell excursions).
+- **Local check of E′ (`local83h.py`, prefixes up to length 5):** E′ is closed except for **two exit types**:
+  1. *the gap-2 rule:* r = 1, front ≡ 0 (mod 4), gap 2, block b → r′ = 2, `6 0^(b−3) …`;
+  2. r = 3, `F 0^2 X 0^5 6 …` with X odd → `6 0^(F−2) X 0^1 6 …` (gap 1 behind an odd block).
+     This source shape (gap 2 directly in front of an odd block with r = 3) never occurs in the orbit.
+  In addition, 72 prefixes read deeper than length 5: gap-2 fronts followed by `6 2 6 2 …` chains, i.e. the
+  chain lemma of Part 4.
+  (The pure even world E without odd blocks is closed except for exit 1 alone, `local83g.py`.)
+- **Excursion closure (`exclh.py`):** exploring all abstract states outside E′ reachable from the exits until
+  they return to E′ explodes (2,462 → 15,480 → 99,868 states after three levels), because every exact small
+  value in the kept prefix multiplies the state count.
+
+**Consequence for the proof.** The proof splits into (a) closure of E′ (two exits, finite and local) and
+(b) one lemma per exit type saying that the excursion returns to E′ without HALT. (b) cannot be done by blind
+enumeration; it needs symbolic excursion lemmas in the style of the chain lemma (the excursion of exit 1 with
+a general gap 2b−3 and a general E′ tail), or a coarser abstraction of the values in the front region.
