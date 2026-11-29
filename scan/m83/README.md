@@ -377,3 +377,31 @@ Bells, but chains of length 2 do occur). What happens next depends on the gap in
 a gap ≡ 0 (mod 4) (r = 3 keeps the gap 4 in front of it, r = 1 merges it into the front). If such a gap could ever
 be ≡ 2 (mod 4), no. 83 would halt with probability 1 in the random model. This is the next condition to add and
 check.
+
+### Part 8: the tenth condition (I10) and an orbit filter
+
+**I10:** a block X at position ≥ 2 that is followed by `0^1 5` is preceded by a gap ≡ 0 (mod 4).
+(Special case: behind the front `6 0^3` with r ≠ 2 the block X is followed by `0^1 6`, X ≥ 12.)
+In addition, **I11**: a 5 behind a gap 1 is followed by an even gap.
+
+**Result of the local check (`local83e.py`, prefixes up to length 5, heuristic oracle):** among 285 remaining
+counterexample transitions there is **none of I10 type** — no step produces an even block followed by `0^1 5`
+with a gap ≢ 0 (mod 4) in front of it. I10 therefore holds as far as this check reaches.
+
+**Orbit filter (`coinval.py`).** New method step: every refined invariant is first tested against all states of
+the coin model (40 runs × 6,000 Bells = 240,000 states). This showed that earlier versions were wrong on
+real states:
+- `75 0^1 6 …` with r = 3 occurs (odd front, gap 1, block 6) — the old I8 required a block ≥ 8;
+- `11 0^22 6 …` with r = 1, N even occurs (odd front with even gap, produced by the even-N rule);
+- `6 0^3 6 0^11 …` and `6 0^3 6 0^3 …` with r = 3 occur;
+- `54 0^2 11 0^5 6 …` occurs (even front, gap 2, odd block) and leads via `75 1 6` → `80 1 5` → front 4.
+The current version (rules relaxed accordingly) accepts all 240,000 orbit states.
+
+**Remaining counterexamples (285 transitions)** all sit directly behind the front; the main clusters:
+- `6 3 X 5 8` (r = 2) → `6 3 Y 1 8`: the front-(6,3) rule only allows `0^1 6`; probably harmless (allow even ≥ 6);
+- `even 2 11 5 11` (r = 1) → `odd 1 11`: odd front, gap 1, odd block — not yet covered;
+- `odd 1 8` → `12 1 7`: produces a 7 behind a gap 1 (I9); needs to be checked whether `odd 1 8` is reachable at all;
+- `even 2 odd 5 6` (r = 3) → `6 g odd 1 6`: an odd block followed by a gap 1 and a 6 (I6).
+
+Status: I10 is confirmed locally; the invariant as a whole is not yet closed. The open clusters concern the
+front region only (positions 0–2), where an exact finite case analysis with the symbolic step is feasible.
