@@ -276,54 +276,77 @@ Machines among the candidates whose tables differ in only one or two transitions
 | groups 100 / 111 (not candidates; Holdout Guide #274, #518, #318, #322) | #274 `1RB0RE_1LC0RA_0LD1LB_1LA1LF_0LB0RD_0LB---`<br>#518 `1RB0LD_0RC1RA_1RD1RF_1LA0LE_0RA0LC_0RA---`<br>#318 `1RB---_0RC1RA_1RD1RF_1LE0LF_1RB0LD_0RE0LC`<br>#322 `1RB1RF_1LC0LF_1RD0LB_0RA1RE_1RD---_0RC0LA` | all four are the halt-free 5-state machine M5 = `1RB0LD_0RC1RA_1RD1RE_1LA0LE_0RA0LC` with one state split into two copies that differ only in the halt transition (checked with `groups607/split5.py`, 25 Nov 2026; hint from Discord) | Group 100 = M5 with state E split; the halting copy is entered only by M5's transition C1 and halts on reading 1: #518 runs M5 from A, #274 runs M5 from D (mirrored). Group 111 = M5 with state A split; the halting copy is entered only by B1 and halts on reading 1: #318 runs M5 from A, #322 runs M5 from C. So **#318 and #518 follow the same orbit (M5 from A)** with different halting conditions ("C1, then 1 in E" or "B1, then 1 in A"). None of the four has a proof yet (busycoq PRs up to #112, DeepMind: none; `Eqv_v2.v` only reduces other machines to #274, #318, #322). |
 | 84 / 101 | [84](#84), [101](#101) | 2 transitions (D0, E0) | not compared, not needed: both are proved to halt in the open busycoq PR 47 (Dahoas) |
 
-## DeepMind cryptids repository (23 Nov 2026)
+## DeepMind cryptids repository (23 Nov 2026, updated 30 Nov 2026)
 
-The repository [google-deepmind/cryptids](https://github.com/google-deepmind/cryptids/tree/main/BusyBeaver/BB6) (Lean 4, kernel-verified) contains 302 BB(6) machines: closed Collatz-like maps (`HasCollatzReduction`, `IsValidAcceleration`), stack/odometer/transducer reductions (folder `Accelerations`), resolved `Halt` and `NonHalt` machines, `Hardness.lean` and `Equivalences.lean`. Matched with our chapters (also up to renaming and mirroring): **40 candidates**, all with the same table as in the list. None of them is in the folders `Halt` or `NonHalt`, so DeepMind decides none of our open candidates. Most useful are the exact high-level maps: they give fast simulators. Colour = our marking at the time of the check.
+The repository [google-deepmind/cryptids](https://github.com/google-deepmind/cryptids/tree/main/BusyBeaver/BB6) (Lean 4, kernel-verified) contains 302 BB(6) machines: closed Collatz-like maps (`HasCollatzReduction`, `IsValidAcceleration`), stack/odometer/transducer reductions (folder `Accelerations`), resolved `Halt` and `NonHalt` machines, `Hardness.lean` and `Equivalences.lean`. Matched with our chapters (also up to renaming and mirroring): **63 candidates** (status of the repository: 28 Nov 2026), all with the same table as in the list. 8 of them are proved nonhalting in Lean (folder `NonHalt`) and 3 halting (folder `Halt`); all 11 were already decided and marked green with us. DeepMind decides none of our open candidates. Most useful are the exact high-level maps: they give fast simulators. Colour = our marking on 30 Nov 2026; the folder links to the Lean file. The folder `Accelerations` was reorganised into the subfolders `FixedArityReduction`, `StackReduction`, `OdometerReduction`, `TransducerReduction` and `SegmentedReduction`.
 
 | no. | colour | folder | what DeepMind has |
 |---|---|---|---|
-| [9](#9) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [13](#13) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [14](#14) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [15](#15) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [16](#16) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [24](#24) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [28](#28) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [30](#30) | red | Accelerations | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [33](#33) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [34](#34) | red | BB6 | closed map with equations; in `Hardness.lean` |
-| [35](#35) | red | Accelerations | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [40](#40) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [41](#41) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [46](#46) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [50](#50) | red | BB6 | closed map with equations; in `Hardness.lean` |
-| [51](#51) | red | Accelerations | stack reduction; confirms: same table as no. 61, restarted from state D (mirrored) |
-| [54](#54) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [55](#55) | red | BB6 | closed map with equations; in `Hardness.lean` |
-| [56](#56) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [57](#57) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [58](#58) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [59](#59) | red | BB6 | Antihydra |
-| [60](#60) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [61](#61) | red | Accelerations | stack reduction (`HasStackReduction`), the base machine of 51, 71, 93 |
-| [62](#62) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [63](#63) | red | BB6 | closed map with equations (chapter 63) |
-| [64](#64) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [65](#65) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [66](#66) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [67](#67) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [68](#68) | red | BB6 | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
-| [69](#69) | red | BB6 | formal statement `IsCryptid` (the wiki rules, chapter 69) |
-| [71](#71) | red | Accelerations | stack reduction; same table as no. 61 restarted from state C |
-| [87](#87) | red | BB6 | **complete closed map** (configurations R₁, R₂, Q, S₄, S₆ and a scan transducer Φ); with it the real orbit and its fate are computed in chapter 87 |
-| [90](#90) | – | Accelerations | odometer acceleration E(a, L, d, R) with explicit drain/bounce rules and HALT condition (d odd at the boundary); fast simulator built (`scan/m90/`), probably nonhalting |
-| [93](#93) | red | Accelerations | stack reduction; same table as no. 61 restarted from state E |
-| [98](#98) | red | BB6 | closed map with equations (the wiki rules of Marco Dos Santos, chapter 98) |
-| [100](#100) | – | BB6 | Collatz reduction (closed pattern set); wiki page User:RobinCodes/Next_Steps |
-| [104](#104) | – | Accelerations | odometer acceleration E(d, R) with explicit rules Σ, Ω; HALT if R is empty and d odd; fast simulator built (`scan/m104/`), probably nonhalting |
-| [112](#112) | red | Accelerations | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [1](#1) | green | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RF_1LCHHH_1RD0LC_0RE0RD_1LF1LC_1LE1RA.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT) |
+| [2](#2) | green | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RBHHH_1LC0RB_0LD0LC_1RE1RB_1RD1LF_1LA0LE.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT) |
+| [3](#3) | green | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0LA_0RC0RB_1LD1LA_1LC1RE_1RF0RD_1LCHHH.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT) |
+| [4](#4) | green | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RE_1RCHHH_0RD0RC_1LE1LF_1LD1RA_1RC0LF.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT) |
+| [5](#5) | green | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0LA_0RC0RB_1LD1LA_1LC1RE_1RF0RD_1LAHHH.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT) |
+| [6](#6) | green | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RBHHH_0RC0RB_1LD1LE_1LC1RF_1RB0LE_1RA0RD.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT) |
+| [7](#7) | green | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RF_1LCHHH_1LF1LD_1RE0LD_0RC0RE_1LC1RA.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT) |
+| [9](#9) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0RB_1LB0LC_1RD1LC_1RE0RA_0RF1RA_HHH1LB.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [13](#13) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0RF_1RC1RF_1LD0LE_HHH1LC_1RA1LE_1LC1RB.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [14](#14) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0LF_1LC1RA_0RE0RD_HHH1LE_1LF1RC_1LC1LA.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [15](#15) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0RB_1LC1RE_1LF0LD_1RA1LD_1RC1RB_HHH1LC.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [16](#16) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LF_1RC1RF_0LD1RE_HHH1LC_0RB1RE_1LA0LE.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [17](#17) | green | [`NonHalt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0RC_1RCHHH_1LD1RE_1LE0LD_1RA0LF_0RC0RB.lean) | **`IsNotHalt` proved in Lean** (nonhalting) |
+| [23](#23) | green | [`NonHalt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LD_0RC1RD_1LA1RA_1LE0LE_1RF0LA_0RAHHH.lean) | **`IsNotHalt` proved in Lean** (nonhalting) |
+| [24](#24) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0LD_1LC0RA_1RA1LB_1LA1LE_1RF0LC_HHH0RE.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [28](#28) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LE_1LC0RA_0RF0LD_1LE1LA_1RC0LB_HHH1RC.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [30](#30) | red | [`Accelerations/StackReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/StackReduction/M_1RB0LE_1LB1RC_0RF0RD_1RE0LA_1LA1RE_HHH0RB.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [33](#33) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LA_1LC0RE_1LF1LD_0RB0LA_1RC1RE_HHH0LD.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [34](#34) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RC_1LC1LC_1RE0LD_1LB1RF_HHH1RA_0RD1RD.lean) | closed map with equations; in `Hardness.lean` |
+| [35](#35) | red | [`Accelerations/StackReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/StackReduction/M_1RBHHH_0RC0LD_1LB1RC_0LE0LF_1RD1LE_1RF1RA.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [40](#40) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0RD_0RC1RE_1RD0LA_1LE1LC_1RF0LD_HHH0RA.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [41](#41) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LD_1RC0RA_1LA1RE_0LA0LB_0RB1RF_HHH1RD.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [45](#45) | green | [`NonHalt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LD_1LC0RD_1LA0LC_1RE0LB_1RB1RF_0LDHHH.lean) | **`IsNotHalt` proved in Lean** (nonhalting) |
+| [46](#46) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RBHHH_1RC1LE_0RD0RF_0RE0LA_1LF0LB_1LA1LD.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [47](#47) | green | [`NonHalt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LF_1LC0LD_1RD1LB_HHH1RE_0RA1RE_1LA0LE.lean) | **`IsNotHalt` proved in Lean** (nonhalting) |
+| [50](#50) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RB_1LC0RE_HHH1LD_0RA1LB_1RA1LF_0LE1LE.lean) | closed map with equations; in `Hardness.lean` |
+| [51](#51) | red | [`Accelerations/StackReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/StackReduction/M_1RB0RE_1LC0RA_1LA1LD_1LC1LF_0LC0LB_1LEHHH.lean) | stack reduction; confirms: same table as no. 61, restarted from state D (mirrored) |
+| [54](#54) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RF_1LCHHH_1LE1RD_1RA0RC_0LF0LA_0LD0RB.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [55](#55) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LF_0RC1RD_1LA1LD_1LE0RA_HHH1LC_0LA1LA.lean) | closed map with equations; in `Hardness.lean` |
+| [56](#56) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LE_1LB1LC_1RD0LE_HHH0RB_1RF1LA_0RA0RD.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [57](#57) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RC_1LC1LE_1RA1RD_0RF0RE_1LA0LB_HHH1RA.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [58](#58) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0LD_1RC1RF_1LA0RA_0LA0LE_1LD1LA_0RBHHH.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [59](#59) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RA_0LC1LE_1LD1LC_1LA0LB_1LF1RE_HHH0RA.lean) | Antihydra |
+| [60](#60) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RA_0RC1RC_1LD0LF_0LE1LE_1RA0LB_HHH0LC.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [61](#61) | red | [`Accelerations/StackReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/StackReduction/M_1RBHHH_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA.lean) | stack reduction (`HasStackReduction`), the base machine of 51, 71, 93 |
+| [62](#62) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0LD_1RC1RA_1LD0RB_1LE1LA_1RF0RC_HHH1RE.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [63](#63) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0LC_1LC0RD_1LF1LA_1LB1RE_1RB1LE_HHH0LE.lean) | closed map with equations (chapter 63) |
+| [64](#64) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0RE_1LC1LD_0RA0LD_1LB0LA_1RF1RA_HHH1LB.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [65](#65) | green | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RE_1LC1LD_HHH1LA_1LB1LE_0RF0RA_1LD1RF.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [66](#66) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0LC_0LC0RF_1RD1LC_0RA1LE_HHH0LD_1LF1LA.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [67](#67) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LD_1RC1RE_0LA1LB_0LD1LC_1RF0RA_HHH0RC.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [68](#68) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB0LB_1LC0RE_1LA1LD_0LCHHH_0RB0RF_1RE1RB.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [69](#69) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LE_0LC0LB_1RD1LC_1RD1RA_1RF0LA_HHH1RE.lean) | formal statement `IsCryptid` (the wiki rules, chapter 69) |
+| [71](#71) | red | [`Accelerations/StackReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/StackReduction/M_1RB1RD_1LC0LE_1RA0LB_1RA1RF_0RA0RC_1REHHH.lean) | stack reduction; same table as no. 61 restarted from state C |
+| [74](#74) | green | [`NonHalt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0RD_1RC0LF_1LA0LB_HHH1RE_1LB1RA_0LC0RA.lean) | **`IsNotHalt` proved in Lean** (nonhalting) |
+| [77](#77) | green | [`NonHalt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LF_1LC0LA_1RA0RD_HHH1RE_1LA1RC_0LB0RC.lean) | **`IsNotHalt` proved in Lean** (nonhalting) |
+| [80](#80) | red | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB1RA_1LC0RB_1LE0LD_0LB1LD_0RA0LF_HHH0RE.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid |
+| [84](#84) | green | [`Halt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Halt/M_1RB0LC_1LC0RE_1RF1LD_1LA0LB_1RD1RA_1LBHHH.lean) | **`IsHalt` proved in Lean** (halting) |
+| [87](#87) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LC_1RC0RF_1RD0LB_1RE0LD_1LFHHH_0RA1LA.lean) | **complete closed map** (configurations R₁, R₂, Q, S₄, S₆ and a scan transducer Φ); with it the real orbit and its fate are computed in chapter 87 |
+| [90](#90) | red | [`Accelerations/OdometerReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/OdometerReduction/M_1RB1LB_1LC1LA_1RD0LB_1RA1RE_1RF0RD_HHH1RD.lean) | odometer acceleration E(a, L, d, R) with explicit drain/bounce rules and HALT condition (d odd at the boundary); fast simulator built (`scan/m90/`), probably nonhalting |
+| [91](#91) | red | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0LA_1RC0RE_0LD0RF_1LA1LD_0RA1RE_HHH0LC.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid |
+| [93](#93) | red | [`Accelerations/StackReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/StackReduction/M_1RB0LC_1RC1RE_1LA0LD_0RB0RA_1RB1RF_1RDHHH.lean) | stack reduction; same table as no. 61 restarted from state E |
+| [95](#95) | green | [`NonHalt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LE_1RCHHH_1RD1RE_1LA0RF_0RC0LA_0LC0RB.lean) | **`IsNotHalt` proved in Lean** (nonhalting) |
+| [98](#98) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1LA_1LC0RE_1LF1LD_1RE0LC_1LB1RA_HHH0LA.lean) | closed map with equations (the wiki rules of Marco Dos Santos, chapter 98) |
+| [100](#100) | red | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RD_1LC0RD_1RF1RB_1LE0RA_0LB0LE_HHH0RC.lean) | Collatz reduction (closed pattern set); wiki page User:RobinCodes/Next_Steps |
+| [101](#101) | green | [`Halt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Halt/M_1RB1RC_1LC0LF_1RF0LD_0RE1LB_1RCHHH_1LD0RA.lean) | **`IsHalt` proved in Lean** (halting) |
+| [102](#102) | green | [`NonHalt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB1RA_0LC0RA_1RC1LD_0LB1LE_1LF0RC_HHH0LD.lean) | **`IsNotHalt` proved in Lean** (nonhalting) |
+| [104](#104) | red | [`Accelerations/OdometerReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/OdometerReduction/M_1RB1RE_1LC1LB_1LE0LD_1LE1LC_0RF1RA_HHH1RA.lean) | odometer acceleration E(d, R) with explicit rules Σ, Ω; HALT if R is empty and d odd; fast simulator built (`scan/m104/`), probably nonhalting |
+| [108](#108) | red | [`Accelerations/SegmentedReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_HHH0LB.lean) | closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid |
+| [109](#109) | green | [`Halt`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Halt/M_1RB1LE_0LC1RE_HHH1LD_0RD1LA_0RF1RF_1RA0LB.lean) | **`IsHalt` proved in Lean** (halting) |
+| [112](#112) | red | [`Accelerations/StackReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/StackReduction/M_1RB1LD_1RC0LE_1LA1RE_0LF1LA_1RB0RB_HHH0LB.lean) | Collatz reduction / acceleration (closed pattern set, kernel-verified) |
+| [114](#114) | – | [`Accelerations/FixedArityReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RF_1LC1LB_1RD1LD_1RE0RA_HHH0LB_0LF0RC.lean) | closed pattern set with Collatz reduction (`IsClosedPatternSet`, `HasCollatzReduction`) and a compact **`IsCryptid`** certificate (6 patterns) |
+| [137](#137) | – | [`Accelerations/OdometerReduction`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/OdometerReduction/M_1RB1RE_1LC0RC_1RA1LD_1RB0LA_0LC1RF_HHH1RD.lean) | odometer acceleration B(L, E, c) (two stacks and a counter) with a drain operator Δ; HALT exactly in the branch E = [e₀], c = 1; contracted high-level map B_HL(E, c) |
 
-The decided vampires 1–7 are in the folder `Accelerations` (TM1, TM1-F, TM2, TM2', TM2a, TM2b, TM2b'). No. 70 and no. 86 are not in the repository.
+The vampires 1–7 are in `Accelerations/SegmentedReduction` (TM1, TM1-F, TM2, TM2', TM2a, TM2b, TM2b'), as potential cryptids; the HALT found by our simulation is not mentioned there. Nos. 70 and 86 are not in the repository. Of the new candidates 114–187, only nos. 114 and 137 are in the repository (check of 30 Nov 2026).
 
 ## The vampire method: when does it apply?
 
@@ -621,6 +644,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0RF_1LCHHH_1RD0LC_0RE0RD_1LF1LC_1LE1RA.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RF_1LCHHH_1RD0LC_0RE0RD_1LF1LC_1LE1RA.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT).
 - **Same table as nos. [2](#2), [5](#5), other start state (13 Nov 2026).** No. 1 is no. 2 (mirrored) started in state F; no. 5 started in state E. Vampire family, three different orbits (see the main README). Overview: *Related machines among the candidates* at the top.
 
 - scan: 12 levels, 12 phases, mean factor 1.55 (sd 0.04); level starts: 18 31 51 81 126 193 294 445 672 1012 1521 2286
@@ -636,6 +660,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RBHHH_1LC0RB_0LD0LC_1RE1RB_1RD1LF_1LA0LE.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RBHHH_1LC0RB_0LD0LC_1RE1RB_1RD1LF_1LA0LE.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT).
 - **Same table as nos. [1](#1), [5](#5), other start state (13 Nov 2026).** No. 2 is no. 1 (mirrored) started in state B; no. 5 (mirrored) started in state F. Vampire family, three different orbits (see the main README). Overview: *Related machines among the candidates* at the top.
 
 - scan: 12 levels, 12 phases, mean factor 1.56 (sd 0.05); level starts: 15 27 45 72 112 171 261 396 600 906 1365 2052
@@ -651,6 +676,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LA_0RC0RB_1LD1LA_1LC1RE_1RF0RD_1LCHHH.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0LA_0RC0RB_1LD1LA_1LC1RE_1RF0RD_1LCHHH.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT).
 - **Same table as no. [7](#7), other start state (13 Nov 2026).** No. 3 is no. 7 started in state D. Vampire family, orbits O2 and O4. Overview: *Related machines among the candidates* at the top.
 
 - scan: 12 levels, 12 phases, mean factor 1.57 (sd 0.06); level starts: 16 29 49 79 124 191 292 443 670 1010 1519 2284
@@ -666,6 +692,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0RE_1RCHHH_0RD0RC_1LE1LF_1LD1RA_1RC0LF.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RE_1RCHHH_0RD0RC_1LE1LF_1LD1RA_1RC0LF.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT).
 - **Same table as no. [6](#6), other start state (13 Nov 2026).** No. 4 is no. 6 started in state F. Vampire family, orbits O2 and O4. Overview: *Related machines among the candidates* at the top.
 
 - scan: 12 levels, 12 phases, mean factor 1.57 (sd 0.06); level starts: 16 29 49 79 124 191 292 443 670 1010 1519 2284
@@ -681,6 +708,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LA_0RC0RB_1LD1LA_1LC1RE_1RF0RD_1LAHHH.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0LA_0RC0RB_1LD1LA_1LC1RE_1RF0RD_1LAHHH.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT).
 - **Same table as nos. [1](#1), [2](#2), other start state (13 Nov 2026).** No. 5 is no. 1 started in state C; no. 2 (mirrored) started in state B. Vampire family, three different orbits (see the main README). Overview: *Related machines among the candidates* at the top.
 
 - scan: 13 levels, 13 phases, mean factor 1.56 (sd 0.06); level starts: 13 24 40 63 99 153 234 355 537 810 1221 1836 2758
@@ -696,6 +724,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RBHHH_0RC0RB_1LD1LE_1LC1RF_1RB0LE_1RA0RD.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RBHHH_0RC0RB_1LD1LE_1LC1RF_1RB0LE_1RA0RD.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT).
 - **Same table as no. [4](#4), other start state (13 Nov 2026).** No. 6 is no. 4 started in state B. Vampire family, orbits O2 and O4. Overview: *Related machines among the candidates* at the top.
 
 - scan: 12 levels, 12 phases, mean factor 1.58 (sd 0.07); level starts: 16 31 52 83 130 200 304 461 697 1052 1582 2378
@@ -711,6 +740,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0RF_1LCHHH_1LF1LD_1RE0LD_0RC0RE_1LC1RA.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RF_1LCHHH_1LF1LD_1RE0LD_0RC0RE_1LC1RA.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid (our simulation: HALT).
 - **Same table as no. [3](#3), other start state (13 Nov 2026).** No. 7 is no. 3 started in state E. Vampire family, orbits O2 and O4. Overview: *Related machines among the candidates* at the top.
 
 - scan: 12 levels, 12 phases, mean factor 1.58 (sd 0.07); level starts: 16 31 52 83 130 200 304 461 697 1052 1582 2378
@@ -1065,6 +1095,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0RC_1RCHHH_1LD1RE_1LE0LD_1RA0LF_0RC0RB.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0RC_1RCHHH_1LD1RE_1LE0LD_1RA0LF_0RC0RB.lean) — **`IsNotHalt` proved in Lean** (nonhalting).
 - scan: 17 levels, 149 phases, mean factor 1.29 (sd 0.12); level starts: 23 33 39 55 59 75 111 137 163 183 215 279 359 459
 - level analysis: Bell type `LE` with left part `01`, 17 levels; n: 7 11 21 41 57 77 165 233 297 377 477 1137 1427 2141 4243 6365; ratios: 1.351 2.143 1.412 1.275 1.269 1.265 2.384 1.255 1.500 1.982 1.500; 3 different tails
 - verdict: 3 different tails, but the growth ratio varies
@@ -1197,6 +1228,7 @@ Discord, 22 Dec 2025:
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LD_0RC1RD_1LA1RA_1LE0LE_1RF0LA_0RAHHH.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LD_0RC1RD_1LA1RA_1LE0LE_1RF0LA_0RAHHH.lean) — **`IsNotHalt` proved in Lean** (nonhalting).
 - **busycoq (26 Nov 2026):** the Rocq proof of this machine was part of PR [#44](https://github.com/ccz181078/busycoq/pull/44), but was removed again before the merge (commit "Remove the proof of …", 5 Nov 2026: "Its file was mostly data (an automaton with 11,253 states)"). PR #44 was merged with the other three proofs only, so there is **no proof of no. 23 in busycoq** at present; the decision rested on the proof announced on Discord.
 - **DeepMind (27 Nov 2026):** formal Lean proof of nonhalting in google-deepmind/cryptids, [PR #37](https://github.com/google-deepmind/cryptids/pull/37) (merged 26 Nov 2026), file `BusyBeaver/BB6/NonHalt/M_1RB0LD_0RC1RD_1LA1RA_1LE0LE_1RF0LA_0RAHHH.lean` (`IsNotHalt`). This is the first formal proof of no. 23.
 - **Status:** **decided (never halts), 3 Nov 2026** ([Discord](https://discord.com/channels/960643023006490684/1239205785913790465/1567184717650862173))
@@ -2149,6 +2181,7 @@ None of them halts. The run was followed through 91 macro events, up to tape wid
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LD_1LC0RD_1LA0LC_1RE0LB_1RB1RF_0LDHHH.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LD_1LC0RD_1LA0LC_1RE0LB_1RB1RF_0LDHHH.lean) — **`IsNotHalt` proved in Lean** (nonhalting).
 - **Never halts**: open [PR 78](https://github.com/ccz181078/busycoq/pull/78) by Dahoas (17 Nov 2026), proof of nonhalting; holdout #104. Together with [52](#52) (same table, other start), both machines are covered by open PRs.
 
 - **Same table as no. [52](#52), other start state (13 Nov 2026).** No. 45 is no. 52 started in state E. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
@@ -2187,6 +2220,7 @@ None of them halts. The run was followed through 91 macro events, up to tape wid
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LF_1LC0LD_1RD1LB_HHH1RE_0RA1RE_1LA0LE.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LF_1LC0LD_1RD1LB_HHH1RE_0RA1RE_1LA0LE.lean) — **`IsNotHalt` proved in Lean** (nonhalting).
 - **Proof in an open PR (13 Nov 2026):** [Nonhalt of 1RB0LF_1LC0LD_1RD1LB_---1RE_0RA1RE_1LA0LE and 1RB0RE_1LC0RA_1RF0RD_---1LE_0LB1LE_1LE1RC by Dahoas · Pull Request #67 · ccz181078/busycoq](https://github.com/ccz181078/busycoq/pull/67). Opened 12 Nov 2026, not merged yet. File `verify/M_1RB0LF_1LC0LD_1RD1LB_HHH1RE_0RA1RE_1LA0LE.v` with `Lemma nonhalt : ~ halts tm c0`: a symbolic macro machine with binary parameters, exponential accelerators and a power-tower invariant (`SubTowerInv`), translated from Lean 4 with AI help. Checked by the author with Coq 8.20.1 and `coqchk` (closed under the global context).
 
 - scan: 10 levels, 38 phases, mean factor 1.47 (sd 0.26); level starts: 16 18 21 51 108 119 176 249 330 499
@@ -2896,6 +2930,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 <details><summary>show / hide</summary>
 
 - Wiki: [1RB0RD 1RC0LF 1LA0LB ---1RE 1LB1RA 0LC0RA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0RD_1RC0LF_1LA0LB_---1RE_1LB1RA_0LC0RA)
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0RD_1RC0LF_1LA0LB_HHH1RE_1LB1RA_0LC0RA.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0RD_1RC0LF_1LA0LB_HHH1RE_1LB1RA_0LC0RA.lean) — **`IsNotHalt` proved in Lean** (nonhalting).
 - **Never halts**: open [PR 70](https://github.com/ccz181078/busycoq/pull/70) by Zohu (16 Nov 2026), proof of nonhalting with an opaque-block certificate; holdout #42. Together with [77](#77) (same table, other start), both machines are covered by open PRs.
 
 - **Same table as no. [77](#77), other start state (13 Nov 2026).** No. 74 is no. 77 started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
@@ -2941,6 +2976,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 <details><summary>show / hide</summary>
 
 - Wiki: [1RB0LF 1LC0LA 1RA0RD ---1RE 1LA1RC 0LB0RC - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LF_1LC0LA_1RA0RD_---1RE_1LA1RC_0LB0RC)
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LF_1LC0LA_1RA0RD_HHH1RE_1LA1RC_0LB0RC.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LF_1LC0LA_1RA0RD_HHH1RE_1LA1RC_0LB0RC.lean) — **`IsNotHalt` proved in Lean** (nonhalting).
 - **Never halts**: open [PR 69](https://github.com/ccz181078/busycoq/pull/69) by Zohu (16 Nov 2026), proof of nonhalting with an opaque-block certificate; holdout #140. Together with [74](#74) (same table, other start), both machines are covered by open PRs.
 
 - **Same table as no. [74](#74), other start state (13 Nov 2026).** No. 77 is no. 74 started in state B. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
@@ -2991,6 +3027,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB1RA_1LC0RB_1LE0LD_0LB1LD_0RA0LF_HHH0RE.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB1RA_1LC0RB_1LE0LD_0LB1LD_0RA0LF_HHH0RE.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid.
 - **Same table as nos. [91](#91), [108](#108), other start state (13 Nov 2026).** No. 80 is no. 91 (mirrored) started in state D; no. 108 (mirrored) started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 - BB6 sheet: row 1090, Bell-like
@@ -3058,6 +3095,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LC_1LC0RE_1RF1LD_1LA0LB_1RD1RA_1LBHHH.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Halt/M_1RB0LC_1LC0RE_1RF1LD_1LA0LB_1RD1RA_1LBHHH.lean) — **`IsHalt` proved in Lean** (halting).
 - **busycoq (26 Nov 2026):** HALT proved in the open PR [#47](https://github.com/ccz181078/busycoq/pull/47) (Dahoas, "symbolic-token sibling holdouts #230 and #563", together with no. 101).
 - BB6 sheet: row 1094, Bell-like
 - diagram: 1,555,978 steps, tape width 1001 cells
@@ -3236,6 +3274,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LA_1RC0RE_0LD0RF_1LA1LD_0RA1RE_HHH0LC.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0LA_1RC0RE_0LD0RF_1LA1LD_0RA1RE_HHH0LC.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid.
 - **Same table as nos. [80](#80), [108](#108), other start state (13 Nov 2026).** No. 91 is no. 80 (mirrored) started in state B; no. 108 started in state D. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 - BB6 sheet: row 1110, Bell-like
@@ -3297,6 +3336,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 <details><summary>show / hide</summary>
 
 - Wiki: [1RB0LE 1RC--- 1RD1RE 1LA0RF 0RC0LA 0LC0RB - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LE_1RC---_1RD1RE_1LA0RF_0RC0LA_0LC0RB)
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0LE_1RCHHH_1RD1RE_1LA0RF_0RC0LA_0LC0RB.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB0LE_1RCHHH_1RD1RE_1LA0RF_0RC0LA_0LC0RB.lean) — **`IsNotHalt` proved in Lean** (nonhalting).
 - **Status:** **decided (never halts), 3 Nov 2026** ([Discord](https://discord.com/channels/960643023006490684/1239205785913790465/1567184717650862173))
 - **From the Rocq proof:** `1RB0LE_1RC---_1RD1RE_1LA0RF_0RC0LA_0LC0RB`. No custom checker: only `ES_v3` and `Individual62`. The machine has no chaotic tail. At its left records the tape is a few periodic blocks with counts plus a short fixed end word, so it runs as a register machine on eight tape forms. Every rule is linear in the counts, for example N1(a, b, d) -> N1(a+3, b+12, d-2); the only case splits are small d, parity of the counts, and z = 1..5 at the end of a conversion. An inductive invariant of linear inequalities keeps every rule applicable, and no rule halts. The main theorem is `progress_nonhalt` on that invariant, with 34 one-line rules (`es'`, or a local `esr` for more than three counts). Before Rocq: the register machine equals the plain machine's tapes cell by cell on all 4,534 records from step 50,497 to 5.1e9.
 
@@ -3440,6 +3480,7 @@ Checks:
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB1RC_1LC0LF_1RF0LD_0RE1LB_1RCHHH_1LD0RA.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Halt/M_1RB1RC_1LC0LF_1RF0LD_0RE1LB_1RCHHH_1LD0RA.lean) — **`IsHalt` proved in Lean** (halting).
 - **busycoq (26 Nov 2026):** HALT proved in the open PR [#47](https://github.com/ccz181078/busycoq/pull/47) (Dahoas, "symbolic-token sibling holdouts #230 and #563", together with no. 84).
 - BB6 sheet: row 1128, Bell-like
 - diagram: 1,355,799 steps, tape width 1001 cells
@@ -3453,6 +3494,7 @@ Checks:
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB1RA_0LC0RA_1RC1LD_0LB1LE_1LF0RC_HHH0LD.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/NonHalt/M_1RB1RA_0LC0RA_1RC1LD_0LB1LE_1LF0RC_HHH0LD.lean) — **`IsNotHalt` proved in Lean** (nonhalting).
 - **Status:** **decided (never halts), 3 Nov 2026** ([Discord](https://discord.com/channels/960643023006490684/1239205785913790465/1567184717650862173))
 - **From the Rocq proof:** `1RB1RA_0LC0RA_1RC1LD_0LB1LE_1LF0RC_---0LD`. No custom checker: only `ES_v3` and `Individual62`. At its left records in state D the tape is one of three forms, each a few periodic blocks with counts plus a short fixed word:
   * A(a, c) = `100 (101)^a 110 (011)^c`
@@ -3627,6 +3669,7 @@ Checks:
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_HHH0LB.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_HHH0LB.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid.
 - **Same table as nos. [80](#80), [91](#91), other start state (13 Nov 2026).** No. 108 is no. 80 (mirrored) started in state C; no. 91 started in state B. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 - BB6 sheet: row 1137, Bell-like
@@ -3654,6 +3697,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Wiki: [1RB1LE 0LC1RE ---1LD 0RD1LA 0RF1RF 1RA0LB - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LE_0LC1RE_---1LD_0RD1LA_0RF1RF_1RA0LB)
+- DeepMind (repository status 28 Nov 2026): [`M_1RB1LE_0LC1RE_HHH1LD_0RD1LA_0RF1RF_1RA0LB.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Halt/M_1RB1LE_0LC1RE_HHH1LD_0RD1LA_0RF1RF_1RA0LB.lean) — **`IsHalt` proved in Lean** (halting).
 - **Halts**: open [PR 75](https://github.com/ccz181078/busycoq/pull/75) by Zohu (16 Nov 2026), proof that it halts; holdout #87.
 
 - source: [Machines at the Edge](https://wiki.bbchallenge.org/wiki/User:RobinCodes/Machines_at_the_Edge) (RobinCodes), Racheline's list of possibly tetrational machines
@@ -3733,6 +3777,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB1RF_1LC1LB_1RD1LD_1RE0RA_HHH0LB_0LF0RC.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RF_1LC1LB_1RD1LD_1RE0RA_HHH0LB_0LF0RC.lean) — closed pattern set with Collatz reduction (`IsClosedPatternSet`, `HasCollatzReduction`) and a compact **`IsCryptid`** certificate (6 patterns).
 - Holdout list of 515: position 1, bbchallenge id 279; Holdout Guide #1 ("Reported by others", class "Chaotic Bell Class 2").
 - diagram: 277,399 steps, tape width 1002 cells
 
@@ -4342,6 +4387,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 
 <details><summary>show / hide</summary>
 
+- DeepMind (repository status 28 Nov 2026): [`M_1RB1RE_1LC0RC_1RA1LD_1RB0LA_0LC1RF_HHH1RD.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/OdometerReduction/M_1RB1RE_1LC0RC_1RA1LD_1RB0LA_0LC1RF_HHH1RD.lean) — odometer acceleration B(L, E, c) (two stacks and a counter) with a drain operator Δ; HALT exactly in the branch E = [e₀], c = 1; contracted high-level map B_HL(E, c).
 - Holdout list of 515: position 141, bbchallenge id 44531; Holdout Guide #166 ("Little known", class "Skelet 1-like Class 1").
 - Same transition table: group 33 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
