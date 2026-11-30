@@ -3443,6 +3443,42 @@ Checks:
   - *Run time:* `belldco` needs about 1.1·10⁻⁷ s per bit of k per 2·10¹⁰ Bells, so the total time grows like H². This gives the 13 days for TM2; for no. 105 the figure is an extrapolation, a simulator would still have to be written.
   - So a HALT of no. 105 can in principle be found the same way as for TM2, but the effort is orders of magnitude beyond the TM2 run, which was already at the limit. A Rocq proof of a HALT as in `Bellv2.v` would be correspondingly larger.
 
+- **Computing time: ideas from the Hydra run of no. 65 (30 Nov 2026, ideas only, no software yet).**
+
+  Source: the description of the run that decided no. 65 ([bbchallenge-discoveries, `bb6-hydra-point`](https://github.com/Yeyito777/bbchallenge-discoveries/tree/main/bb6-hydra-point), `METHOD.md` and `research/`).
+
+  **Comparison.** The Hydra map H(n) = ⌊3n/2⌋ is computed with the same halving recursion as our vampire maps (k = q·2^B + r → q·3^B + result for r). Per step, the number grows by 0.585 bits in both cases.
+
+  | | our O2 run (`belldco`) | Hydra run |
+  |---|---|---|
+  | steps | 7.3·10¹¹ Bells | 1.15·10¹⁴ steps |
+  | machine | 8 cores, 23.7 h | 192 cores, 94 h |
+  | wall time per step | ≈ 117 ns | ≈ 3 ns |
+  | core time per step | ≈ 930 core-ns | ≈ 260 core-ns |
+
+  So per step the Hydra engine is about 40 times faster in wall time and about 3.5 times more efficient per core.
+
+  **What can be taken over:**
+  1. **Only the low bits.** The low w bits after k steps depend only on the low k + w bits of the start value. For a HALT search this is enough, because every Bell is computed at the bottom of the recursion anyway and can be checked there for the HALT word. This roughly halves the peak memory.
+  2. **Doubling strategy for an unknown end.** Hydra knew m in advance; for us the end is open. Run to a horizon N, then 2N, 4N, …, each time with the low bits only. The total costs at most about twice a run with a known end, and the full number never has to be stored.
+  3. **Reuse the transforms of the fixed powers.** Every product is by a fixed power; its FFT transform is computed once per depth and reused. Use the small-prime FFT of FLINT instead of GMP, and deferred additions (partial sums are added only when the value is read again).
+  4. **Bottom of the recursion as a pipeline.** One core runs 1,024 steps at a time with a 13-bit lookup table, while 26 stages multiply the higher parts, so the leaf never waits for a product. For us: a table over (word, low bits) → (new word, constants) for several Bells at once.
+  5. **Large numbers on NVMe instead of RAM.** The top depths live on 16 NVMe drives, with an out-of-core multiply and a checksum modulo a random prime for every stored number. Everything runs on one large machine; according to the notes this was better than a cluster.
+  6. **Machine and operation.** One AWS spot instance i8ge.48xlarge (192 Graviton4 cores, 1.5 TB RAM, 16 NVMe drives), about $2.40/h, with checkpoints in S3 so that a replacement machine can resume. The Hydra notes list several pitfalls: open-file limit, full disks, a forgotten safety stop.
+  7. **Certificate during the run.** It costs only about 6 % more time and gives evidence at the level of the no. 65 proof.
+
+  **New for no. 105:**
+  - **Digit base matching the map.** No. 105 is a 4/3 map, so the recursion splits by 3^k, not 2^k. Instead of costly base conversion, store the number in digits of base 3^40 (≈ 2^63.4). FFT multiplication works in any base, and the split becomes as cheap as in binary.
+  - **Tail counter in the bottom blocks.** The bottom blocks must also pass on the tail state. The recursion stays the same; only the bottom level becomes a little more complex.
+
+  **GPU.** According to the Hydra notes the steps themselves cannot be parallelised: each block of K steps passes 0.585·K fresh bits to everything after it, and guessing L steps ahead costs 1.5^L candidates. A GPU therefore helps only with the mid-size products whose numbers fit into the 80 GB of an H100. The step chain stays on the CPU, and the large products are limited by PCIe bandwidth. A realistic CPU + GPU combination might be about twice as fast; no breakthrough. (The Hydra group considered a GPU plan but could not carry it out.)
+
+  **Cluster.** For a single orbit, many nodes help little, because a distributed FFT is limited by the network. One large machine with a lot of RAM and NVMe is better. Distributing pays only for independent runs, one orbit per machine.
+
+  **Estimate for no. 105.** We expect about 9·10¹³ levels (median 6·10¹³), almost exactly the size of the Hydra run, and the 4/3 map grows more slowly (0.415 instead of 0.585 bits per step). The earlier estimate was about 200 years on a notebook. With a Hydra-like engine it would be roughly a few days on one large machine, for a few hundred dollars. Because the HALT is only probable, the run might have to go further; the cost grows about linearly, roughly $3–5 per 10¹² levels.
+
+  For comparison: no. 70/86 (about 10¹⁹ Bells) would still take about 1,000 years even at 3 ns per step, and the memory is far out of reach. Nos. 51, 61, 71, 93 and 113 are tetrational and out of reach.
+
 <img src="diagrams/1RB1LF_1LC0RD_---1LA_0LA0RE_1LA1RA_1LB0LD.png" alt="space-time diagram" height="350">
 
 </details>
