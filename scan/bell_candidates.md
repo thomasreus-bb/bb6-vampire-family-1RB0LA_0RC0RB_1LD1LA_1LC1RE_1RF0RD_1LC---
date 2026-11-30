@@ -2879,7 +2879,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="75"></a>
-## [75](#t75). `1RB1RD_1RC1LD_0LA1RA_1LE0RC_---1LF_0LA0LB` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [75](#t75). `1RB1RD_1RC1LD_0LA1RA_1LE0RC_---1LF_0LA0LB` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -2893,7 +2893,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="76"></a>
-## [76](#t76). `1RB1LF_1LC0RD_---1LD_1RB1RE_1LA0LB_0LA0LE` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [76](#t76). `1RB1LF_1LC0RD_---1LD_1RB1RE_1LA0LB_0LA0LE` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -2923,7 +2923,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="78"></a>
-## [78](#t78). `1RB1LF_1RC1LD_1LB1LE_1LE0LD_0LA0RE_1RD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [78](#t78). `1RB1LF_1RC1LD_1LB1LE_1LE0LD_0LA0RE_1RD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -2942,7 +2942,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="79"></a>
-## [79](#t79). `1RB1LC_1LA1LD_1LD0LC_0LE0RD_1RA1LF_1RC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [79](#t79). `1RB1LC_1LA1LD_1LD0LC_0LE0RD_1RA1LF_1RC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -2957,7 +2957,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="80"></a>
-## [80](#t80). `1RB1RA_1LC0RB_1LE0LD_0LB1LD_0RA0LF_---0RE` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [80](#t80). `1RB1RA_1LC0RB_1LE0LD_0LB1LD_0RA0LF_---0RE` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -2985,7 +2985,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="82"></a>
-## [82](#t82). `1RB0RE_0LC1LE_0RD1LD_1RA1LF_1LC0RA_0LB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [82](#t82). `1RB0RE_0LC1LE_0RD1LD_1RA1LF_1LC0RA_0LB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3003,7 +3003,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="83"></a>
-## [83](#t83). `1RB1RA_1LC0RB_1LD0LB_1RA0LE_---1LF_1LB0LA` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [83](#t83). `1RB1RA_1LC0RB_1LD0LB_1RA0LE_---1LF_1LB0LA` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3181,7 +3181,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="90"></a>
-## [90](#t90). `1RB1LB_1LC1LA_1RD0LB_1RA1RE_1RF0RD_---1RD` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [90](#t90). `1RB1LB_1LC1LA_1RD0LB_1RA1RE_1RF0RD_---1RD` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3202,7 +3202,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="91"></a>
-## [91](#t91). `1RB0LA_1RC0RE_0LD0RF_1LA1LD_0RA1RE_---0LC` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [91](#t91). `1RB0LA_1RC0RE_0LD0RF_1LA1LD_0RA1RE_---0LC` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3216,7 +3216,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="92"></a>
-## [92](#t92). `1RB0RA_0RC0LB_1LD1RF_1LE1RA_1RD1RB_1LA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [92](#t92). `1RB0RA_0RC0LB_1LD1RF_1LE1RA_1RD1RB_1LA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3247,7 +3247,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="94"></a>
-## [94](#t94). `1RB0RA_1LC0LE_1RA1LD_0LB1LF_1LD0RC_1LB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [94](#t94). `1RB0RA_1LC0LE_1RA1LD_0LB1LF_1LD0RC_1LB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3375,7 +3375,7 @@ Checks:
 </details>
 
 <a id="99"></a>
-## [99](#t99). `1RB0RC_1LC1RF_1RE0LD_1LC1LA_---1RD_0RB0RA` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [99](#t99). `1RB0RC_1LC1RF_1RE0LD_1LC1LA_---1RD_0RB0RA` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3389,7 +3389,7 @@ Checks:
 </details>
 
 <a id="100"></a>
-## [100](#t100). `1RB1RD_1LC0RD_1RF1RB_1LE0RA_0LB0LE_---0RC` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [100](#t100). `1RB1RD_1LC0RD_1RF1RB_1LE0RA_0LB0LE_---0RC` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3436,7 +3436,7 @@ Checks:
 </details>
 
 <a id="103"></a>
-## [103](#t103). `1RB0RE_1LC1RD_1LA0LC_0RA1RF_1RD0LB_1RA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [103](#t103). `1RB0RE_1LC1RD_1LA0LC_0RA1RF_1RD0LB_1RA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3450,7 +3450,7 @@ Checks:
 </details>
 
 <a id="104"></a>
-## [104](#t104). `1RB1RE_1LC1LB_1LE0LD_1LE1LC_0RF1RA_---1RA` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [104](#t104). `1RB1RE_1LC1LB_1LE0LD_1LE1LC_0RF1RA_---1RA` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3558,7 +3558,7 @@ Checks:
 </details>
 
 <a id="106"></a>
-## [106](#t106). `1RB1LD_0LC1RC_1RA1RD_1LE0RB_---1LF_0LC0LA` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [106](#t106). `1RB1LD_0LC1RC_1RA1RD_1LE0RB_---1LF_0LC0LA` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3572,7 +3572,7 @@ Checks:
 </details>
 
 <a id="107"></a>
-## [107](#t107). `1RB1LD_0RC1RC_1RD0RE_0LA0LF_0RF---_1RA1LA` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [107](#t107). `1RB1LD_0RC1RC_1RD0RE_0LA0LF_0RF---_1RA1LA` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3590,7 +3590,7 @@ Checks:
 </details>
 
 <a id="108"></a>
-## [108](#t108). `1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_---0LB` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [108](#t108). `1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_---0LB` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3631,7 +3631,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="110"></a>
-## [110](#t110). `1RB1RD_1LC1RA_---1LD_1LE0RA_1LF0LE_0RB0LB` (potential cryptid, for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [110](#t110). `1RB1RD_1LC1RA_---1LD_1LE0RA_1LF0LE_0RB0LB` (potential cryptid, for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -3644,7 +3644,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="111"></a>
-## [111](#t111). `1RB0LE_0RC0RA_1LD0LC_1LA0LB_1RA1LF_---0LC` (potential cryptid, for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [111](#t111). `1RB0LE_0RC0RA_1LD0LC_1LA0LB_1RA1LF_---0LC` (potential cryptid, for later analysis)
 
 <details><summary>show / hide</summary>
 
