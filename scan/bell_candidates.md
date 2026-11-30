@@ -541,6 +541,80 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t111"></a>[111](#111) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LE_0RC0RA`<br>`1LD0LC_1LA0LB`<br>`1RA1LF_---0LC` | – | **potential cryptid** ([Machines at the Edge](https://wiki.bbchallenge.org/wiki/User:RobinCodes/Machines_at_the_Edge)); for later analysis | 564; Shift-overflow bouncer counter; Possibly tetrational machine; [1](https://discord.com/channels/960643023006490684/1026577255754903572/1384906806303789178); Racheline | **#479 Some structure seen**: A wide shift-overflow bouncer counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t112"></a>[112](#112) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LD_1RC0LE`<br>`1LA1RE_0LF1LA`<br>`1RB0RB_---0LB` | – | **CRYPTID**, probviously halting ([wiki: Cryptids](https://wiki.bbchallenge.org/wiki/Cryptids); earlier: potential cryptid, [Machines at the Edge](https://wiki.bbchallenge.org/wiki/User:RobinCodes/Machines_at_the_Edge)); for later analysis | 560; **CRYPTID**, Shift-overflow bouncer counter; Probviously halting cryptid; [1](https://discord.com/channels/960643023006490684/1239205785913790465/1337994337790853181), 2; Racheline | **#22 Cryptid**: Its halting reduces to a Collatz-like question. |
 | <img src="diagrams/mark_yellow.png" width="14" height="14" alt="yellow"> <a id="t113"></a>[113](#113) | <img src="diagrams/mark_yellow.png" width="14" height="14" alt="yellow"><br>– | <img src="diagrams/mark_yellow.png" width="14" height="14" alt="yellow"><br>`1RB0LC_1LC0RE`<br>`1LD1LB_1LA1LD`<br>`1RF0RA_---1RE` | – | binary odometer with "fuel tanks"; same table as #581 (halts, open PR [#76](https://github.com/ccz181078/busycoq/pull/76)), other start; no HALT up to about 10²⁵¹ steps; in the model HALT with probability 1, but the next chance only at about 10¹³⁰⁰⁰ steps (24 Nov 2026) | – | **#133 Reported by others**: Others have worked on it or discussed it. |
+| <a id="t114"></a>[114](#114) | – | `1RB1RF_1LC1LB`<br>`1RD1LD_1RE0RA`<br>`---0LB_0LF0RC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026) | – | **#1 Reported by others**: Others have worked on it or discussed it. |
+| <a id="t115"></a>[115](#115) | – | `1RB1LE_0RC1RC`<br>`0RD0RB_1RE0RF`<br>`1LA0LE_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 1 similar machine (see chapter) | – | **#7 Some structure seen**: Recursive copy structure. |
+| <a id="t116"></a>[116](#116) | – | `1RB0LB_1RC0LA`<br>`1RD---_0RE1LD`<br>`1LF0RF_1LA1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 1 similar machine (see chapter) | – | **#13 Little known**: Skelet 1-like Class 1 |
+| <a id="t117"></a>[117](#117) | – | `1RB0LE_1RC1RF`<br>`1RD0RA_1LE0RC`<br>`1LC0LD_0RD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 14 similar machines (see chapter) | – | **#17 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t118"></a>[118](#118) | – | `1RB0LD_1RC0RF`<br>`1LA1RF_0LA0RE`<br>`1LD---_0RA0RD` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#21 Little known**: Skelet 1-like Class 1 |
+| <a id="t119"></a>[119](#119) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#32 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t120"></a>[120](#120) | – | `1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#47 Little known**: Skelet 1-like Class 1 |
+| <a id="t121"></a>[121](#121) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#49 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t122"></a>[122](#122) | – | `1RB0LD_1RC0RF`<br>`0LD0LE_1RF1LC`<br>`0LB1LE_0RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 2 similar machines (see chapter) | – | **#65 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t123"></a>[123](#123) | – | `1RB---_0LC0LB`<br>`1RF0LD_1RE0RB`<br>`1LB0RC_0RD1RA` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#78 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t124"></a>[124](#124) | – | `1RB1RA_1RC0RE`<br>`0RD1LE_0LE---`<br>`1LF0LC_0RA1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026) | – | **#86 Some structure seen**: A periodic background with defects. |
+| <a id="t125"></a>[125](#125) | – | `1RB0LB_1LC1RE`<br>`1LA1LD_0RB1LF`<br>`1LA0RC_---1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#91 Little known**: Skelet 1-like Class 1 |
+| <a id="t126"></a>[126](#126) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0LC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#97 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t127"></a>[127](#127) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#100 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t128"></a>[128](#128) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RB---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#105 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t129"></a>[129](#129) | – | `1RB1LD_1LC0RE`<br>`1LA0LD_0LB0LE`<br>`0RB0LF_1RE---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#106 Little known**: Skelet 1-like Class 1 |
+| <a id="t130"></a>[130](#130) | – | `1RB0LE_1RC0LB`<br>`1RD1RF_1RE0RB`<br>`1LA0RD_0RE---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#11 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t131"></a>[131](#131) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RC---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#52 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t132"></a>[132](#132) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RD1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#54 Some structure seen**: Two arrays of balanced-ternary codes. Automaton-style proofs have failed on it so far. |
+| <a id="t133"></a>[133](#133) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RD---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#68 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t134"></a>[134](#134) | – | `1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **#69 Little known**: Skelet 1-like Class 1 |
+| <a id="t135"></a>[135](#135) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LC---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#71 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t136"></a>[136](#136) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RB1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#145 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t137"></a>[137](#137) | – | `1RB1RE_1LC0RC`<br>`1RA1LD_1RB0LA`<br>`0LC1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **#166 Little known**: Skelet 1-like Class 1 |
+| <a id="t138"></a>[138](#138) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1LC1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#168 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t139"></a>[139](#139) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#170 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t140"></a>[140](#140) | – | `1RB---_0RC0LA`<br>`1LD0RB_1LE0LF`<br>`1RC1LF_0LC0LB` | – | for later analysis; added as a machine similar to no. [118](#118), [129](#129) (30 Nov 2026) | – | **#182 Little known**: Skelet 1-like Class 1 |
+| <a id="t141"></a>[141](#141) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1RD1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#200 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t142"></a>[142](#142) | – | `1RB0LD_0LB1RC`<br>`0RD---_1RE0RF`<br>`1LF0RA_0LA0LF` | – | for later analysis; added as a machine similar to no. [119](#119), [123](#123) (30 Nov 2026) | – | **#201 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t143"></a>[143](#143) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#213 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t144"></a>[144](#144) | – | `1RB0RF_1LC1RF`<br>`1RA0LD_0LC0RE`<br>`1LD---_0RC0RD` | – | for later analysis; added as a machine similar to no. [118](#118), [129](#129) (30 Nov 2026) | – | **#214 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t145"></a>[145](#145) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#216 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t146"></a>[146](#146) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#219 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t147"></a>[147](#147) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LC---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#232 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t148"></a>[148](#148) | – | `1RB0LB_1RC1LD`<br>`1LD0RD_1LE0RC`<br>`1LF---_0LA1RF` | – | for later analysis; added as a machine similar to no. [116](#116) (30 Nov 2026) | – | **#243 Little known**: Skelet 1-like Class 1 |
+| <a id="t149"></a>[149](#149) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1LB---` | – | for later analysis; added as a machine similar to no. [121](#121), [127](#127), [119](#119), [126](#126), [128](#128), [123](#123) (30 Nov 2026) | – | **#248 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t150"></a>[150](#150) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#249 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t151"></a>[151](#151) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#263 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t152"></a>[152](#152) | – | `1RB0LC_1LA1RF`<br>`1LD0LE_1RE0RA`<br>`1LC0RD_0RE---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#272 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t153"></a>[153](#153) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#276 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t154"></a>[154](#154) | – | `1RB1RF_1RC0RE`<br>`1LD0RB_1RE0LC`<br>`1RA0LE_0RC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#287 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t155"></a>[155](#155) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#298 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t156"></a>[156](#156) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1LC1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#310 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t157"></a>[157](#157) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1RA1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#313 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t158"></a>[158](#158) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1RA1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#332 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t159"></a>[159](#159) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0LE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#333 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t160"></a>[160](#160) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RA---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#334 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t161"></a>[161](#161) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#335 Looks like a lottery**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t162"></a>[162](#162) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LE---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#338 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t163"></a>[163](#163) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#340 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t164"></a>[164](#164) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1LB1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#342 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t165"></a>[165](#165) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RC---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#346 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t166"></a>[166](#166) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#347 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t167"></a>[167](#167) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#359 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t168"></a>[168](#168) | – | `1RB0RD_0LC0LF`<br>`1RD1LB_0RE---`<br>`1RA0LC_0LA1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#381 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t169"></a>[169](#169) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#403 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t170"></a>[170](#170) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LA---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#406 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t171"></a>[171](#171) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#408 Reported by others**: Others have worked on it or discussed it. |
+| <a id="t172"></a>[172](#172) | – | `1RB0LE_1LC0RA`<br>`1LD0RC_1LE1LF`<br>`1LA0LC_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#423 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t173"></a>[173](#173) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#468 Looks like a lottery**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t174"></a>[174](#174) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#474 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t175"></a>[175](#175) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#480 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t176"></a>[176](#176) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0LE1RF_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [123](#123) (30 Nov 2026) | – | **#505 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t177"></a>[177](#177) | – | `1RB0RA_1LC1RA`<br>`0LD1LD_0LE0LC`<br>`1LA0LF_---1LC` | – | for later analysis; added as a machine similar to no. [115](#115) (30 Nov 2026) | – | **#535 Little known**: Chaotic Fractal Type 1 |
+| <a id="t178"></a>[178](#178) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#541 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t179"></a>[179](#179) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1LD1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#545 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t180"></a>[180](#180) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#550 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t181"></a>[181](#181) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; added as a machine similar to no. [121](#121), [123](#123), [127](#127), [119](#119), [126](#126), [128](#128) (30 Nov 2026) | – | **#563 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t182"></a>[182](#182) | – | `1RB1LC_1LA0RE`<br>`0LD---_1RE0LF`<br>`1RF0RD_1LD0LB` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#570 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <a id="t183"></a>[183](#183) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#575 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t184"></a>[184](#184) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#580 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t185"></a>[185](#185) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#582 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <a id="t186"></a>[186](#186) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#586 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <a id="t187"></a>[187](#187) | – | `1RB1LE_0RC---`<br>`1RD0LA_1RE0RB`<br>`0LA0LF_0LD1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#590 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 
 <a id="1"></a>
 ## 🟩 [1](#t1). `1RB0RF_1LC---_1RD0LC_0RE0RD_1LF1LC_1LE1RA` (class A)
@@ -3616,5 +3690,1467 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - diagram: 121,406 steps, tape width 1001 cells
 
 <img src="diagrams/1RB0LC_1LC0RE_1LD1LB_1LA1LD_1RF0RA_---1RE.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="114"></a>
+## [114](#t114). `1RB1RF_1LC1LB_1RD1LD_1RE0RA_---0LB_0LF0RC` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 1, bbchallenge id 279; Holdout Guide #1 ("Reported by others", class "Chaotic Bell Class 2").
+- diagram: 277,399 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1RF_1LC1LB_1RD1LD_1RE0RA_---0LB_0LF0RC.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="115"></a>
+## [115](#t115). `1RB1LE_0RC1RC_0RD0RB_1RE0RF_1LA0LE_---1RB` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 5, bbchallenge id 2090; Holdout Guide #7 ("Some structure seen", class "Chaotic Fractal Type 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 177](#177): same table, other start: this machine is no. 177 mirrored, started in state B.
+- diagram: 154,086 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1LE_0RC1RC_0RD0RB_1RE0RF_1LA0LE_---1RB.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="116"></a>
+## [116](#t116). `1RB0LB_1RC0LA_1RD---_0RE1LD_1LF0RF_1LA1RB` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 11, bbchallenge id 3389; Holdout Guide #13 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 148](#148): same table, other start: this machine is no. 148 mirrored, started in state C.
+- diagram: 920,657 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LB_1RC0LA_1RD---_0RE1LD_1LF0RF_1LA1RB.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="117"></a>
+## [117](#t117). `1RB0LE_1RC1RF_1RD0RA_1LE0RC_1LC0LD_0RD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 15, bbchallenge id 4608; Holdout Guide #17 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 138](#138): same table, other start: this machine is no. 138 mirrored, started in state D.
+  - [no. 158](#158): same table, other start: this machine is no. 158, started in state D.
+  - [no. 164](#164): same table, other start: this machine is no. 164 mirrored, started in state D.
+  - [no. 132](#132): 1 transition different (state names of no. 132): E0 `1LC` here, `1RD` there; apart from that, this machine is no. 132 mirrored, started in state D.
+  - [no. 136](#136): 1 transition different (state names of no. 136): E0 `1LC` here, `1RB` there; apart from that, this machine is no. 136 mirrored, started in state D.
+  - [no. 141](#141): 1 transition different (state names of no. 141): E0 `1LB` here, `1RD` there; apart from that, this machine is no. 141 mirrored, started in state D.
+  - [no. 152](#152): 1 transition different (state names of no. 152): B0 `1RD` here, `1LA` there; apart from that, this machine is no. 152, started in state A.
+  - [no. 156](#156): 1 transition different (state names of no. 156): E0 `1RA` here, `1LC` there; apart from that, this machine is no. 156, started in state D.
+  - [no. 157](#157): 1 transition different (state names of no. 157): E0 `1LB` here, `1RA` there; apart from that, this machine is no. 157 mirrored, started in state D.
+  - [no. 179](#179): 1 transition different (state names of no. 179): E0 `1RA` here, `1LD` there; apart from that, this machine is no. 179, started in state D.
+  - [no. 182](#182): 1 transition different (state names of no. 182): A0 `1LF` here, `1RB` there; apart from that, this machine is no. 182 mirrored, started in state B.
+  - [no. 130](#130): 2 transitions different (state names of no. 130): A0 `1LD` here, `1RB` there, B1 `0LA` here, `0LB` there; apart from that, this machine is no. 130, started in state B.
+  - [no. 154](#154): 2 transitions different (state names of no. 154): D0 `1LB` here, `1RE` there, E1 `0LD` here, `0LE` there; apart from that, this machine is no. 154, started in state E.
+  - [no. 172](#172): 2 transitions different (state names of no. 172): B0 `1RE` here, `1LC` there, C1 `0RB` here, `0RC` there; apart from that, this machine is no. 172 mirrored, started in state C.
+- diagram: 177,168 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LE_1RC1RF_1RD0RA_1LE0RC_1LC0LD_0RD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="118"></a>
+## [118](#t118). `1RB0LD_1RC0RF_1LA1RF_0LA0RE_1LD---_0RA0RD` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 19, bbchallenge id 5788; Holdout Guide #21 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 129](#129): same table, other start: this machine is no. 129 mirrored, started in state B.
+  - [no. 140](#140): same table, other start: this machine is no. 140 mirrored, started in state C.
+  - [no. 144](#144): same table, other start: this machine is no. 144, started in state C.
+- diagram: 172,282 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LD_1RC0RF_1LA1RF_0LA0RE_1LD---_0RA0RD.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="119"></a>
+## [119](#t119). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 29, bbchallenge id 9129; Holdout Guide #32 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 139](#139): same table, other start: this machine is no. 139, started in state D.
+  - [no. 159](#159): same table, other start: this machine is no. 159 mirrored, started in state C.
+  - [no. 121](#121): 1 transition different (state names of no. 121): F0 `0LE` here, `1RA` there; apart from that, this machine is no. 121 mirrored, started in state C.
+  - [no. 126](#126): 1 transition different (state names of no. 126): F0 `0LE` here, `0LC` there; apart from that, this machine is no. 126 mirrored, started in state C.
+  - [no. 127](#127): 1 transition different (state names of no. 127): F0 `0RC` here, `1LD` there; apart from that, this machine is no. 127, started in state A.
+  - [no. 128](#128): 1 transition different (state names of no. 128): F0 `0LE` here, `0RB` there; apart from that, this machine is no. 128 mirrored, started in state C.
+  - [no. 131](#131): 1 transition different (state names of no. 131): F0 `0RA` here, `1RC` there; apart from that, this machine is no. 131, started in state D.
+  - [no. 133](#133): 1 transition different (state names of no. 133): F0 `0RA` here, `0RD` there; apart from that, this machine is no. 133, started in state D.
+  - [no. 135](#135): 1 transition different (state names of no. 135): F0 `0RA` here, `0LC` there; apart from that, this machine is no. 135, started in state D.
+  - [no. 143](#143): 1 transition different (state names of no. 143): F0 `0LE` here, `1LA` there; apart from that, this machine is no. 143 mirrored, started in state C.
+  - [no. 145](#145): 1 transition different (state names of no. 145): F0 `0RA` here, `0LA` there; apart from that, this machine is no. 145, started in state D.
+  - [no. 146](#146): 1 transition different (state names of no. 146): F0 `0LE` here, `0RE` there; apart from that, this machine is no. 146 mirrored, started in state C.
+  - [no. 147](#147): 1 transition different (state names of no. 147): F0 `0LE` here, `1LC` there; apart from that, this machine is no. 147 mirrored, started in state C.
+  - [no. 149](#149): 1 transition different (state names of no. 149): F0 `0RA` here, `1LB` there; apart from that, this machine is no. 149, started in state D.
+  - [no. 151](#151): 1 transition different (state names of no. 151): F0 `0RC` here, `1RE` there; apart from that, this machine is no. 151, started in state A.
+  - [no. 160](#160): 1 transition different (state names of no. 160): F0 `0RC` here, `0RA` there; apart from that, this machine is no. 160, started in state A.
+  - [no. 162](#162): 1 transition different (state names of no. 162): F0 `0RC` here, `0LE` there; apart from that, this machine is no. 162, started in state A.
+  - [no. 166](#166): 1 transition different (state names of no. 166): F0 `0RC` here, `1RA` there; apart from that, this machine is no. 166, started in state A.
+  - [no. 167](#167): 1 transition different (state names of no. 167): F0 `0RA` here, `0LB` there; apart from that, this machine is no. 167, started in state D.
+  - [no. 178](#178): 1 transition different (state names of no. 178): F0 `0LE` here, `1LB` there; apart from that, this machine is no. 178 mirrored, started in state C.
+  - [no. 184](#184): 1 transition different (state names of no. 184): F0 `0LE` here, `0RA` there; apart from that, this machine is no. 184 mirrored, started in state C.
+  - [no. 185](#185): 1 transition different (state names of no. 185): F0 `0RA` here, `1RD` there; apart from that, this machine is no. 185, started in state D.
+  - [no. 186](#186): 1 transition different (state names of no. 186): F0 `0RC` here, `0LD` there; apart from that, this machine is no. 186, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of no. 123): A0 `0RD` here, `1RB` there, F1 `0RA` here, `1RA` there; apart from that, this machine is no. 123, started in state C.
+  - [no. 142](#142): 2 transitions different (state names of no. 142): B0 `0RD` here, `0LB` there, B1 `0RC` here, `1RC` there; apart from that, this machine is no. 142, started in state A.
+  - [no. 150](#150): 2 transitions different (state names of no. 150): D1 `0LF` here, `1LF` there, F0 `0LE` here, `1LD` there; apart from that, this machine is no. 150 mirrored, started in state C.
+  - [no. 153](#153): 2 transitions different (state names of no. 153): D1 `0LF` here, `1LF` there, F0 `0LE` here, `0RE` there; apart from that, this machine is no. 153 mirrored, started in state C.
+  - [no. 155](#155): 2 transitions different (state names of no. 155): B1 `0RF` here, `1RF` there, F0 `0RC` here, `1RB` there; apart from that, this machine is no. 155, started in state A.
+  - [no. 161](#161): 2 transitions different (state names of no. 161): B1 `0RF` here, `1RF` there, F0 `0RC` here, `0RB` there; apart from that, this machine is no. 161, started in state A.
+  - [no. 163](#163): 2 transitions different (state names of no. 163): E1 `0RF` here, `1RF` there, F0 `0RA` here, `1RE` there; apart from that, this machine is no. 163, started in state D.
+  - [no. 165](#165): 2 transitions different (state names of no. 165): E1 `0RF` here, `1RF` there, F0 `0RA` here, `0RC` there; apart from that, this machine is no. 165, started in state D.
+  - [no. 169](#169): 2 transitions different (state names of no. 169): D1 `0LF` here, `1LF` there, F0 `0LE` here, `1LB` there; apart from that, this machine is no. 169 mirrored, started in state C.
+  - [no. 170](#170): 2 transitions different (state names of no. 170): B1 `0RF` here, `1RF` there, F0 `0RC` here, `0LA` there; apart from that, this machine is no. 170, started in state A.
+  - [no. 171](#171): 2 transitions different (state names of no. 171): B1 `0RF` here, `1RF` there, F0 `0RC` here, `1RE` there; apart from that, this machine is no. 171, started in state A.
+  - [no. 173](#173): 2 transitions different (state names of no. 173): D1 `0LF` here, `1LF` there, F0 `0LE` here, `0LD` there; apart from that, this machine is no. 173 mirrored, started in state C.
+  - [no. 174](#174): 2 transitions different (state names of no. 174): E1 `0RF` here, `1RF` there, F0 `0RA` here, `0RE` there; apart from that, this machine is no. 174, started in state D.
+  - [no. 175](#175): 2 transitions different (state names of no. 175): B1 `0RF` here, `1RF` there, F0 `0RC` here, `0RE` there; apart from that, this machine is no. 175, started in state A.
+  - [no. 176](#176): 2 transitions different (state names of no. 176): E0 `0RA` here, `0LE` there, E1 `0RF` here, `1RF` there; apart from that, this machine is no. 176, started in state D.
+  - [no. 180](#180): 2 transitions different (state names of no. 180): D1 `0LF` here, `1LF` there, F0 `0LE` here, `0LB` there; apart from that, this machine is no. 180 mirrored, started in state C.
+  - [no. 181](#181): 2 transitions different (state names of no. 181): B1 `0RF` here, `1RF` there, F0 `0RC` here, `1LD` there; apart from that, this machine is no. 181, started in state A.
+  - [no. 183](#183): 2 transitions different (state names of no. 183): E1 `0RF` here, `1RF` there, F0 `0RA` here, `0LD` there; apart from that, this machine is no. 183, started in state D.
+- diagram: 181,391 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="120"></a>
+## [120](#t120). `1RB1LD_1RC1RE_1LA0RA_1RC0LB_0LA1RF_---1RB` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 41, bbchallenge id 12692; Holdout Guide #47 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 125](#125): same table, other start: this machine is no. 125 mirrored, started in state B.
+  - [no. 134](#134): 1 transition different (state names of no. 134): F1 `1RB` here, `1RD` there; apart from that, this machine is no. 134, started in state A.
+  - [no. 137](#137): 1 transition different (state names of no. 137): F1 `1RA` here, `1RD` there; apart from that, this machine is no. 137, started in state C.
+- diagram: 287,473 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1LD_1RC1RE_1LA0RA_1RC0LB_0LA1RF_---1RB.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="121"></a>
+## [121](#t121). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1RA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 43, bbchallenge id 12989; Holdout Guide #49 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 127](#127): same table, other start: this machine is no. 127 mirrored, started in state D.
+  - [no. 149](#149): same table, other start: this machine is no. 149 mirrored, started in state B.
+  - [no. 119](#119): 1 transition different (state names of no. 119): F0 `1LD` here, `0RC` there; apart from that, this machine is no. 119 mirrored, started in state D.
+  - [no. 126](#126): 1 transition different (state names of no. 126): F0 `1RA` here, `0LC` there; apart from that, this machine is no. 126, started in state A.
+  - [no. 128](#128): 1 transition different (state names of no. 128): F0 `1RA` here, `0RB` there; apart from that, this machine is no. 128, started in state A.
+  - [no. 131](#131): 1 transition different (state names of no. 131): F0 `1LB` here, `1RC` there; apart from that, this machine is no. 131 mirrored, started in state B.
+  - [no. 133](#133): 1 transition different (state names of no. 133): F0 `1LB` here, `0RD` there; apart from that, this machine is no. 133 mirrored, started in state B.
+  - [no. 135](#135): 1 transition different (state names of no. 135): F0 `1LB` here, `0LC` there; apart from that, this machine is no. 135 mirrored, started in state B.
+  - [no. 139](#139): 1 transition different (state names of no. 139): F0 `1LB` here, `0RA` there; apart from that, this machine is no. 139 mirrored, started in state B.
+  - [no. 143](#143): 1 transition different (state names of no. 143): F0 `1RA` here, `1LA` there; apart from that, this machine is no. 143, started in state A.
+  - [no. 145](#145): 1 transition different (state names of no. 145): F0 `1LB` here, `0LA` there; apart from that, this machine is no. 145 mirrored, started in state B.
+  - [no. 146](#146): 1 transition different (state names of no. 146): F0 `1RA` here, `0RE` there; apart from that, this machine is no. 146, started in state A.
+  - [no. 147](#147): 1 transition different (state names of no. 147): F0 `1RA` here, `1LC` there; apart from that, this machine is no. 147, started in state A.
+  - [no. 151](#151): 1 transition different (state names of no. 151): F0 `1LD` here, `1RE` there; apart from that, this machine is no. 151 mirrored, started in state D.
+  - [no. 159](#159): 1 transition different (state names of no. 159): F0 `1RA` here, `0LE` there; apart from that, this machine is no. 159, started in state A.
+  - [no. 160](#160): 1 transition different (state names of no. 160): F0 `1LD` here, `0RA` there; apart from that, this machine is no. 160 mirrored, started in state D.
+  - [no. 162](#162): 1 transition different (state names of no. 162): F0 `1LD` here, `0LE` there; apart from that, this machine is no. 162 mirrored, started in state D.
+  - [no. 166](#166): 1 transition different (state names of no. 166): F0 `1LD` here, `1RA` there; apart from that, this machine is no. 166 mirrored, started in state D.
+  - [no. 167](#167): 1 transition different (state names of no. 167): F0 `1LB` here, `0LB` there; apart from that, this machine is no. 167 mirrored, started in state B.
+  - [no. 178](#178): 1 transition different (state names of no. 178): F0 `1RA` here, `1LB` there; apart from that, this machine is no. 178, started in state A.
+  - [no. 181](#181): 1 transition different (state names of no. 181): B1 `0RF` here, `1RF` there; apart from that, this machine is no. 181 mirrored, started in state D.
+  - [no. 184](#184): 1 transition different (state names of no. 184): F0 `1RA` here, `0RA` there; apart from that, this machine is no. 184, started in state A.
+  - [no. 185](#185): 1 transition different (state names of no. 185): F0 `1LB` here, `1RD` there; apart from that, this machine is no. 185 mirrored, started in state B.
+  - [no. 186](#186): 1 transition different (state names of no. 186): F0 `1LD` here, `0LD` there; apart from that, this machine is no. 186 mirrored, started in state D.
+  - [no. 123](#123): 2 transitions different (state names of no. 123): A0 `1LE` here, `1RB` there, F1 `0RA` here, `1RA` there; apart from that, this machine is no. 123 mirrored, started in state E.
+  - [no. 150](#150): 2 transitions different (state names of no. 150): D1 `0LF` here, `1LF` there, F0 `1RA` here, `1LD` there; apart from that, this machine is no. 150, started in state A.
+  - [no. 153](#153): 2 transitions different (state names of no. 153): D1 `0LF` here, `1LF` there, F0 `1RA` here, `0RE` there; apart from that, this machine is no. 153, started in state A.
+  - [no. 155](#155): 2 transitions different (state names of no. 155): B1 `0RF` here, `1RF` there, F0 `1LD` here, `1RB` there; apart from that, this machine is no. 155 mirrored, started in state D.
+  - [no. 161](#161): 2 transitions different (state names of no. 161): B1 `0RF` here, `1RF` there, F0 `1LD` here, `0RB` there; apart from that, this machine is no. 161 mirrored, started in state D.
+  - [no. 163](#163): 2 transitions different (state names of no. 163): E1 `0RF` here, `1RF` there, F0 `1LB` here, `1RE` there; apart from that, this machine is no. 163 mirrored, started in state B.
+  - [no. 165](#165): 2 transitions different (state names of no. 165): E1 `0RF` here, `1RF` there, F0 `1LB` here, `0RC` there; apart from that, this machine is no. 165 mirrored, started in state B.
+  - [no. 169](#169): 2 transitions different (state names of no. 169): D1 `0LF` here, `1LF` there, F0 `1RA` here, `1LB` there; apart from that, this machine is no. 169, started in state A.
+  - [no. 170](#170): 2 transitions different (state names of no. 170): B1 `0RF` here, `1RF` there, F0 `1LD` here, `0LA` there; apart from that, this machine is no. 170 mirrored, started in state D.
+  - [no. 171](#171): 2 transitions different (state names of no. 171): B1 `0RF` here, `1RF` there, F0 `1LD` here, `1RE` there; apart from that, this machine is no. 171 mirrored, started in state D.
+  - [no. 173](#173): 2 transitions different (state names of no. 173): D1 `0LF` here, `1LF` there, F0 `1RA` here, `0LD` there; apart from that, this machine is no. 173, started in state A.
+  - [no. 174](#174): 2 transitions different (state names of no. 174): E1 `0RF` here, `1RF` there, F0 `1LB` here, `0RE` there; apart from that, this machine is no. 174 mirrored, started in state B.
+  - [no. 175](#175): 2 transitions different (state names of no. 175): B1 `0RF` here, `1RF` there, F0 `1LD` here, `0RE` there; apart from that, this machine is no. 175 mirrored, started in state D.
+  - [no. 180](#180): 2 transitions different (state names of no. 180): D1 `0LF` here, `1LF` there, F0 `1RA` here, `0LB` there; apart from that, this machine is no. 180, started in state A.
+  - [no. 183](#183): 2 transitions different (state names of no. 183): E1 `0RF` here, `1RF` there, F0 `1LB` here, `0LD` there; apart from that, this machine is no. 183 mirrored, started in state B.
+- diagram: 161,419 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1RA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="122"></a>
+## [122](#t122). `1RB0LD_1RC0RF_0LD0LE_1RF1LC_0LB1LE_0RA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 54, bbchallenge id 18251; Holdout Guide #65 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 168](#168): same table, other start: this machine is no. 168, started in state E.
+  - [no. 187](#187): same table, other start: this machine is no. 187, started in state C.
+- diagram: 177,118 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LD_1RC0RF_0LD0LE_1RF1LC_0LB1LE_0RA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="123"></a>
+## [123](#t123). `1RB---_0LC0LB_1RF0LD_1RE0RB_1LB0RC_0RD1RA` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 66, bbchallenge id 21561; Holdout Guide #78 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 169](#169): same table, other start: this machine is no. 169 mirrored, started in state F.
+  - [no. 171](#171): same table, other start: this machine is no. 171, started in state F.
+  - [no. 131](#131): 1 transition different (state names of no. 131): E1 `1RF` here, `0RF` there; apart from that, this machine is no. 131, started in state F.
+  - [no. 150](#150): 1 transition different (state names of no. 150): F0 `1LB` here, `1LD` there; apart from that, this machine is no. 150 mirrored, started in state F.
+  - [no. 151](#151): 1 transition different (state names of no. 151): B1 `1RF` here, `0RF` there; apart from that, this machine is no. 151, started in state F.
+  - [no. 153](#153): 1 transition different (state names of no. 153): F0 `1LB` here, `0RE` there; apart from that, this machine is no. 153 mirrored, started in state F.
+  - [no. 155](#155): 1 transition different (state names of no. 155): F0 `1RE` here, `1RB` there; apart from that, this machine is no. 155, started in state F.
+  - [no. 161](#161): 1 transition different (state names of no. 161): F0 `1RE` here, `0RB` there; apart from that, this machine is no. 161, started in state F.
+  - [no. 163](#163): 1 transition different (state names of no. 163): F0 `1RC` here, `1RE` there; apart from that, this machine is no. 163, started in state F.
+  - [no. 165](#165): 1 transition different (state names of no. 165): F0 `1RC` here, `0RC` there; apart from that, this machine is no. 165, started in state F.
+  - [no. 170](#170): 1 transition different (state names of no. 170): F0 `1RE` here, `0LA` there; apart from that, this machine is no. 170, started in state F.
+  - [no. 173](#173): 1 transition different (state names of no. 173): F0 `1LB` here, `0LD` there; apart from that, this machine is no. 173 mirrored, started in state F.
+  - [no. 174](#174): 1 transition different (state names of no. 174): F0 `1RC` here, `0RE` there; apart from that, this machine is no. 174, started in state F.
+  - [no. 175](#175): 1 transition different (state names of no. 175): F0 `1RE` here, `0RE` there; apart from that, this machine is no. 175, started in state F.
+  - [no. 178](#178): 1 transition different (state names of no. 178): D1 `1LF` here, `0LF` there; apart from that, this machine is no. 178 mirrored, started in state F.
+  - [no. 180](#180): 1 transition different (state names of no. 180): F0 `1LB` here, `0LB` there; apart from that, this machine is no. 180 mirrored, started in state F.
+  - [no. 181](#181): 1 transition different (state names of no. 181): F0 `1RE` here, `1LD` there; apart from that, this machine is no. 181, started in state F.
+  - [no. 183](#183): 1 transition different (state names of no. 183): F0 `1RC` here, `0LD` there; apart from that, this machine is no. 183, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of no. 119): B1 `1RF` here, `0RF` there, F0 `1RE` here, `0RC` there; apart from that, this machine is no. 119, started in state F.
+  - [no. 121](#121): 2 transitions different (state names of no. 121): D1 `1LF` here, `0LF` there, F0 `1LB` here, `1RA` there; apart from that, this machine is no. 121 mirrored, started in state F.
+  - [no. 126](#126): 2 transitions different (state names of no. 126): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0LC` there; apart from that, this machine is no. 126 mirrored, started in state F.
+  - [no. 127](#127): 2 transitions different (state names of no. 127): B1 `1RF` here, `0RF` there, F0 `1RE` here, `1LD` there; apart from that, this machine is no. 127, started in state F.
+  - [no. 128](#128): 2 transitions different (state names of no. 128): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0RB` there; apart from that, this machine is no. 128 mirrored, started in state F.
+  - [no. 133](#133): 2 transitions different (state names of no. 133): E1 `1RF` here, `0RF` there, F0 `1RC` here, `0RD` there; apart from that, this machine is no. 133, started in state F.
+  - [no. 135](#135): 2 transitions different (state names of no. 135): E1 `1RF` here, `0RF` there, F0 `1RC` here, `0LC` there; apart from that, this machine is no. 135, started in state F.
+  - [no. 139](#139): 2 transitions different (state names of no. 139): E1 `1RF` here, `0RF` there, F0 `1RC` here, `0RA` there; apart from that, this machine is no. 139, started in state F.
+  - [no. 142](#142): 2 transitions different (state names of no. 142): B0 `0RD` here, `0LB` there, C0 `1RF` here, `0RD` there; apart from that, this machine is no. 142, started in state C.
+  - [no. 143](#143): 2 transitions different (state names of no. 143): D1 `1LF` here, `0LF` there, F0 `1LB` here, `1LA` there; apart from that, this machine is no. 143 mirrored, started in state F.
+  - [no. 145](#145): 2 transitions different (state names of no. 145): E1 `1RF` here, `0RF` there, F0 `1RC` here, `0LA` there; apart from that, this machine is no. 145, started in state F.
+  - [no. 146](#146): 2 transitions different (state names of no. 146): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0RE` there; apart from that, this machine is no. 146 mirrored, started in state F.
+  - [no. 147](#147): 2 transitions different (state names of no. 147): D1 `1LF` here, `0LF` there, F0 `1LB` here, `1LC` there; apart from that, this machine is no. 147 mirrored, started in state F.
+  - [no. 149](#149): 2 transitions different (state names of no. 149): E1 `1RF` here, `0RF` there, F0 `1RC` here, `1LB` there; apart from that, this machine is no. 149, started in state F.
+  - [no. 159](#159): 2 transitions different (state names of no. 159): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0LE` there; apart from that, this machine is no. 159 mirrored, started in state F.
+  - [no. 160](#160): 2 transitions different (state names of no. 160): B1 `1RF` here, `0RF` there, F0 `1RE` here, `0RA` there; apart from that, this machine is no. 160, started in state F.
+  - [no. 162](#162): 2 transitions different (state names of no. 162): B1 `1RF` here, `0RF` there, F0 `1RE` here, `0LE` there; apart from that, this machine is no. 162, started in state F.
+  - [no. 166](#166): 2 transitions different (state names of no. 166): B1 `1RF` here, `0RF` there, F0 `1RE` here, `1RA` there; apart from that, this machine is no. 166, started in state F.
+  - [no. 167](#167): 2 transitions different (state names of no. 167): E1 `1RF` here, `0RF` there, F0 `1RC` here, `0LB` there; apart from that, this machine is no. 167, started in state F.
+  - [no. 176](#176): 2 transitions different (state names of no. 176): E0 `0RA` here, `0LE` there, F0 `1RC` here, `0RA` there; apart from that, this machine is no. 176, started in state F.
+  - [no. 184](#184): 2 transitions different (state names of no. 184): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0RA` there; apart from that, this machine is no. 184 mirrored, started in state F.
+  - [no. 185](#185): 2 transitions different (state names of no. 185): E1 `1RF` here, `0RF` there, F0 `1RC` here, `1RD` there; apart from that, this machine is no. 185, started in state F.
+  - [no. 186](#186): 2 transitions different (state names of no. 186): B1 `1RF` here, `0RF` there, F0 `1RE` here, `0LD` there; apart from that, this machine is no. 186, started in state F.
+- diagram: 199,066 steps, tape width 1002 cells
+
+<img src="diagrams/1RB---_0LC0LB_1RF0LD_1RE0RB_1LB0RC_0RD1RA.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="124"></a>
+## [124](#t124). `1RB1RA_1RC0RE_0RD1LE_0LE---_1LF0LC_0RA1LC` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 74, bbchallenge id 23160; Holdout Guide #86 ("Some structure seen", class "Unknown").
+- diagram: 621,500 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1RA_1RC0RE_0RD1LE_0LE---_1LF0LC_0RA1LC.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="125"></a>
+## [125](#t125). `1RB0LB_1LC1RE_1LA1LD_0RB1LF_1LA0RC_---1LC` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 77, bbchallenge id 24566; Holdout Guide #91 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 120](#120): same table, other start: this machine is no. 120 mirrored, started in state C.
+  - [no. 134](#134): 1 transition different (state names of no. 134): F1 `1RB` here, `1RD` there; apart from that, this machine is no. 134 mirrored, started in state C.
+  - [no. 137](#137): 1 transition different (state names of no. 137): F1 `1RA` here, `1RD` there; apart from that, this machine is no. 137 mirrored, started in state B.
+- diagram: 381,006 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LB_1LC1RE_1LA1LD_0RB1LF_1LA0RC_---1LC.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="126"></a>
+## [126](#t126). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 82, bbchallenge id 25702; Holdout Guide #97 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 133](#133): same table, other start: this machine is no. 133 mirrored, started in state B.
+  - [no. 160](#160): same table, other start: this machine is no. 160 mirrored, started in state D.
+  - [no. 119](#119): 1 transition different (state names of no. 119): F0 `0RA` here, `0RC` there; apart from that, this machine is no. 119 mirrored, started in state D.
+  - [no. 121](#121): 1 transition different (state names of no. 121): F0 `0LC` here, `1RA` there; apart from that, this machine is no. 121, started in state A.
+  - [no. 127](#127): 1 transition different (state names of no. 127): F0 `0RA` here, `1LD` there; apart from that, this machine is no. 127 mirrored, started in state D.
+  - [no. 128](#128): 1 transition different (state names of no. 128): F0 `0LC` here, `0RB` there; apart from that, this machine is no. 128, started in state A.
+  - [no. 131](#131): 1 transition different (state names of no. 131): F0 `0RD` here, `1RC` there; apart from that, this machine is no. 131 mirrored, started in state B.
+  - [no. 135](#135): 1 transition different (state names of no. 135): F0 `0RD` here, `0LC` there; apart from that, this machine is no. 135 mirrored, started in state B.
+  - [no. 139](#139): 1 transition different (state names of no. 139): F0 `0RD` here, `0RA` there; apart from that, this machine is no. 139 mirrored, started in state B.
+  - [no. 143](#143): 1 transition different (state names of no. 143): F0 `0LC` here, `1LA` there; apart from that, this machine is no. 143, started in state A.
+  - [no. 145](#145): 1 transition different (state names of no. 145): F0 `0RD` here, `0LA` there; apart from that, this machine is no. 145 mirrored, started in state B.
+  - [no. 146](#146): 1 transition different (state names of no. 146): F0 `0LC` here, `0RE` there; apart from that, this machine is no. 146, started in state A.
+  - [no. 147](#147): 1 transition different (state names of no. 147): F0 `0LC` here, `1LC` there; apart from that, this machine is no. 147, started in state A.
+  - [no. 149](#149): 1 transition different (state names of no. 149): F0 `0RD` here, `1LB` there; apart from that, this machine is no. 149 mirrored, started in state B.
+  - [no. 151](#151): 1 transition different (state names of no. 151): F0 `0RA` here, `1RE` there; apart from that, this machine is no. 151 mirrored, started in state D.
+  - [no. 159](#159): 1 transition different (state names of no. 159): F0 `0LC` here, `0LE` there; apart from that, this machine is no. 159, started in state A.
+  - [no. 162](#162): 1 transition different (state names of no. 162): F0 `0RA` here, `0LE` there; apart from that, this machine is no. 162 mirrored, started in state D.
+  - [no. 166](#166): 1 transition different (state names of no. 166): F0 `0RA` here, `1RA` there; apart from that, this machine is no. 166 mirrored, started in state D.
+  - [no. 167](#167): 1 transition different (state names of no. 167): F0 `0RD` here, `0LB` there; apart from that, this machine is no. 167 mirrored, started in state B.
+  - [no. 178](#178): 1 transition different (state names of no. 178): F0 `0LC` here, `1LB` there; apart from that, this machine is no. 178, started in state A.
+  - [no. 184](#184): 1 transition different (state names of no. 184): F0 `0LC` here, `0RA` there; apart from that, this machine is no. 184, started in state A.
+  - [no. 185](#185): 1 transition different (state names of no. 185): F0 `0RD` here, `1RD` there; apart from that, this machine is no. 185 mirrored, started in state B.
+  - [no. 186](#186): 1 transition different (state names of no. 186): F0 `0RA` here, `0LD` there; apart from that, this machine is no. 186 mirrored, started in state D.
+  - [no. 123](#123): 2 transitions different (state names of no. 123): A0 `0RC` here, `1RB` there, F1 `0RA` here, `1RA` there; apart from that, this machine is no. 123 mirrored, started in state E.
+  - [no. 150](#150): 2 transitions different (state names of no. 150): D1 `0LF` here, `1LF` there, F0 `0LC` here, `1LD` there; apart from that, this machine is no. 150, started in state A.
+  - [no. 153](#153): 2 transitions different (state names of no. 153): D1 `0LF` here, `1LF` there, F0 `0LC` here, `0RE` there; apart from that, this machine is no. 153, started in state A.
+  - [no. 155](#155): 2 transitions different (state names of no. 155): B1 `0RF` here, `1RF` there, F0 `0RA` here, `1RB` there; apart from that, this machine is no. 155 mirrored, started in state D.
+  - [no. 161](#161): 2 transitions different (state names of no. 161): B1 `0RF` here, `1RF` there, F0 `0RA` here, `0RB` there; apart from that, this machine is no. 161 mirrored, started in state D.
+  - [no. 163](#163): 2 transitions different (state names of no. 163): E1 `0RF` here, `1RF` there, F0 `0RD` here, `1RE` there; apart from that, this machine is no. 163 mirrored, started in state B.
+  - [no. 165](#165): 2 transitions different (state names of no. 165): E1 `0RF` here, `1RF` there, F0 `0RD` here, `0RC` there; apart from that, this machine is no. 165 mirrored, started in state B.
+  - [no. 169](#169): 2 transitions different (state names of no. 169): D1 `0LF` here, `1LF` there, F0 `0LC` here, `1LB` there; apart from that, this machine is no. 169, started in state A.
+  - [no. 170](#170): 2 transitions different (state names of no. 170): B1 `0RF` here, `1RF` there, F0 `0RA` here, `0LA` there; apart from that, this machine is no. 170 mirrored, started in state D.
+  - [no. 171](#171): 2 transitions different (state names of no. 171): B1 `0RF` here, `1RF` there, F0 `0RA` here, `1RE` there; apart from that, this machine is no. 171 mirrored, started in state D.
+  - [no. 173](#173): 2 transitions different (state names of no. 173): D1 `0LF` here, `1LF` there, F0 `0LC` here, `0LD` there; apart from that, this machine is no. 173, started in state A.
+  - [no. 174](#174): 2 transitions different (state names of no. 174): E1 `0RF` here, `1RF` there, F0 `0RD` here, `0RE` there; apart from that, this machine is no. 174 mirrored, started in state B.
+  - [no. 175](#175): 2 transitions different (state names of no. 175): B1 `0RF` here, `1RF` there, F0 `0RA` here, `0RE` there; apart from that, this machine is no. 175 mirrored, started in state D.
+  - [no. 180](#180): 2 transitions different (state names of no. 180): D1 `0LF` here, `1LF` there, F0 `0LC` here, `0LB` there; apart from that, this machine is no. 180, started in state A.
+  - [no. 181](#181): 2 transitions different (state names of no. 181): B1 `0RF` here, `1RF` there, F0 `0RA` here, `1LD` there; apart from that, this machine is no. 181 mirrored, started in state D.
+  - [no. 183](#183): 2 transitions different (state names of no. 183): E1 `0RF` here, `1RF` there, F0 `0RD` here, `0LD` there; apart from that, this machine is no. 183 mirrored, started in state B.
+- diagram: 184,881 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="127"></a>
+## [127](#t127). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1LD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 85, bbchallenge id 25839; Holdout Guide #100 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 121](#121): same table, other start: this machine is no. 121 mirrored, started in state C.
+  - [no. 149](#149): same table, other start: this machine is no. 149, started in state D.
+  - [no. 119](#119): 1 transition different (state names of no. 119): F0 `1LD` here, `0RC` there; apart from that, this machine is no. 119, started in state A.
+  - [no. 126](#126): 1 transition different (state names of no. 126): F0 `1RA` here, `0LC` there; apart from that, this machine is no. 126 mirrored, started in state C.
+  - [no. 128](#128): 1 transition different (state names of no. 128): F0 `1RA` here, `0RB` there; apart from that, this machine is no. 128 mirrored, started in state C.
+  - [no. 131](#131): 1 transition different (state names of no. 131): F0 `1LB` here, `1RC` there; apart from that, this machine is no. 131, started in state D.
+  - [no. 133](#133): 1 transition different (state names of no. 133): F0 `1LB` here, `0RD` there; apart from that, this machine is no. 133, started in state D.
+  - [no. 135](#135): 1 transition different (state names of no. 135): F0 `1LB` here, `0LC` there; apart from that, this machine is no. 135, started in state D.
+  - [no. 139](#139): 1 transition different (state names of no. 139): F0 `1LB` here, `0RA` there; apart from that, this machine is no. 139, started in state D.
+  - [no. 143](#143): 1 transition different (state names of no. 143): F0 `1RA` here, `1LA` there; apart from that, this machine is no. 143 mirrored, started in state C.
+  - [no. 145](#145): 1 transition different (state names of no. 145): F0 `1LB` here, `0LA` there; apart from that, this machine is no. 145, started in state D.
+  - [no. 146](#146): 1 transition different (state names of no. 146): F0 `1RA` here, `0RE` there; apart from that, this machine is no. 146 mirrored, started in state C.
+  - [no. 147](#147): 1 transition different (state names of no. 147): F0 `1RA` here, `1LC` there; apart from that, this machine is no. 147 mirrored, started in state C.
+  - [no. 151](#151): 1 transition different (state names of no. 151): F0 `1LD` here, `1RE` there; apart from that, this machine is no. 151, started in state A.
+  - [no. 159](#159): 1 transition different (state names of no. 159): F0 `1RA` here, `0LE` there; apart from that, this machine is no. 159 mirrored, started in state C.
+  - [no. 160](#160): 1 transition different (state names of no. 160): F0 `1LD` here, `0RA` there; apart from that, this machine is no. 160, started in state A.
+  - [no. 162](#162): 1 transition different (state names of no. 162): F0 `1LD` here, `0LE` there; apart from that, this machine is no. 162, started in state A.
+  - [no. 166](#166): 1 transition different (state names of no. 166): F0 `1LD` here, `1RA` there; apart from that, this machine is no. 166, started in state A.
+  - [no. 167](#167): 1 transition different (state names of no. 167): F0 `1LB` here, `0LB` there; apart from that, this machine is no. 167, started in state D.
+  - [no. 178](#178): 1 transition different (state names of no. 178): F0 `1RA` here, `1LB` there; apart from that, this machine is no. 178 mirrored, started in state C.
+  - [no. 181](#181): 1 transition different (state names of no. 181): B1 `0RF` here, `1RF` there; apart from that, this machine is no. 181, started in state A.
+  - [no. 184](#184): 1 transition different (state names of no. 184): F0 `1RA` here, `0RA` there; apart from that, this machine is no. 184 mirrored, started in state C.
+  - [no. 185](#185): 1 transition different (state names of no. 185): F0 `1LB` here, `1RD` there; apart from that, this machine is no. 185, started in state D.
+  - [no. 186](#186): 1 transition different (state names of no. 186): F0 `1LD` here, `0LD` there; apart from that, this machine is no. 186, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of no. 123): A0 `1LE` here, `1RB` there, F1 `0RA` here, `1RA` there; apart from that, this machine is no. 123, started in state C.
+  - [no. 150](#150): 2 transitions different (state names of no. 150): D1 `0LF` here, `1LF` there, F0 `1RA` here, `1LD` there; apart from that, this machine is no. 150 mirrored, started in state C.
+  - [no. 153](#153): 2 transitions different (state names of no. 153): D1 `0LF` here, `1LF` there, F0 `1RA` here, `0RE` there; apart from that, this machine is no. 153 mirrored, started in state C.
+  - [no. 155](#155): 2 transitions different (state names of no. 155): B1 `0RF` here, `1RF` there, F0 `1LD` here, `1RB` there; apart from that, this machine is no. 155, started in state A.
+  - [no. 161](#161): 2 transitions different (state names of no. 161): B1 `0RF` here, `1RF` there, F0 `1LD` here, `0RB` there; apart from that, this machine is no. 161, started in state A.
+  - [no. 163](#163): 2 transitions different (state names of no. 163): E1 `0RF` here, `1RF` there, F0 `1LB` here, `1RE` there; apart from that, this machine is no. 163, started in state D.
+  - [no. 165](#165): 2 transitions different (state names of no. 165): E1 `0RF` here, `1RF` there, F0 `1LB` here, `0RC` there; apart from that, this machine is no. 165, started in state D.
+  - [no. 169](#169): 2 transitions different (state names of no. 169): D1 `0LF` here, `1LF` there, F0 `1RA` here, `1LB` there; apart from that, this machine is no. 169 mirrored, started in state C.
+  - [no. 170](#170): 2 transitions different (state names of no. 170): B1 `0RF` here, `1RF` there, F0 `1LD` here, `0LA` there; apart from that, this machine is no. 170, started in state A.
+  - [no. 171](#171): 2 transitions different (state names of no. 171): B1 `0RF` here, `1RF` there, F0 `1LD` here, `1RE` there; apart from that, this machine is no. 171, started in state A.
+  - [no. 173](#173): 2 transitions different (state names of no. 173): D1 `0LF` here, `1LF` there, F0 `1RA` here, `0LD` there; apart from that, this machine is no. 173 mirrored, started in state C.
+  - [no. 174](#174): 2 transitions different (state names of no. 174): E1 `0RF` here, `1RF` there, F0 `1LB` here, `0RE` there; apart from that, this machine is no. 174, started in state D.
+  - [no. 175](#175): 2 transitions different (state names of no. 175): B1 `0RF` here, `1RF` there, F0 `1LD` here, `0RE` there; apart from that, this machine is no. 175, started in state A.
+  - [no. 180](#180): 2 transitions different (state names of no. 180): D1 `0LF` here, `1LF` there, F0 `1RA` here, `0LB` there; apart from that, this machine is no. 180 mirrored, started in state C.
+  - [no. 183](#183): 2 transitions different (state names of no. 183): E1 `0RF` here, `1RF` there, F0 `1LB` here, `0LD` there; apart from that, this machine is no. 183, started in state D.
+- diagram: 158,564 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1LD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="128"></a>
+## [128](#t128). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 89, bbchallenge id 26817; Holdout Guide #105 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 135](#135): same table, other start: this machine is no. 135 mirrored, started in state B.
+  - [no. 162](#162): same table, other start: this machine is no. 162 mirrored, started in state D.
+  - [no. 119](#119): 1 transition different (state names of no. 119): F0 `0LE` here, `0RC` there; apart from that, this machine is no. 119 mirrored, started in state D.
+  - [no. 121](#121): 1 transition different (state names of no. 121): F0 `0RB` here, `1RA` there; apart from that, this machine is no. 121, started in state A.
+  - [no. 126](#126): 1 transition different (state names of no. 126): F0 `0RB` here, `0LC` there; apart from that, this machine is no. 126, started in state A.
+  - [no. 127](#127): 1 transition different (state names of no. 127): F0 `0LE` here, `1LD` there; apart from that, this machine is no. 127 mirrored, started in state D.
+  - [no. 131](#131): 1 transition different (state names of no. 131): F0 `0LC` here, `1RC` there; apart from that, this machine is no. 131 mirrored, started in state B.
+  - [no. 133](#133): 1 transition different (state names of no. 133): F0 `0LC` here, `0RD` there; apart from that, this machine is no. 133 mirrored, started in state B.
+  - [no. 139](#139): 1 transition different (state names of no. 139): F0 `0LC` here, `0RA` there; apart from that, this machine is no. 139 mirrored, started in state B.
+  - [no. 143](#143): 1 transition different (state names of no. 143): F0 `0RB` here, `1LA` there; apart from that, this machine is no. 143, started in state A.
+  - [no. 145](#145): 1 transition different (state names of no. 145): F0 `0LC` here, `0LA` there; apart from that, this machine is no. 145 mirrored, started in state B.
+  - [no. 146](#146): 1 transition different (state names of no. 146): F0 `0RB` here, `0RE` there; apart from that, this machine is no. 146, started in state A.
+  - [no. 147](#147): 1 transition different (state names of no. 147): F0 `0RB` here, `1LC` there; apart from that, this machine is no. 147, started in state A.
+  - [no. 149](#149): 1 transition different (state names of no. 149): F0 `0LC` here, `1LB` there; apart from that, this machine is no. 149 mirrored, started in state B.
+  - [no. 151](#151): 1 transition different (state names of no. 151): F0 `0LE` here, `1RE` there; apart from that, this machine is no. 151 mirrored, started in state D.
+  - [no. 159](#159): 1 transition different (state names of no. 159): F0 `0RB` here, `0LE` there; apart from that, this machine is no. 159, started in state A.
+  - [no. 160](#160): 1 transition different (state names of no. 160): F0 `0LE` here, `0RA` there; apart from that, this machine is no. 160 mirrored, started in state D.
+  - [no. 166](#166): 1 transition different (state names of no. 166): F0 `0LE` here, `1RA` there; apart from that, this machine is no. 166 mirrored, started in state D.
+  - [no. 167](#167): 1 transition different (state names of no. 167): F0 `0LC` here, `0LB` there; apart from that, this machine is no. 167 mirrored, started in state B.
+  - [no. 178](#178): 1 transition different (state names of no. 178): F0 `0RB` here, `1LB` there; apart from that, this machine is no. 178, started in state A.
+  - [no. 184](#184): 1 transition different (state names of no. 184): F0 `0RB` here, `0RA` there; apart from that, this machine is no. 184, started in state A.
+  - [no. 185](#185): 1 transition different (state names of no. 185): F0 `0LC` here, `1RD` there; apart from that, this machine is no. 185 mirrored, started in state B.
+  - [no. 186](#186): 1 transition different (state names of no. 186): F0 `0LE` here, `0LD` there; apart from that, this machine is no. 186 mirrored, started in state D.
+  - [no. 123](#123): 2 transitions different (state names of no. 123): A0 `0LB` here, `1RB` there, F1 `0RA` here, `1RA` there; apart from that, this machine is no. 123 mirrored, started in state E.
+  - [no. 150](#150): 2 transitions different (state names of no. 150): D1 `0LF` here, `1LF` there, F0 `0RB` here, `1LD` there; apart from that, this machine is no. 150, started in state A.
+  - [no. 153](#153): 2 transitions different (state names of no. 153): D1 `0LF` here, `1LF` there, F0 `0RB` here, `0RE` there; apart from that, this machine is no. 153, started in state A.
+  - [no. 155](#155): 2 transitions different (state names of no. 155): B1 `0RF` here, `1RF` there, F0 `0LE` here, `1RB` there; apart from that, this machine is no. 155 mirrored, started in state D.
+  - [no. 161](#161): 2 transitions different (state names of no. 161): B1 `0RF` here, `1RF` there, F0 `0LE` here, `0RB` there; apart from that, this machine is no. 161 mirrored, started in state D.
+  - [no. 163](#163): 2 transitions different (state names of no. 163): E1 `0RF` here, `1RF` there, F0 `0LC` here, `1RE` there; apart from that, this machine is no. 163 mirrored, started in state B.
+  - [no. 165](#165): 2 transitions different (state names of no. 165): E1 `0RF` here, `1RF` there, F0 `0LC` here, `0RC` there; apart from that, this machine is no. 165 mirrored, started in state B.
+  - [no. 169](#169): 2 transitions different (state names of no. 169): D1 `0LF` here, `1LF` there, F0 `0RB` here, `1LB` there; apart from that, this machine is no. 169, started in state A.
+  - [no. 170](#170): 2 transitions different (state names of no. 170): B1 `0RF` here, `1RF` there, F0 `0LE` here, `0LA` there; apart from that, this machine is no. 170 mirrored, started in state D.
+  - [no. 171](#171): 2 transitions different (state names of no. 171): B1 `0RF` here, `1RF` there, F0 `0LE` here, `1RE` there; apart from that, this machine is no. 171 mirrored, started in state D.
+  - [no. 173](#173): 2 transitions different (state names of no. 173): D1 `0LF` here, `1LF` there, F0 `0RB` here, `0LD` there; apart from that, this machine is no. 173, started in state A.
+  - [no. 174](#174): 2 transitions different (state names of no. 174): E1 `0RF` here, `1RF` there, F0 `0LC` here, `0RE` there; apart from that, this machine is no. 174 mirrored, started in state B.
+  - [no. 175](#175): 2 transitions different (state names of no. 175): B1 `0RF` here, `1RF` there, F0 `0LE` here, `0RE` there; apart from that, this machine is no. 175 mirrored, started in state D.
+  - [no. 180](#180): 2 transitions different (state names of no. 180): D1 `0LF` here, `1LF` there, F0 `0RB` here, `0LB` there; apart from that, this machine is no. 180, started in state A.
+  - [no. 181](#181): 2 transitions different (state names of no. 181): B1 `0RF` here, `1RF` there, F0 `0LE` here, `1LD` there; apart from that, this machine is no. 181 mirrored, started in state D.
+  - [no. 183](#183): 2 transitions different (state names of no. 183): E1 `0RF` here, `1RF` there, F0 `0LC` here, `0LD` there; apart from that, this machine is no. 183 mirrored, started in state B.
+- diagram: 187,142 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="129"></a>
+## [129](#t129). `1RB1LD_1LC0RE_1LA0LD_0LB0LE_0RB0LF_1RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 90, bbchallenge id 26895; Holdout Guide #106 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 118](#118): same table, other start: this machine is no. 118 mirrored, started in state C.
+  - [no. 140](#140): same table, other start: this machine is no. 140, started in state E.
+  - [no. 144](#144): same table, other start: this machine is no. 144 mirrored, started in state B.
+- diagram: 186,759 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1LD_1LC0RE_1LA0LD_0LB0LE_0RB0LF_1RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="130"></a>
+## [130](#t130). `1RB0LE_1RC0LB_1RD1RF_1RE0RB_1LA0RD_0RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 9, bbchallenge id 3006; Holdout Guide #11 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 2 transitions different (state names of this machine): A0 `1RB` here, `1LD` there, B1 `0LB` here, `0LA` there; apart from that, no. 117 is this machine, started in state B.
+- diagram: 301,616 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LE_1RC0LB_1RD1RF_1RE0RB_1LA0RD_0RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="131"></a>
+## [131](#t131). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 46, bbchallenge id 13768; Holdout Guide #52 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `1RC` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `1RC` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 123](#123): 1 transition different (state names of this machine): E1 `0RF` here, `1RF` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `1RC` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `1RC` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `1RC` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+- diagram: 186,328 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="132"></a>
+## [132](#t132). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RD1LF_0LA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 48, bbchallenge id 14847; Holdout Guide #54 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RD` here, `1LC` there; apart from that, no. 117 is this machine mirrored, started in state D.
+- diagram: 272,489 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RD1LF_0LA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="133"></a>
+## [133](#t133). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 57, bbchallenge id 18495; Holdout Guide #68 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 126](#126): same table, other start: no. 126 is this machine mirrored, started in state B.
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0RD` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0RD` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0RD` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0RD` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+  - [no. 123](#123): 2 transitions different (state names of this machine): E1 `0RF` here, `1RF` there, F0 `0RD` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 193,188 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="134"></a>
+## [134](#t134). `1RB1LD_1RC1RE_1LA0RA_1RC0LB_0LA1RF_---1RD` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 58, bbchallenge id 19219; Holdout Guide #69 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 120](#120): 1 transition different (state names of this machine): F1 `1RD` here, `1RB` there; apart from that, no. 120 is this machine, started in state A.
+  - [no. 125](#125): 1 transition different (state names of this machine): F1 `1RD` here, `1RB` there; apart from that, no. 125 is this machine mirrored, started in state C.
+- diagram: 353,162 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1LD_1RC1RE_1LA0RA_1RC0LB_0LA1RF_---1RD.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="135"></a>
+## [135](#t135). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 60, bbchallenge id 19849; Holdout Guide #71 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 128](#128): same table, other start: no. 128 is this machine mirrored, started in state B.
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LC` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LC` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0LC` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0LC` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 123](#123): 2 transitions different (state names of this machine): E1 `0RF` here, `1RF` there, F0 `0LC` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 201,771 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="136"></a>
+## [136](#t136). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RB1LF_0LA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 120, bbchallenge id 37843; Holdout Guide #145 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RB` here, `1LC` there; apart from that, no. 117 is this machine mirrored, started in state D.
+- diagram: 191,001 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RB1LF_0LA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="137"></a>
+## [137](#t137). `1RB1RE_1LC0RC_1RA1LD_1RB0LA_0LC1RF_---1RD` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 141, bbchallenge id 44531; Holdout Guide #166 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 120](#120): 1 transition different (state names of this machine): F1 `1RD` here, `1RA` there; apart from that, no. 120 is this machine, started in state C.
+  - [no. 125](#125): 1 transition different (state names of this machine): F1 `1RD` here, `1RA` there; apart from that, no. 125 is this machine mirrored, started in state B.
+- diagram: 273,118 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1RE_1LC0RC_1RA1LD_1RB0LA_0LC1RF_---1RD.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="138"></a>
+## [138](#t138). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1LC1LF_0LA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 143, bbchallenge id 44840; Holdout Guide #168 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): same table, other start: no. 117 is this machine mirrored, started in state D.
+- diagram: 180,960 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_1RC0RA_1LA0LD_1LE0RB_1LC1LF_0LA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="139"></a>
+## [139](#t139). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 145, bbchallenge id 45197; Holdout Guide #170 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): same table, other start: no. 119 is this machine, started in state D.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0RA` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0RA` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0RA` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0RA` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+  - [no. 123](#123): 2 transitions different (state names of this machine): E1 `0RF` here, `1RF` there, F0 `0RA` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 202,592 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="140"></a>
+## [140](#t140). `1RB---_0RC0LA_1LD0RB_1LE0LF_1RC1LF_0LC0LB` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 153, bbchallenge id 49413; Holdout Guide #182 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 118](#118): same table, other start: no. 118 is this machine mirrored, started in state C.
+  - [no. 129](#129): same table, other start: no. 129 is this machine, started in state E.
+- diagram: 162,970 steps, tape width 1002 cells
+
+<img src="diagrams/1RB---_0RC0LA_1LD0RB_1LE0LF_1RC1LF_0LC0LB.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="141"></a>
+## [141](#t141). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RD1LF_0LC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 171, bbchallenge id 54407; Holdout Guide #200 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RD` here, `1LB` there; apart from that, no. 117 is this machine mirrored, started in state D.
+- diagram: 233,226 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RD1LF_0LC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="142"></a>
+## [142](#t142). `1RB0LD_0LB1RC_0RD---_1RE0RF_1LF0RA_0LA0LF` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 172, bbchallenge id 54516; Holdout Guide #201 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 2 transitions different (state names of this machine): B0 `0LB` here, `0RD` there, B1 `1RC` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of this machine): B0 `0LB` here, `0RD` there, C0 `0RD` here, `1RF` there; apart from that, no. 123 is this machine, started in state C.
+- diagram: 182,005 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LD_0LB1RC_0RD---_1RE0RF_1LF0RA_0LA0LF.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="143"></a>
+## [143](#t143). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 182, bbchallenge id 58579; Holdout Guide #213 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `1LA` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `1LA` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `1LA` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `1LA` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `1LA` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of this machine): D1 `0LF` here, `1LF` there, F0 `1LA` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+- diagram: 187,228 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="144"></a>
+## [144](#t144). `1RB0RF_1LC1RF_1RA0LD_0LC0RE_1LD---_0RC0RD` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 183, bbchallenge id 58767; Holdout Guide #214 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 118](#118): same table, other start: no. 118 is this machine, started in state C.
+  - [no. 129](#129): same table, other start: no. 129 is this machine mirrored, started in state B.
+- diagram: 164,974 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RF_1LC1RF_1RA0LD_0LC0RE_1LD---_0RC0RD.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="145"></a>
+## [145](#t145). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 185, bbchallenge id 59221; Holdout Guide #216 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LA` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LA` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0LA` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0LA` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0LA` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+  - [no. 123](#123): 2 transitions different (state names of this machine): E1 `0RF` here, `1RF` there, F0 `0LA` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 186,326 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="146"></a>
+## [146](#t146). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 188, bbchallenge id 59893; Holdout Guide #219 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0RE` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0RE` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0RE` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0RE` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0RE` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of this machine): D1 `0LF` here, `1LF` there, F0 `0RE` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+- diagram: 156,418 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="147"></a>
+## [147](#t147). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 197, bbchallenge id 65180; Holdout Guide #232 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `1LC` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `1LC` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `1LC` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `1LC` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `1LC` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of this machine): D1 `0LF` here, `1LF` there, F0 `1LC` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+- diagram: 197,372 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="148"></a>
+## [148](#t148). `1RB0LB_1RC1LD_1LD0RD_1LE0RC_1LF---_0LA1RF` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 205, bbchallenge id 66567; Holdout Guide #243 ("Little known", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 116](#116): same table, other start: no. 116 is this machine mirrored, started in state C.
+- diagram: 1,201,652 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LB_1RC1LD_1LD0RD_1LE0RC_1LF---_0LA1RF.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="149"></a>
+## [149](#t149). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1LB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 209, bbchallenge id 67596; Holdout Guide #248 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 121](#121): same table, other start: no. 121 is this machine mirrored, started in state B.
+  - [no. 127](#127): same table, other start: no. 127 is this machine, started in state D.
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `1LB` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `1LB` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `1LB` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+  - [no. 123](#123): 2 transitions different (state names of this machine): E1 `0RF` here, `1RF` there, F0 `1LB` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 180,626 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1LB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="150"></a>
+## [150](#t150). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 210, bbchallenge id 67635; Holdout Guide #249 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `1LD` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LD` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LD` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LD` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LD` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LD` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+- diagram: 156,906 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="151"></a>
+## [151](#t151). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 221, bbchallenge id 69987; Holdout Guide #263 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `1RE` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `1RE` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 123](#123): 1 transition different (state names of this machine): B1 `0RF` here, `1RF` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `1RE` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `1RE` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `1RE` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+- diagram: 139,411 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="152"></a>
+## [152](#t152). `1RB0LC_1LA1RF_1LD0LE_1RE0RA_1LC0RD_0RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 230, bbchallenge id 71372; Holdout Guide #272 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 1 transition different (state names of this machine): B0 `1LA` here, `1RD` there; apart from that, no. 117 is this machine, started in state A.
+- diagram: 274,980 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_1LA1RF_1LD0LE_1RE0RA_1LC0RD_0RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="153"></a>
+## [153](#t153). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 233, bbchallenge id 72107; Holdout Guide #276 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RE` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0RE` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0RE` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0RE` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0RE` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0RE` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+- diagram: 158,128 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="154"></a>
+## [154](#t154). `1RB1RF_1RC0RE_1LD0RB_1RE0LC_1RA0LE_0RC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 241, bbchallenge id 75404; Holdout Guide #287 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 2 transitions different (state names of this machine): D0 `1RE` here, `1LB` there, E1 `0LE` here, `0LD` there; apart from that, no. 117 is this machine, started in state E.
+- diagram: 228,807 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1RF_1RC0RE_1LD0RB_1RE0LC_1RA0LE_0RC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="155"></a>
+## [155](#t155). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 252, bbchallenge id 79009; Holdout Guide #298 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `1RB` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RB` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RB` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 126](#126): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RB` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RB` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RB` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+- diagram: 152,861 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="156"></a>
+## [156](#t156). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LC1RF_0RB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 260, bbchallenge id 84927; Holdout Guide #310 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 1 transition different (state names of this machine): E0 `1LC` here, `1RA` there; apart from that, no. 117 is this machine, started in state D.
+- diagram: 159,579 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LC1RF_0RB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="157"></a>
+## [157](#t157). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RA1LF_0LC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 262, bbchallenge id 86275; Holdout Guide #313 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RA` here, `1LB` there; apart from that, no. 117 is this machine mirrored, started in state D.
+- diagram: 146,939 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RA1LF_0LC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="158"></a>
+## [158](#t158). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1RA1RF_0RB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 280, bbchallenge id 93459; Holdout Guide #332 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): same table, other start: no. 117 is this machine, started in state D.
+- diagram: 165,504 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RD_1LC0RA_1LA0LB_1RE0LC_1RA1RF_0RB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="159"></a>
+## [159](#t159). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 281, bbchallenge id 93836; Holdout Guide #333 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): same table, other start: no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LE` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0LE` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0LE` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0LE` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of this machine): D1 `0LF` here, `1LF` there, F0 `0LE` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+- diagram: 187,248 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="160"></a>
+## [160](#t160). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 282, bbchallenge id 94115; Holdout Guide #334 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 126](#126): same table, other start: no. 126 is this machine mirrored, started in state D.
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0RA` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0RA` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0RA` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0RA` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+  - [no. 123](#123): 2 transitions different (state names of this machine): B1 `0RF` here, `1RF` there, F0 `0RA` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 163,130 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="161"></a>
+## [161](#t161). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 283, bbchallenge id 95020; Holdout Guide #335 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RB` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RB` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RB` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 126](#126): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RB` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RB` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RB` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+- diagram: 179,226 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="162"></a>
+## [162](#t162). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 286, bbchallenge id 95740; Holdout Guide #338 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 128](#128): same table, other start: no. 128 is this machine mirrored, started in state D.
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LE` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LE` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0LE` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0LE` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of this machine): B1 `0RF` here, `1RF` there, F0 `0LE` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 181,285 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="163"></a>
+## [163](#t163). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_1RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 287, bbchallenge id 95904; Holdout Guide #340 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `1RE` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `1RE` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `1RE` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `1RE` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `1RE` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `1RE` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+- diagram: 198,205 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_1RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="164"></a>
+## [164](#t164). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1LB1LF_0LC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 289, bbchallenge id 95984; Holdout Guide #342 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): same table, other start: no. 117 is this machine mirrored, started in state D.
+- diagram: 151,003 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0LD_1RA0LB_1LE0RA_1LB1LF_0LC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="165"></a>
+## [165](#t165). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RC---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 292, bbchallenge id 97237; Holdout Guide #346 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RC` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RC` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RC` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RC` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RC` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RC` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+- diagram: 198,207 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RC---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="166"></a>
+## [166](#t166). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 293, bbchallenge id 97302; Holdout Guide #347 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `1RA` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `1RA` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `1RA` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `1RA` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `1RA` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+  - [no. 123](#123): 2 transitions different (state names of this machine): B1 `0RF` here, `1RF` there, F0 `1RA` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 193,775 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="167"></a>
+## [167](#t167). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 305, bbchallenge id 99697; Holdout Guide #359 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LB` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LB` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0LB` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0LB` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0LB` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+  - [no. 123](#123): 2 transitions different (state names of this machine): E1 `0RF` here, `1RF` there, F0 `0LB` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 186,054 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="168"></a>
+## [168](#t168). `1RB0RD_0LC0LF_1RD1LB_0RE---_1RA0LC_0LA1LF` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 323, bbchallenge id 106698; Holdout Guide #381 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 122](#122): same table, other start: no. 122 is this machine, started in state E.
+- diagram: 189,771 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RD_0LC0LF_1RD1LB_0RE---_1RA0LC_0LA1LF.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="169"></a>
+## [169](#t169). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 343, bbchallenge id 114051; Holdout Guide #403 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): same table, other start: no. 123 is this machine mirrored, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LB` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LB` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+- diagram: 158,130 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="170"></a>
+## [170](#t170). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0LA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 345, bbchallenge id 114464; Holdout Guide #406 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0LA` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0LA` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0LA` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 126](#126): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0LA` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0LA` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0LA` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+- diagram: 181,377 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0LA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="171"></a>
+## [171](#t171). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 347, bbchallenge id 115768; Holdout Guide #408 ("Reported by others", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): same table, other start: no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RE` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RE` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 126](#126): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RE` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RE` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RE` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+- diagram: 151,357 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="172"></a>
+## [172](#t172). `1RB0LE_1LC0RA_1LD0RC_1LE1LF_1LA0LC_0LA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 361, bbchallenge id 122192; Holdout Guide #423 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 2 transitions different (state names of this machine): B0 `1LC` here, `1RE` there, C1 `0RC` here, `0RB` there; apart from that, no. 117 is this machine mirrored, started in state C.
+- diagram: 266,262 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LE_1LC0RA_1LD0RC_1LE1LF_1LA0LC_0LA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="173"></a>
+## [173](#t173). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 397, bbchallenge id 132708; Holdout Guide #468 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0LD` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LD` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LD` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LD` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LD` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LD` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+- diagram: 185,443 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="174"></a>
+## [174](#t174). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 401, bbchallenge id 134083; Holdout Guide #474 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RE` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RE` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RE` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RE` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RE` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RE` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+- diagram: 199,077 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="175"></a>
+## [175](#t175). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RE---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 407, bbchallenge id 136458; Holdout Guide #480 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RE` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RE` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RE` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 126](#126): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RE` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RE` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RE` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+- diagram: 152,863 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RE---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="176"></a>
+## [176](#t176). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0LE1RF_0RA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 429, bbchallenge id 144992; Holdout Guide #505 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 2 transitions different (state names of this machine): E0 `0LE` here, `0RA` there, E1 `1RF` here, `0RF` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 123](#123): 2 transitions different (state names of this machine): E0 `0LE` here, `0RA` there, F0 `0RA` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 239,257 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0LE1RF_0RA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="177"></a>
+## [177](#t177). `1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 456, bbchallenge id 154944; Holdout Guide #535 ("Little known", class "Chaotic Fractal Type 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 115](#115): same table, other start: no. 115 is this machine mirrored, started in state B.
+- diagram: 172,251 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="178"></a>
+## [178](#t178). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 461, bbchallenge id 156951; Holdout Guide #541 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `1LB` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `1LB` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 123](#123): 1 transition different (state names of this machine): D1 `0LF` here, `1LF` there; apart from that, no. 123 is this machine mirrored, started in state F.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `1LB` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `1LB` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `1LB` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+- diagram: 156,422 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="179"></a>
+## [179](#t179). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LD1RF_0RB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 465, bbchallenge id 157647; Holdout Guide #545 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 1 transition different (state names of this machine): E0 `1LD` here, `1RA` there; apart from that, no. 117 is this machine, started in state D.
+- diagram: 224,526 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LD1RF_0RB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="180"></a>
+## [180](#t180). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LB---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 470, bbchallenge id 159639; Holdout Guide #550 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0LB` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LB` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LB` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LB` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LB` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LB` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+- diagram: 156,908 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LB---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="181"></a>
+## [181](#t181). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1LD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 482, bbchallenge id 164766; Holdout Guide #563 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 121](#121): 1 transition different (state names of this machine): B1 `1RF` here, `0RF` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `1LD` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 127](#127): 1 transition different (state names of this machine): B1 `1RF` here, `0RF` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1LD` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 126](#126): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1LD` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 128](#128): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1LD` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+- diagram: 139,411 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1LD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="182"></a>
+## [182](#t182). `1RB1LC_1LA0RE_0LD---_1RE0LF_1RF0RD_1LD0LB` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 487, bbchallenge id 166700; Holdout Guide #570 ("Some structure seen", class "Chaotic Bell Class 3").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 117](#117): 1 transition different (state names of this machine): A0 `1RB` here, `1LF` there; apart from that, no. 117 is this machine mirrored, started in state B.
+- diagram: 284,958 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1LC_1LA0RE_0LD---_1RE0LF_1RF0RD_1LD0LB.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="183"></a>
+## [183](#t183). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0LD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 491, bbchallenge id 168729; Holdout Guide #575 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 123](#123): 1 transition different (state names of this machine): F0 `0LD` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+  - [no. 119](#119): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0LD` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0LD` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0LD` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0LD` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0LD` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+- diagram: 202,578 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0LD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="184"></a>
+## [184](#t184). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RA---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 495, bbchallenge id 170624; Holdout Guide #580 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0RA` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0RA` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0RA` here, `0LC` there; apart from that, no. 126 is this machine, started in state A.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0RA` here, `1RA` there; apart from that, no. 127 is this machine mirrored, started in state C.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0RA` here, `0RB` there; apart from that, no. 128 is this machine, started in state A.
+  - [no. 123](#123): 2 transitions different (state names of this machine): D1 `0LF` here, `1LF` there, F0 `0RA` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
+- diagram: 156,094 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RA---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="185"></a>
+## [185](#t185). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 496, bbchallenge id 172498; Holdout Guide #582 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `1RD` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `1RD` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `1RD` here, `0RD` there; apart from that, no. 126 is this machine mirrored, started in state B.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `1RD` here, `1LB` there; apart from that, no. 127 is this machine, started in state D.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `1RD` here, `0LC` there; apart from that, no. 128 is this machine mirrored, started in state B.
+  - [no. 123](#123): 2 transitions different (state names of this machine): E1 `0RF` here, `1RF` there, F0 `1RD` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 183,716 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="186"></a>
+## [186](#t186). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LD---` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 498, bbchallenge id 173562; Holdout Guide #586 ("Some structure seen", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LD` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
+  - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LD` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
+  - [no. 126](#126): 1 transition different (state names of this machine): F0 `0LD` here, `0RA` there; apart from that, no. 126 is this machine mirrored, started in state D.
+  - [no. 127](#127): 1 transition different (state names of this machine): F0 `0LD` here, `1LD` there; apart from that, no. 127 is this machine, started in state A.
+  - [no. 128](#128): 1 transition different (state names of this machine): F0 `0LD` here, `0LE` there; apart from that, no. 128 is this machine mirrored, started in state D.
+  - [no. 123](#123): 2 transitions different (state names of this machine): B1 `0RF` here, `1RF` there, F0 `0LD` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
+- diagram: 139,173 steps, tape width 1002 cells
+
+<img src="diagrams/1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LD---.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="187"></a>
+## [187](#t187). `1RB1LE_0RC---_1RD0LA_1RE0RB_0LA0LF_0LD1LF` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- Holdout list of 515: position 502, bbchallenge id 174393; Holdout Guide #590 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
+  - [no. 122](#122): same table, other start: no. 122 is this machine, started in state C.
+- diagram: 193,464 steps, tape width 1002 cells
+
+<img src="diagrams/1RB1LE_0RC---_1RD0LA_1RE0RB_0LA0LF_0LD1LF.png" alt="space-time diagram" height="350">
 
 </details>
