@@ -130,43 +130,43 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | group | machine (first member) | members | class |
 |---|---|---|---|
 | 1 | `1RB1LD_1LC0RF_0RD0LB`<br>`1LB0LE_1LA---_0RA0RF` | #5: start A, **halts: open PR [#91](https://github.com/ccz181078/busycoq/pull/91)**<br>#286: start D, mirrored, **halts: open PR [#88](https://github.com/ccz181078/busycoq/pull/88)** | Bouncer + Chaotic Edge |
-| 2 | `1RB1LE_0RC1RC_0RD0RB`<br>`1RE0RF_1LA0LE_---1RB` | #7: start A, structure<br>#535: start E, mirrored, structure | Chaotic Fractal Type 1 |
-| 3 | `1RB0LE_1RC0LB_1RD1RF`<br>`1RE0RB_1LA0RD_0RE---` | #11: start A, structure<br>#287: start C, structure<br>#423: start E, mirrored, structure | Chaotic Bell Class 3 |
+| 2 | `1RB1LE_0RC1RC_0RD0RB`<br>`1RE0RF_1LA0LE_---1RB` | #7 = [115](#115): start A, structure<br>#535 = [177](#177): start E, mirrored, structure | Chaotic Fractal Type 1 |
+| 3 | `1RB0LE_1RC0LB_1RD1RF`<br>`1RE0RB_1LA0RD_0RE---` | #11 = [130](#130): start A, structure<br>#287 = [154](#154): start C, structure<br>#423 = [172](#172): start E, mirrored, structure | Chaotic Bell Class 3 |
 | 4 | `1RB1LF_1LC1RD_1RA1LA`<br>`0RA0RE_0RC---_1RF0LC` | #12 = [73](#73): start A, lottery<br>#84 = [72](#72): start B, mirrored, lottery<br>#440 = [97](#97): start C, lottery | Bell-like |
-| 5 | `1RB0LB_1RC0LA_1RD---`<br>`0RE1LD_1LF0RF_1LA1RB` | #13: start A<br>#243: start E, mirrored | Skelet 1-like Class 1 |
-| 6 | `1RB0LE_1RC1RF_1RD0RA`<br>`1LE0RC_1LC0LD_0RD---` | #17: start A, structure<br>#168: start D, mirrored, structure<br>#332: start C, structure<br>#342: start E, mirrored, structure | Chaotic Bell Class 3 |
+| 5 | `1RB0LB_1RC0LA_1RD---`<br>`0RE1LD_1LF0RF_1LA1RB` | #13 = [116](#116): start A<br>#243 = [148](#148): start E, mirrored | Skelet 1-like Class 1 |
+| 6 | `1RB0LE_1RC1RF_1RD0RA`<br>`1LE0RC_1LC0LD_0RD---` | #17 = [117](#117): start A, structure<br>#168 = [138](#138): start D, mirrored, structure<br>#332 = [158](#158): start C, structure<br>#342 = [164](#164): start E, mirrored, structure | Chaotic Bell Class 3 |
 | 7 | `1RB1LD_1LC---_1RE0LD`<br>`1LC1LD_1RF0RE_1RA0RC` | #20: start A, rules known<br>#588: start F, rules known | Structural counter + chaotic edge |
-| 8 | `1RB0LD_1RC0RF_1LA1RF`<br>`0LA0RE_1LD---_0RA0RD` | #21: start A, lottery<br>#106: start C, mirrored, lottery<br>#182: start E, mirrored, lottery<br>#214: start B, lottery | Skelet 1-like Class 1 |
+| 8 | `1RB0LD_1RC0RF_1LA1RF`<br>`0LA0RE_1LD---_0RA0RD` | #21 = [118](#118): start A, lottery<br>#106 = [129](#129): start C, mirrored, lottery<br>#182 = [140](#140): start E, mirrored, lottery<br>#214 = [144](#144): start B, lottery | Skelet 1-like Class 1 |
 | 9 | `1RB1RA_1LC0RF_1LD1LC`<br>`1LE0LB_0LF---_1RA1RB` | #23: start A<br>#215: start B, mirrored<br>#288: start D, mirrored<br>#502: start F | – |
 | 10 | `1RB1RE_0RC---_1RD0RD`<br>`1LE0LF_1RA0LD_1LC1RB` | #25 = [43](#43): start A, lottery<br>#37 = [42](#42): start D, mirrored, lottery<br>#336 = [22](#22): start C, lottery | Quadratic Mess |
 | 11 | `1RB0RE_1RC0RA_0LD0LB`<br>`0LA1LE_1LC1LF_0LA---` | #28: start A, **merged PR [#49](https://github.com/ccz181078/busycoq/pull/49)**<br>#430: start E, mirrored, **merged PR [#49](https://github.com/ccz181078/busycoq/pull/49)** | Chaotic Bell Class 3 |
 | 12 | `1RB1RA_1LC1LE_1RA1LD`<br>`0LB0LC_1LF0RE_1LB---` | #30: start A, rules known<br>#73: start B, mirrored, rules known<br>#169: start E, mirrored, rules known<br>#354: start F, mirrored, rules known | Shift-overflow counter |
 | 13 | `1RB1LF_1LC1RB_1LF1LD`<br>`1LE0RD_1LB---_1LA0LA` | #31: start A, rules known<br>#222: start B, mirrored, rules known | Shift-overflow structural counter |
-| 14 | `1RB0LC_0RC0RF_1RD0RE`<br>`1LE0RA_0LA0LE_0RC---` | #32: start A, lottery<br>#170: start C, lottery<br>#333: start D, mirrored, lottery | Skelet 1-like Class 1 |
+| 14 | `1RB0LC_0RC0RF_1RD0RE`<br>`1LE0RA_0LA0LE_0RC---` | #32 = [119](#119): start A, lottery<br>#170 = [139](#139): start C, lottery<br>#333 = [159](#159): start D, mirrored, lottery | Skelet 1-like Class 1 |
 | 15 | `1RB0LF_1LC0RB_0LD1LA`<br>`0RA1LE_0LA0RA_1LA---` | #33: start A, lottery<br>#39: start B, mirrored, lottery | Chaotic Fractal Type 1 |
 | 16 | `1RB1RD_1LC0LE_1LD0LB`<br>`0RB0RA_1RD1LF_0LC---` | #38 = [48](#48): start A, rules known, **open PR [#61](https://github.com/ccz181078/busycoq/pull/61)**<br>#59: start B, mirrored, structure, **open PR [#62](https://github.com/ccz181078/busycoq/pull/62)**<br>#124: start C, mirrored, structure, **open PR [#62](https://github.com/ccz181078/busycoq/pull/62)** | Unknown |
 | 17 | `1RB0LE_1RC1RA_1RD0RF`<br>`1RE0RA_1LA1LD_1RA---` | #40: start A, rules known<br>#250: start E, mirrored, rules known<br>#327: start C, rules known<br>#540: start D, rules known | Unknown |
 | 18 | `1RB0RD_1RC0LF_1LA0LB`<br>`---1RE_1LB1RA_0LC0RA` | #42 = [74](#74): start A, structure, **open PR [#70](https://github.com/ccz181078/busycoq/pull/70)**<br>#140 = [77](#77): start B, structure, **open PR [#69](https://github.com/ccz181078/busycoq/pull/69)** | Bell-like |
 | 19 | `1RB0LF_1RC0RB_0RD1LE`<br>`0LE0RA_1LC1LA_0LD---` | #44: start A, **never halts: open PR [#87](https://github.com/ccz181078/busycoq/pull/87)**<br>#390: start B, **never halts: open PR [#85](https://github.com/ccz181078/busycoq/pull/85)** | Unknown |
 | 20 | `1RB0LF_1RC1RB_1LD0RA`<br>`1LA0LE_0LC1LC_1LE---` | #46: start A, structure<br>#526: start B, structure<br>#576: start F, mirrored, structure | Unknown |
-| 21 | `1RB1LD_1RC1RE_1LA0RA`<br>`1RC0LB_0LA1RF_---1RB` | #47: start A<br>#91: start C, mirrored | Skelet 1-like Class 1 |
-| 22 | `1RB0LC_0RC0RB_1LD0RE`<br>`0LE0LF_1LA0LB_1RA---` | #49: start A, lottery<br>#100: start C, mirrored, lottery<br>#248: start E, mirrored, lottery | Skelet 1-like Class 1 |
-| 23 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_1RC---` | #52: start A, lottery<br>#263: start D, lottery<br>#541: start B, mirrored, lottery | Skelet 1-like Class 1 |
-| 24 | `1RB0LC_1RC0RA_1LA0LD`<br>`1LE0RB_1RD1LF_0LA---` | #54: start A, structure<br>#200: start B, structure<br>#272: start D, mirrored, structure<br>#545: start C, mirrored, structure<br>#570: start E, structure | Chaotic Bell Class 3 |
+| 21 | `1RB1LD_1RC1RE_1LA0RA`<br>`1RC0LB_0LA1RF_---1RB` | #47 = [120](#120): start A<br>#91 = [125](#125): start C, mirrored | Skelet 1-like Class 1 |
+| 22 | `1RB0LC_0RC0RB_1LD0RE`<br>`0LE0LF_1LA0LB_1RA---` | #49 = [121](#121): start A, lottery<br>#100 = [127](#127): start C, mirrored, lottery<br>#248 = [149](#149): start E, mirrored, lottery | Skelet 1-like Class 1 |
+| 23 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_1RC---` | #52 = [131](#131): start A, lottery<br>#263 = [151](#151): start D, lottery<br>#541 = [178](#178): start B, mirrored, lottery | Skelet 1-like Class 1 |
+| 24 | `1RB0LC_1RC0RA_1LA0LD`<br>`1LE0RB_1RD1LF_0LA---` | #54 = [132](#132): start A, structure<br>#200 = [141](#141): start B, structure<br>#272 = [152](#152): start D, mirrored, structure<br>#545 = [179](#179): start C, mirrored, structure<br>#570 = [182](#182): start E, structure | Chaotic Bell Class 3 |
 | 25 | `1RB0LC_1RC1RF_1LD0RA`<br>`1LE0LD_1RC0LA_0LA---` | #58 = [52](#52): start A, **never halts: open PR [#79](https://github.com/ccz181078/busycoq/pull/79)**<br>#104 = [45](#45): start E, **never halts: open PR [#78](https://github.com/ccz181078/busycoq/pull/78)** | Quadratic Mess |
 | 26 | `1RB1RC_1LC1LE_1RD0RA`<br>`1LB0RA_0LD1LF_1LD---` | #60: start A, lottery<br>#146: start D, mirrored, lottery<br>#218: start C, lottery<br>#485: start B, mirrored, lottery | Skelet 1-like Class 1 |
 | 27 | `1RB---_0RC0RE_1RD1RF`<br>`1LE0LB_1RC0LD_1RC1RA` | #62 = [61](#61): start A, **cryptid**<br>#212 = [71](#71): start C<br>#369 = [51](#51): start D, mirrored, **cryptid**<br>#377 = [93](#93): start E | Bell-like |
 | 28 | `1RB0RE_0RC1RE_1RD1LE`<br>`0LE---_1RA1LF_1RF0LC` | #64: start A, lottery<br>#371: start C, lottery<br>#602: start E, lottery | Skelet 1-like Class 1 |
-| 29 | `1RB0LD_1RC0RF_0LD0LE`<br>`1RF1LC_0LB1LE_0RA---` | #65: start A, lottery<br>#381: start B, lottery<br>#590: start D, lottery | Skelet 1-like Class 1 |
+| 29 | `1RB0LD_1RC0RF_0LD0LE`<br>`1RF1LC_0LB1LE_0RA---` | #65 = [122](#122): start A, lottery<br>#381 = [168](#168): start B, lottery<br>#590 = [187](#187): start D, lottery | Skelet 1-like Class 1 |
 | 30 | `1RB0LD_1RC0RB_1RD1RF`<br>`1LE0LD_1RB1LA_---0RE` | #66: start A, structure<br>#438: start B, structure<br>#532: start C, structure | Unknown |
 | 31 | `1RB1RD_1RC1LD_0LA1RA`<br>`1LE0RC_---1LF_0LA0LB` | #67 = [75](#75): start A, rules known<br>#597 = [106](#106): start B, rules known | Bell-like |
-| 32 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0RD---` | #68: start A, lottery<br>#97: start B, mirrored, lottery<br>#334: start D, lottery | Skelet 1-like Class 1 |
-| 33 | `1RB1LD_1RC1RE_1LA0RA`<br>`1RC0LB_0LA1RF_---1RD` | #69: start A<br>#166: start B | Skelet 1-like Class 1 |
+| 32 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0RD---` | #68 = [133](#133): start A, lottery<br>#97 = [126](#126): start B, mirrored, lottery<br>#334 = [160](#160): start D, lottery | Skelet 1-like Class 1 |
+| 33 | `1RB1LD_1RC1RE_1LA0RA`<br>`1RC0LB_0LA1RF_---1RD` | #69 = [134](#134): start A<br>#166 = [137](#137): start B | Skelet 1-like Class 1 |
 | 34 | `1RB---_0RC0LA_1LD0RB`<br>`1LE0RF_1LF1LC_1LB0LD` | #70: start A, rules known<br>#85: start C, mirrored, structure<br>#409: start D, mirrored, structure | Shift-overflow bouncer counter |
-| 35 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0LC---` | #71: start A, lottery<br>#105: start B, mirrored, lottery<br>#338: start D, lottery | Skelet 1-like Class 1 |
+| 35 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0LC---` | #71 = [135](#135): start A, lottery<br>#105 = [128](#128): start B, mirrored, lottery<br>#338 = [162](#162): start D, lottery | Skelet 1-like Class 1 |
 | 36 | `1RB---_1LC0RB_0LD0LC`<br>`1RE1RB_1RD1LF_1LA0LE` | #75 = [2](#2): start A, HALT found (TM1, O1)<br>#419 = [1](#1): start F, mirrored, HALT found (TM1-F, O2)<br>#552 = [5](#5): start B, mirrored, HALT found (TM2a, O3) | Bell-like, vampire family |
 | 37 | `1RB---_0RC0RF_0RD0RA`<br>`1RE0LB_1LF0LE_1RC0LE` | #77: start A, structure<br>#498: start E, mirrored, structure | Unknown |
-| 38 | `1RB---_0LC0LB_1RF0LD`<br>`1RE0RB_1LB0RC_0RD1RA` | #78: start A, lottery<br>#403: start E, mirrored, lottery<br>#408: start C, lottery | Skelet 1-like Class 1 |
+| 38 | `1RB---_0LC0LB_1RF0LD`<br>`1RE0RB_1LB0RC_0RD1RA` | #78 = [123](#123): start A, lottery<br>#403 = [169](#169): start E, mirrored, lottery<br>#408 = [171](#171): start C, lottery | Skelet 1-like Class 1 |
 | 39 | `1RB0LA_0RC1RF_0LD1RE`<br>`1LA0RB_0RD---_1RA1RD` | #79: start A, structure<br>#282: start D, mirrored, structure | Shift-overflow counter |
 | 40 | `1RB0RC_1RC1RA_1LD0RA`<br>`0LE1RA_---1LF_1RB0LF` | #80: start A, structure<br>#270: start B, structure | Bouncer + Chaotic Edge |
 | 41 | `1RB1RF_1RC0RA_1LD1RB`<br>`1LE0LD_0RA0LB_0RB---` | #83: start A, rules known<br>#402: start B, rules known<br>#462: start D, mirrored, rules known | Shift-overflow counter |
@@ -187,7 +187,7 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 56 | `1RB0LC_1LC0RE_1LD1LB`<br>`1LA1LD_1RF0RA_---1RE` | #133 = [113](#113): start A<br>#581: start C, mirrored, **halts: open PR [#76](https://github.com/ccz181078/busycoq/pull/76)** | Skelet 1-like Class 1 |
 | 57 | `1RB1RE_1RC0RF_0LD---`<br>`1LE1LD_1RA0LB_0RE1RF` | #138: start A, lottery<br>#227: start E, lottery<br>#308: start B, lottery<br>#358: start D, mirrored, lottery | Unknown |
 | 58 | `1RB0LE_0RC---_1RD0LA`<br>`1RE0RA_1LC0LF_0RC1LC` | #141: start A, rules known<br>#315: start E, mirrored, rules known | Monotone list |
-| 59 | `1RB0LC_1RC0RA_1LA0LD`<br>`1LE0RB_1RB1LF_0LA---` | #145: start A, structure<br>#310: start C, mirrored, structure<br>#313: start B, structure | Chaotic Bell Class 3 |
+| 59 | `1RB0LC_1RC0RA_1LA0LD`<br>`1LE0RB_1RB1LF_0LA---` | #145 = [136](#136): start A, structure<br>#310 = [156](#156): start C, mirrored, structure<br>#313 = [157](#157): start B, structure | Chaotic Bell Class 3 |
 | 60 | `1RB0LE_0LC0RB_1RD1LD`<br>`1RA1LF_0LB1LE_---1LB` | #147: start A, structure<br>#394: start C, structure | Shift-overflow counter |
 | 61 | `1RB0RE_1LC0LE_---1LD`<br>`1LE1LB_1RA0LF_0RD1LA` | #149: start A, rules known<br>#328: start D, mirrored, rules known | Quadratic Mess |
 | 62 | `1RB1LF_1RC1LD_1LB1LE`<br>`1LE0LD_0LA0RE_1RD---` | #150 = [78](#78): start A, lottery<br>#160 = [79](#79): start B, lottery<br>#349 = [92](#92): start D, mirrored, lottery | Bell-like |
@@ -210,18 +210,18 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 79 | `1RB0RB_1LC1RA_1LF0LD`<br>`0LE1LD_1LA1LC_---1LA` | #187: start A, structure<br>#516: start E, mirrored, structure | Shift-overflow bouncer counter |
 | 80 | `1RB1RE_1RC0RF_0LD---`<br>`1LE1LD_1RA0LB_0RE0RF` | #188: start A, structure<br>#415: start B, structure<br>#426: start D, mirrored, structure<br>#429: start E, structure | Chaotic Bell Class 1 |
 | 81 | `1RB1LE_1RC1LD_1RD0LF`<br>`0LA0RD_---1LB_0LD1LF` | #190: start A, structure<br>#277: start B, structure | Shift-overflow counter |
-| 82 | `1RB0LD_0LB1RC_0RD---`<br>`1RE0RF_1LF0RA_0LA0LF` | #201: start A, lottery<br>#505: start D, lottery | Skelet 1-like Class 1 |
+| 82 | `1RB0LD_0LB1RC_0RD---`<br>`1RE0RF_1LF0RA_0LA0LF` | #201 = [142](#142): start A, lottery<br>#505 = [176](#176): start D, lottery | Skelet 1-like Class 1 |
 | 83 | `1RB1RA_1LC0RD_1LD1LB`<br>`1LE0LF_0RA---_0LB1RE` | #210: start A, structure<br>#439: start B, mirrored, structure<br>#546: start C, mirrored, structure | Unknown |
-| 84 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0LA---` | #216: start A, lottery<br>#219: start B, mirrored, lottery | Skelet 1-like Class 1 |
+| 84 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0LA---` | #216 = [145](#145): start A, lottery<br>#219 = [146](#146): start B, mirrored, lottery | Skelet 1-like Class 1 |
 | 85 | `1RB0LE_0RC0RA_1LC1RD`<br>`0LB0LE_1LA0LF_1LE---` | #217: start A<br>#387: start F, mirrored<br>#417: start E, mirrored | Chaotic Ack-like Bell |
 | 86 | `1RB0RA_1RC1RD_1LD1LB`<br>`0RF1LE_1LE0LC_---1RA` | #224: start A, rules known<br>#534: start C, mirrored, rules known | Quadratic Mess |
-| 87 | `1RB0LC_0RC0RB_1LD0RE`<br>`0LE0LF_1LA0LB_1LC---` | #232: start A, lottery<br>#347: start C, mirrored, lottery<br>#582: start E, mirrored, lottery | Skelet 1-like Class 1 |
+| 87 | `1RB0LC_0RC0RB_1LD0RE`<br>`0LE0LF_1LA0LB_1LC---` | #232 = [147](#147): start A, lottery<br>#347 = [166](#166): start C, mirrored, lottery<br>#582 = [185](#185): start E, mirrored, lottery | Skelet 1-like Class 1 |
 | 88 | `1RB1RF_1RC0LD_1LB1RA`<br>`1RE1LE_0RC0LB_0RB---` | #234 = [31](#31): start A<br>#290 = [26](#26): start C, mirrored<br>#418 = [32](#32): start D | Bell-like |
 | 89 | `1RB1LC_1LA0RD_0LB1LF`<br>`1RE1LC_1LC0RB_0LA---` | #237 = [20](#20): start A, structure<br>#442 = [39](#39): start D, structure<br>#556 = [19](#19): start B, mirrored | Bell-like |
 | 90 | `1RB0LF_0RC0LC_1LA1LD`<br>`1RE1LC_---1RA_0LC0RD` | #240: start A<br>#592: start C, mirrored | Skelet 1-like Class 1 |
 | 91 | `1RB0LE_1RC1RA_1LD0RE`<br>`1LA1LD_1LD0RF_0RA---` | #244: start A, **halts: merged PR [#82](https://github.com/ccz181078/busycoq/pull/82)**<br>#339: start C, mirrored, **halts: open PR [#84](https://github.com/ccz181078/busycoq/pull/84)**<br>#489: start B, **halts: open PR [#93](https://github.com/ccz181078/busycoq/pull/93)** | Chaotic Bell Class 1 |
 | 92 | `1RB0LE_1RC1RB_1LD0RA`<br>`1LA1LC_0LC0LF_0RB---` | #247: start A, **halts: open PR [#102](https://github.com/ccz181078/busycoq/pull/102)**<br>#448: start D, mirrored, **halts: merged PR [#100](https://github.com/ccz181078/busycoq/pull/100)**<br>#539: start C, mirrored, **halts: open PR [#108](https://github.com/ccz181078/busycoq/pull/108)** | Chaotic Bell Class 1 |
-| 93 | `1RB0LC_0RC0RB_1LD0RE`<br>`0LE1LF_1LA0LB_1LD---` | #249: start A, lottery<br>#298: start C, mirrored, lottery<br>#340: start E, mirrored, lottery | Skelet 1-like Class 1 |
+| 93 | `1RB0LC_0RC0RB_1LD0RE`<br>`0LE1LF_1LA0LB_1LD---` | #249 = [150](#150): start A, lottery<br>#298 = [155](#155): start C, mirrored, lottery<br>#340 = [163](#163): start E, mirrored, lottery | Skelet 1-like Class 1 |
 | 94 | `1RB---_0RC0RD_1LD0RF`<br>`0LE0LC_1RA0LC_1RC0RA` | #251: start A, structure<br>#353 = [38](#38): start F, structure<br>#424: start E, structure | Chaotic Bell Class 2 |
 | 95 | `1RB0LC_1LA0RE_0LD0LB`<br>`1RA1LD_0RC1RF_0RA---` | #252: start A<br>#443: start B, mirrored<br>#557: start D | Chaotic Bell Class 3 |
 | 96 | `1RB1RF_0RC0LB_1LD1RE`<br>`1LB1RF_---0RF_1RD0RA` | #255: start A, **merged PR [#55](https://github.com/ccz181078/busycoq/pull/55)**<br>#278: start F, **merged PR [#55](https://github.com/ccz181078/busycoq/pull/55)** | Bell eats counter |
@@ -241,10 +241,10 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 110 | `1RB0LC_1RC0RC_1LD0RB`<br>`1LA0LE_1LD1LF_1LD---` | #306: start A<br>#461: start D, mirrored | Skelet 1-like Class 2 |
 | 111 | `1RB---_0RC1RA_1RD1RF`<br>`1LE0LF_1RB0LD_0RE0LC` | #318: start A, rules known<br>#322: start C, rules known<br>same 5-state machine as group 100, see [Families of similar machines](#families-of-similar-machines-22-nov-2026) | Shift-overflow structural counter |
 | 112 | `1RB1RF_1RC1LC_1LD0LE`<br>`---1LE_1RF0LB_0RA1RE` | #319: start A, structure<br>#447: start B, structure<br>#469: start E, structure | Unknown |
-| 113 | `1RB0LC_0RC1RF_1RD0RE`<br>`1LE0RA_0LA0LE_0RB---` | #335: start A, lottery<br>#468: start D, mirrored, lottery<br>#474: start C, lottery | Skelet 1-like Class 1 |
-| 114 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA1RF_0RC---` | #346: start A, lottery<br>#480: start D, lottery<br>#550: start B, mirrored, lottery | Skelet 1-like Class 1 |
+| 113 | `1RB0LC_0RC1RF_1RD0RE`<br>`1LE0RA_0LA0LE_0RB---` | #335 = [161](#161): start A, lottery<br>#468 = [173](#173): start D, mirrored, lottery<br>#474 = [174](#174): start C, lottery | Skelet 1-like Class 1 |
+| 114 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA1RF_0RC---` | #346 = [165](#165): start A, lottery<br>#480 = [175](#175): start D, lottery<br>#550 = [180](#180): start B, mirrored, lottery | Skelet 1-like Class 1 |
 | 115 | `1RB1RF_1LC1RE_0LD0LC`<br>`1RD0RB_1RA0RB_1RE---` | #352: start A, rules known<br>#493: start F, rules known | Shift-overflow counter |
-| 116 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0LB---` | #359: start A, lottery<br>#580: start B, mirrored, lottery<br>#586: start D, lottery | Skelet 1-like Class 1 |
+| 116 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0LB---` | #359 = [167](#167): start A, lottery<br>#580 = [184](#184): start B, mirrored, lottery<br>#586 = [186](#186): start D, lottery | Skelet 1-like Class 1 |
 | 117 | `1RB0LE_1RC---_0RD0RE`<br>`1LE0RB_0LA0LF_0RC0LD` | #363: start A, lottery<br>#560: start D, mirrored, lottery | Quadratic Mess |
 | 118 | `1RB0LE_1LC1RD_1LA0RB`<br>`1RC1RB_1LF0LC_---0RC` | #364: start A, structure, **open PR [#119](https://github.com/ccz181078/busycoq/pull/119)**<br>#380: start B, mirrored, structure, **open PR [#116](https://github.com/ccz181078/busycoq/pull/116)**<br>#521: start C, mirrored, structure, **open PR [#117](https://github.com/ccz181078/busycoq/pull/117)** | Bouncer + Chaotic Edge |
 | 119 | `1RB1LA_1LA1RC_1RD0RB`<br>`1LE1LD_---1LF_1RA0LF` | #375: start A, **merged PR [#43](https://github.com/ccz181078/busycoq/pull/43)**<br>#433: start B, mirrored, **merged PR [#43](https://github.com/ccz181078/busycoq/pull/43)** | Shift-overflow counter |
@@ -253,7 +253,7 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 122 | `1RB0LF_1RC0LB_1RD1RB`<br>`1RE1RF_1LA---_0RC1LA` | #386: start A, rules known<br>#487: start D, rules known | Counter Class 2 |
 | 123 | `1RB1RF_1LC1RD_1RA1LD`<br>`1RE0LA_---0RC_0LC1RB` | #391: start A<br>#543: start C | Skelet 1-like Class 1 |
 | 124 | `1RB0RA_1LC0LE_1RA1LD`<br>`0LB1LF_1LD0RC_1LB---` | #398 = [94](#94): start A, rules known<br>#530 = [103](#103): start B, mirrored, rules known | Bell-like |
-| 125 | `1RB0LC_0RC1RF_1RD0RE`<br>`1LE0RA_0LA0LE_0LA---` | #406: start A, lottery<br>#575: start C, lottery | Skelet 1-like Class 1 |
+| 125 | `1RB0LC_0RC1RF_1RD0RE`<br>`1LE0RA_0LA0LE_0LA---` | #406 = [170](#170): start A, lottery<br>#575 = [183](#183): start C, lottery | Skelet 1-like Class 1 |
 | 126 | `1RB0LA_0RC0RB_1LD1LA`<br>`1LC1RE_1RF0RD_1LC---` | #421 = [3](#3): start A, HALT found (TM2, O2)<br>#476 = [7](#7): start E, HALT found (TM2b', O4) | Bell-like, vampire family |
 | 127 | `1RB0LD_0LC0RE_1LA0RD`<br>`0RB0LD_1RC1RF_1RA---` | #425: start A, rules known<br>#488: start F, rules known | Shift-overflow counter |
 | 128 | `1RB0LF_1LC0LA_---1RD`<br>`1RF1RE_1LF1RD_1LB0RE` | #437: start A, structure, **open PR [#115](https://github.com/ccz181078/busycoq/pull/115)**<br>#501: start D, structure, **open PR [#118](https://github.com/ccz181078/busycoq/pull/118)** | Bouncer + Chaotic Edge |
@@ -3746,6 +3746,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 5, bbchallenge id 2090; Holdout Guide #7 ("Some structure seen", class "Chaotic Fractal Type 1").
+- Same transition table: group 2 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 177](#177): same table, other start: this machine is no. 177 mirrored, started in state B.
 - diagram: 154,086 steps, tape width 1002 cells
@@ -3760,6 +3761,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 11, bbchallenge id 3389; Holdout Guide #13 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 5 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 148](#148): same table, other start: this machine is no. 148 mirrored, started in state C.
 - diagram: 920,657 steps, tape width 1002 cells
@@ -3774,6 +3776,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 15, bbchallenge id 4608; Holdout Guide #17 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 6 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 138](#138): same table, other start: this machine is no. 138 mirrored, started in state D.
   - [no. 158](#158): same table, other start: this machine is no. 158, started in state D.
@@ -3801,6 +3804,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 19, bbchallenge id 5788; Holdout Guide #21 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 8 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 129](#129): same table, other start: this machine is no. 129 mirrored, started in state B.
   - [no. 140](#140): same table, other start: this machine is no. 140 mirrored, started in state C.
@@ -3817,6 +3821,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 29, bbchallenge id 9129; Holdout Guide #32 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 14 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 139](#139): same table, other start: this machine is no. 139, started in state D.
   - [no. 159](#159): same table, other start: this machine is no. 159 mirrored, started in state C.
@@ -3871,6 +3876,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 41, bbchallenge id 12692; Holdout Guide #47 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 21 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 125](#125): same table, other start: this machine is no. 125 mirrored, started in state B.
   - [no. 134](#134): 1 transition different (state names of no. 134): F1 `1RB` here, `1RD` there; apart from that, this machine is no. 134, started in state A.
@@ -3887,6 +3893,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 43, bbchallenge id 12989; Holdout Guide #49 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 22 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 127](#127): same table, other start: this machine is no. 127 mirrored, started in state D.
   - [no. 149](#149): same table, other start: this machine is no. 149 mirrored, started in state B.
@@ -3939,6 +3946,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 54, bbchallenge id 18251; Holdout Guide #65 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 29 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 168](#168): same table, other start: this machine is no. 168, started in state E.
   - [no. 187](#187): same table, other start: this machine is no. 187, started in state C.
@@ -3954,6 +3962,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 66, bbchallenge id 21561; Holdout Guide #78 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 38 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 169](#169): same table, other start: this machine is no. 169 mirrored, started in state F.
   - [no. 171](#171): same table, other start: this machine is no. 171, started in state F.
@@ -4020,6 +4029,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 77, bbchallenge id 24566; Holdout Guide #91 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 21 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 120](#120): same table, other start: this machine is no. 120 mirrored, started in state C.
   - [no. 134](#134): 1 transition different (state names of no. 134): F1 `1RB` here, `1RD` there; apart from that, this machine is no. 134 mirrored, started in state C.
@@ -4036,6 +4046,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 82, bbchallenge id 25702; Holdout Guide #97 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 32 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 133](#133): same table, other start: this machine is no. 133 mirrored, started in state B.
   - [no. 160](#160): same table, other start: this machine is no. 160 mirrored, started in state D.
@@ -4088,6 +4099,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 85, bbchallenge id 25839; Holdout Guide #100 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 22 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 121](#121): same table, other start: this machine is no. 121 mirrored, started in state C.
   - [no. 149](#149): same table, other start: this machine is no. 149, started in state D.
@@ -4140,6 +4152,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 89, bbchallenge id 26817; Holdout Guide #105 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 35 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 135](#135): same table, other start: this machine is no. 135 mirrored, started in state B.
   - [no. 162](#162): same table, other start: this machine is no. 162 mirrored, started in state D.
@@ -4192,6 +4205,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 90, bbchallenge id 26895; Holdout Guide #106 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 8 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 118](#118): same table, other start: this machine is no. 118 mirrored, started in state C.
   - [no. 140](#140): same table, other start: this machine is no. 140, started in state E.
@@ -4208,6 +4222,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 9, bbchallenge id 3006; Holdout Guide #11 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 3 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 2 transitions different (state names of this machine): A0 `1RB` here, `1LD` there, B1 `0LB` here, `0LA` there; apart from that, no. 117 is this machine, started in state B.
 - diagram: 301,616 steps, tape width 1002 cells
@@ -4222,6 +4237,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 46, bbchallenge id 13768; Holdout Guide #52 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 23 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `1RC` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `1RC` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
@@ -4241,6 +4257,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 48, bbchallenge id 14847; Holdout Guide #54 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RD` here, `1LC` there; apart from that, no. 117 is this machine mirrored, started in state D.
 - diagram: 272,489 steps, tape width 1002 cells
@@ -4255,6 +4272,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 57, bbchallenge id 18495; Holdout Guide #68 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 32 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 126](#126): same table, other start: no. 126 is this machine mirrored, started in state B.
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0RD` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
@@ -4274,6 +4292,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 58, bbchallenge id 19219; Holdout Guide #69 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 33 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 120](#120): 1 transition different (state names of this machine): F1 `1RD` here, `1RB` there; apart from that, no. 120 is this machine, started in state A.
   - [no. 125](#125): 1 transition different (state names of this machine): F1 `1RD` here, `1RB` there; apart from that, no. 125 is this machine mirrored, started in state C.
@@ -4289,6 +4308,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 60, bbchallenge id 19849; Holdout Guide #71 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 35 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 128](#128): same table, other start: no. 128 is this machine mirrored, started in state B.
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LC` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
@@ -4308,6 +4328,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 120, bbchallenge id 37843; Holdout Guide #145 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 59 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RB` here, `1LC` there; apart from that, no. 117 is this machine mirrored, started in state D.
 - diagram: 191,001 steps, tape width 1002 cells
@@ -4322,6 +4343,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 141, bbchallenge id 44531; Holdout Guide #166 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 33 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 120](#120): 1 transition different (state names of this machine): F1 `1RD` here, `1RA` there; apart from that, no. 120 is this machine, started in state C.
   - [no. 125](#125): 1 transition different (state names of this machine): F1 `1RD` here, `1RA` there; apart from that, no. 125 is this machine mirrored, started in state B.
@@ -4337,6 +4359,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 143, bbchallenge id 44840; Holdout Guide #168 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 6 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): same table, other start: no. 117 is this machine mirrored, started in state D.
 - diagram: 180,960 steps, tape width 1002 cells
@@ -4351,6 +4374,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 145, bbchallenge id 45197; Holdout Guide #170 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 14 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): same table, other start: no. 119 is this machine, started in state D.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `0RA` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
@@ -4370,6 +4394,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 153, bbchallenge id 49413; Holdout Guide #182 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 8 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 118](#118): same table, other start: no. 118 is this machine mirrored, started in state C.
   - [no. 129](#129): same table, other start: no. 129 is this machine, started in state E.
@@ -4385,6 +4410,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 171, bbchallenge id 54407; Holdout Guide #200 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RD` here, `1LB` there; apart from that, no. 117 is this machine mirrored, started in state D.
 - diagram: 233,226 steps, tape width 1002 cells
@@ -4399,6 +4425,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 172, bbchallenge id 54516; Holdout Guide #201 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 82 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 2 transitions different (state names of this machine): B0 `0LB` here, `0RD` there, B1 `1RC` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
   - [no. 123](#123): 2 transitions different (state names of this machine): B0 `0LB` here, `0RD` there, C0 `0RD` here, `1RF` there; apart from that, no. 123 is this machine, started in state C.
@@ -4433,6 +4460,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 183, bbchallenge id 58767; Holdout Guide #214 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 8 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 118](#118): same table, other start: no. 118 is this machine, started in state C.
   - [no. 129](#129): same table, other start: no. 129 is this machine mirrored, started in state B.
@@ -4448,6 +4476,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 185, bbchallenge id 59221; Holdout Guide #216 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 84 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LA` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LA` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
@@ -4467,6 +4496,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 188, bbchallenge id 59893; Holdout Guide #219 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 84 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0RE` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `0RE` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
@@ -4486,6 +4516,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 197, bbchallenge id 65180; Holdout Guide #232 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 87 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `1LC` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `1LC` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
@@ -4505,6 +4536,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 205, bbchallenge id 66567; Holdout Guide #243 ("Little known", class "Skelet 1-like Class 1").
+- Same transition table: group 5 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 116](#116): same table, other start: no. 116 is this machine mirrored, started in state C.
 - diagram: 1,201,652 steps, tape width 1002 cells
@@ -4519,6 +4551,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 209, bbchallenge id 67596; Holdout Guide #248 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 22 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 121](#121): same table, other start: no. 121 is this machine mirrored, started in state B.
   - [no. 127](#127): same table, other start: no. 127 is this machine, started in state D.
@@ -4538,6 +4571,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 210, bbchallenge id 67635; Holdout Guide #249 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 93 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `1LD` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LD` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
@@ -4557,6 +4591,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 221, bbchallenge id 69987; Holdout Guide #263 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 23 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `1RE` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `1RE` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
@@ -4576,6 +4611,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 230, bbchallenge id 71372; Holdout Guide #272 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): B0 `1LA` here, `1RD` there; apart from that, no. 117 is this machine, started in state A.
 - diagram: 274,980 steps, tape width 1002 cells
@@ -4609,6 +4645,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 241, bbchallenge id 75404; Holdout Guide #287 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 3 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 2 transitions different (state names of this machine): D0 `1RE` here, `1LB` there, E1 `0LE` here, `0LD` there; apart from that, no. 117 is this machine, started in state E.
 - diagram: 228,807 steps, tape width 1002 cells
@@ -4623,6 +4660,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 252, bbchallenge id 79009; Holdout Guide #298 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 93 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `1RB` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RB` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
@@ -4642,6 +4680,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 260, bbchallenge id 84927; Holdout Guide #310 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 59 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1LC` here, `1RA` there; apart from that, no. 117 is this machine, started in state D.
 - diagram: 159,579 steps, tape width 1002 cells
@@ -4656,6 +4695,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 262, bbchallenge id 86275; Holdout Guide #313 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 59 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RA` here, `1LB` there; apart from that, no. 117 is this machine mirrored, started in state D.
 - diagram: 146,939 steps, tape width 1002 cells
@@ -4670,6 +4710,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 280, bbchallenge id 93459; Holdout Guide #332 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 6 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): same table, other start: no. 117 is this machine, started in state D.
 - diagram: 165,504 steps, tape width 1002 cells
@@ -4684,6 +4725,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 281, bbchallenge id 93836; Holdout Guide #333 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 14 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): same table, other start: no. 119 is this machine mirrored, started in state C.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LE` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
@@ -4703,6 +4745,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 282, bbchallenge id 94115; Holdout Guide #334 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 32 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 126](#126): same table, other start: no. 126 is this machine mirrored, started in state D.
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0RA` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
@@ -4722,6 +4765,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 283, bbchallenge id 95020; Holdout Guide #335 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 113 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RB` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RB` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
@@ -4741,6 +4785,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 286, bbchallenge id 95740; Holdout Guide #338 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 35 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 128](#128): same table, other start: no. 128 is this machine mirrored, started in state D.
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LE` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
@@ -4760,6 +4805,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 287, bbchallenge id 95904; Holdout Guide #340 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 93 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `1RE` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `1RE` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
@@ -4779,6 +4825,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 289, bbchallenge id 95984; Holdout Guide #342 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 6 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): same table, other start: no. 117 is this machine mirrored, started in state D.
 - diagram: 151,003 steps, tape width 1002 cells
@@ -4793,6 +4840,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 292, bbchallenge id 97237; Holdout Guide #346 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 114 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RC` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RC` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
@@ -4812,6 +4860,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 293, bbchallenge id 97302; Holdout Guide #347 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 87 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `1RA` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `1RA` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
@@ -4831,6 +4880,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 305, bbchallenge id 99697; Holdout Guide #359 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 116 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LB` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LB` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
@@ -4850,6 +4900,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 323, bbchallenge id 106698; Holdout Guide #381 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 29 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 122](#122): same table, other start: no. 122 is this machine, started in state E.
 - diagram: 189,771 steps, tape width 1002 cells
@@ -4864,6 +4915,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 343, bbchallenge id 114051; Holdout Guide #403 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 38 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): same table, other start: no. 123 is this machine mirrored, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `1LB` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
@@ -4883,6 +4935,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 345, bbchallenge id 114464; Holdout Guide #406 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 125 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0LA` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0LA` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
@@ -4902,6 +4955,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 347, bbchallenge id 115768; Holdout Guide #408 ("Reported by others", class "Skelet 1-like Class 1").
+- Same transition table: group 38 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): same table, other start: no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `1RE` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
@@ -4921,6 +4975,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 361, bbchallenge id 122192; Holdout Guide #423 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 3 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 2 transitions different (state names of this machine): B0 `1LC` here, `1RE` there, C1 `0RC` here, `0RB` there; apart from that, no. 117 is this machine mirrored, started in state C.
 - diagram: 266,262 steps, tape width 1002 cells
@@ -4935,6 +4990,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 397, bbchallenge id 132708; Holdout Guide #468 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 113 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0LD` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LD` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
@@ -4954,6 +5010,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 401, bbchallenge id 134083; Holdout Guide #474 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 113 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RE` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0RE` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
@@ -4973,6 +5030,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 407, bbchallenge id 136458; Holdout Guide #480 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 114 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RE` here, `1RE` there; apart from that, no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): B1 `1RF` here, `0RF` there, F0 `0RE` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
@@ -4992,6 +5050,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 429, bbchallenge id 144992; Holdout Guide #505 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 82 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 2 transitions different (state names of this machine): E0 `0LE` here, `0RA` there, E1 `1RF` here, `0RF` there; apart from that, no. 119 is this machine, started in state D.
   - [no. 123](#123): 2 transitions different (state names of this machine): E0 `0LE` here, `0RA` there, F0 `0RA` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
@@ -5007,6 +5066,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 456, bbchallenge id 154944; Holdout Guide #535 ("Little known", class "Chaotic Fractal Type 1").
+- Same transition table: group 2 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 115](#115): same table, other start: no. 115 is this machine mirrored, started in state B.
 - diagram: 172,251 steps, tape width 1002 cells
@@ -5021,6 +5081,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 461, bbchallenge id 156951; Holdout Guide #541 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 23 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `1LB` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `1LB` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
@@ -5040,6 +5101,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 465, bbchallenge id 157647; Holdout Guide #545 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1LD` here, `1RA` there; apart from that, no. 117 is this machine, started in state D.
 - diagram: 224,526 steps, tape width 1002 cells
@@ -5054,6 +5116,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 470, bbchallenge id 159639; Holdout Guide #550 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 114 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0LB` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): D1 `1LF` here, `0LF` there, F0 `0LB` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
@@ -5092,6 +5155,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 487, bbchallenge id 166700; Holdout Guide #570 ("Some structure seen", class "Chaotic Bell Class 3").
+- Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): A0 `1RB` here, `1LF` there; apart from that, no. 117 is this machine mirrored, started in state B.
 - diagram: 284,958 steps, tape width 1002 cells
@@ -5106,6 +5170,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 491, bbchallenge id 168729; Holdout Guide #575 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 125 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0LD` here, `1RC` there; apart from that, no. 123 is this machine, started in state F.
   - [no. 119](#119): 2 transitions different (state names of this machine): E1 `1RF` here, `0RF` there, F0 `0LD` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
@@ -5125,6 +5190,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 495, bbchallenge id 170624; Holdout Guide #580 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 116 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0RA` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `0RA` here, `1RA` there; apart from that, no. 121 is this machine, started in state A.
@@ -5144,6 +5210,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 496, bbchallenge id 172498; Holdout Guide #582 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 87 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `1RD` here, `0RA` there; apart from that, no. 119 is this machine, started in state D.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `1RD` here, `1LB` there; apart from that, no. 121 is this machine mirrored, started in state B.
@@ -5163,6 +5230,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 498, bbchallenge id 173562; Holdout Guide #586 ("Some structure seen", class "Skelet 1-like Class 1").
+- Same transition table: group 116 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `0LD` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
   - [no. 121](#121): 1 transition different (state names of this machine): F0 `0LD` here, `1LD` there; apart from that, no. 121 is this machine mirrored, started in state D.
@@ -5182,6 +5250,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 <details><summary>show / hide</summary>
 
 - Holdout list of 515: position 502, bbchallenge id 174393; Holdout Guide #590 ("Looks like a lottery", class "Skelet 1-like Class 1").
+- Same transition table: group 29 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 122](#122): same table, other start: no. 122 is this machine, started in state C.
 - diagram: 193,464 steps, tape width 1002 cells
