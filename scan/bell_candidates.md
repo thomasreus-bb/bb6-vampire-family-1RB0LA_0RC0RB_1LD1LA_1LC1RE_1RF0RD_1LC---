@@ -754,6 +754,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB--- 0RC0RD 1LD1RB 0LE0LC 1RA0LF 1LD1LE - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB---_0RC0RD_1LD1RB_0LE0LC_1RA0LF_1LD1LE)
 - **busycoq (26 Nov 2026):** HALT proved in the open PR [#60](https://github.com/ccz181078/busycoq/pull/60) ("Lopsided Camper", `c273_halts : halts tm c0`, 523 `native_compute` jobs).
 - **Status: HALT (Yeyito, Discord, 7 Nov 2026).** `1RB---_0RC0RD_1LD1RB_0LE0LC_1RA0LF_1LD1LE` halts after **831265665802914901834939426973647910800304 steps** (≈ 8.3·10⁴¹, counting the halting step).
   - Proof (halts): [github.com/Yeyito777/bbchallenge-discoveries/tree/main/bb6-holdout-2](https://github.com/Yeyito777/bbchallenge-discoveries/tree/main/bb6-holdout-2), 280 core-hours.
@@ -889,6 +890,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0RF 1RC1RF 1LD0LE ---1LC 1RA1LE 1LC1RB - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0RF_1RC1RF_1LD0LE_---1LC_1RA1LE_1LC1RB)
 - **BusyBeaverWiki article:** [1RB0RF_1RC1RF_1LD0LE_---1LC_1RA1LE_1LC1RB](https://wiki.bbchallenge.org/wiki/1RB0RF_1RC1RF_1LD0LE_---1LC_1RA1LE_1LC1RB)
 
 - scan: 20 levels, 41 phases, mean factor 1.33 (sd 0.10); level starts: 34 43 64 77 91 119 175 231 350 441 665 1001 1505 2261
@@ -927,6 +929,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LF 1LC1RA 0RE0RD ---1LE 1LF1RC 1LC1LA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LF_1LC1RA_0RE0RD_---1LE_1LF1RC_1LC1LA)
 - **BusyBeaverWiki article:** [1RB0LF_1LC1RA_0RE0RD_---1LE_1LF1RC_1LC1LA](https://wiki.bbchallenge.org/wiki/1RB0LF_1LC1RA_0RE0RD_---1LE_1LF1RC_1LC1LA)
 
 - scan: 30 levels, 87 phases, mean factor 1.21 (sd 0.10); level starts: 428 466 541 604 783 850 984 1046 1180 1372 1615 1882 2136 2262
@@ -992,6 +995,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0RB 1LC1RE 1LF0LD 1RA1LD 1RC1RB ---1LC - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0RB_1LC1RE_1LF0LD_1RA1LD_1RC1RB_---1LC)
 - **BusyBeaverWiki article:** [1RB0RB_1LC1RE_1LF0LD_1RA1LD_1RC1RB_---1LC](https://wiki.bbchallenge.org/wiki/1RB0RB_1LC1RE_1LF0LD_1RA1LD_1RC1RB_---1LC); on the [Cryptids](https://wiki.bbchallenge.org/wiki/Cryptids) page: listed as a cryptid
 
 - scan: 19 levels, 45 phases, mean factor 1.36 (sd 0.11); level starts: 36 55 65 87 101 125 165 249 315 475 715 1075 1615 2425
@@ -1256,6 +1260,7 @@ A move to the left adds a cell to the right half, and the DFA runs on determinis
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LD 1LC0RA 1RA1LB 1LA1LE 1RF0LC ---0RE - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LD_1LC0RA_1RA1LB_1LA1LE_1RF0LC_---0RE)
 - **BusyBeaverWiki article:** [1RB0LD_1LC0RA_1RA1LB_1LA1LE_1RF0LC_---0RE](https://wiki.bbchallenge.org/wiki/1RB0LD_1LC0RA_1RA1LB_1LA1LE_1RF0LC_---0RE); on the [Cryptids](https://wiki.bbchallenge.org/wiki/Cryptids) page: listed under "chaotic machines not classified as cryptids"
 
 - scan: 23 levels, 76 phases, mean factor 1.25 (sd 0.14); level starts: 182 264 310 342 380 474 552 590 946 1104 1182 1884 2202 2360
@@ -1350,6 +1355,7 @@ A move to the left adds a cell to the right half, and the DFA runs on determinis
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LE 1LC0RA 0RF0LD 1LE1LA 1RC0LB ---1RC - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LE_1LC0RA_0RF0LD_1LE1LA_1RC0LB_---1RC)
 - **BusyBeaverWiki article:** [1RB1LE_1LC0RA_0RF0LD_1LE1LA_1RC0LB_---1RC](https://wiki.bbchallenge.org/wiki/1RB1LE_1LC0RA_0RF0LD_1LE1LA_1RC0LB_---1RC)
 
 - scan: 20 levels, 176 phases, mean factor 1.24 (sd 0.15); level starts: 45 53 59 74 91 157 184 229 253 324 355 401 464 495
@@ -1589,6 +1595,7 @@ A move to the left adds a cell to the right half, and the DFA runs on determinis
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LA 1LC0RE 1LF1LD 0RB0LA 1RC1RE ---0LD - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LA_1LC0RE_1LF1LD_0RB0LA_1RC1RE_---0LD)
 - **BusyBeaverWiki article:** [Space Needle](https://wiki.bbchallenge.org/wiki/Space_Needle); on the [Cryptids](https://wiki.bbchallenge.org/wiki/Cryptids) page: cryptid "Space Needle"
 
 - scan: 9 levels, 407 phases, mean factor 1.69 (sd 0.17); level starts: 12 20 36 56 96 146 311 371 778
@@ -1605,6 +1612,7 @@ A move to the left adds a cell to the right half, and the DFA runs on determinis
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1RC 1LC1LC 1RE0LD 1LB1RF ---1RA 0RD1RD - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1RC_1LC1LC_1RE0LD_1LB1RF_---1RA_0RD1RD)
 - **Same event map as no. [50](#50) (22 Nov 2026, `m34/`).** Renamed (A→D, B→A, C→B, D→E, E→C, F→F) and mirrored, no. 34 is `1RB1RB_1LC0RE_---1LD_1LA1LB_1RA1LF_0LE1LE`, started in state D (`m34/rel34.py`). It differs from no. 50 (`1RB1RB_1LC0RE_---1LD_0RA1LB_1RA1LF_0LE1LE`) only in D0 (34: `1LA`, 50: `0RA`).
   - With X(a, c) as in no. 50 (state E on a new leftmost cell, then `00 1^a 0 1^c`, renamed and mirrored machine), synthetic starts give **exactly the map of no. 50** (`m50/fast50.py`): all 1,600 starts a, c < 40 agree for a ≥ 3, c ≥ 1, and all 768 starts a < 120, |c − a| ≤ 6, including all HALT cases c − a ∈ {−2, −1, 0, 1} (`m34/syn34.c`, `m34/fit34.py`). The only differences: c = 0 (34: X(a, 0) → X(a − 4, 9), 50: X(a − 2, 6)) and a ∈ {0, 2} (34 halts). c = 0 never occurs, because every rule gives c' ≥ 3, and a stays odd as in no. 50.
   - The real run (`m34/lev34.c`, 3·10⁹ steps) starts at X(1, 5) → X(3, 6) → X(1, 15) → X(13, 6) → X(5, 24) → X(17, 21) → X(3, 54) → X(49, 15) → X(31, 51) → X(19, 96) → …; the map reproduces all 35 transitions. No. 50 starts at X(1, 3) → X(1, 6) → X(3, 9) → …; the first 20,000 events of the two orbits have no common pair.
@@ -1831,6 +1839,7 @@ The first 100 Bell starts `[0] P 1^N T` are listed in [`m39/bells_100.md`](m39/b
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0RD 0RC1RE 1RD0LA 1LE1LC 1RF0LD ---0RA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0RD_0RC1RE_1RD0LA_1LE1LC_1RF0LD_---0RA)
 - **BusyBeaverWiki article:** [Lucy's Moonlight](https://wiki.bbchallenge.org/wiki/Lucy%27s_Moonlight); on the [Cryptids](https://wiki.bbchallenge.org/wiki/Cryptids) page: cryptid "Lucy's Moonlight"
 
 - scan: 13 levels, 26 phases, mean factor 1.48 (sd 0.22); level starts: 8 10 17 22 34 46 50 57 114 155 324 435 884
@@ -1847,6 +1856,7 @@ The first 100 Bell starts `[0] P 1^N T` are listed in [`m39/bells_100.md`](m39/b
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LD 1RC0RA 1LA1RE 0LA0LB 0RB1RF ---1RD - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LD_1RC0RA_1LA1RE_0LA0LB_0RB1RF_---1RD)
 - **BusyBeaverWiki article:** [1RB1LD_1RC0RA_1LA1RE_0LA0LB_0RB1RF_---1RD](https://wiki.bbchallenge.org/wiki/1RB1LD_1RC0RA_1LA1RE_0LA0LB_0RB1RF_---1RD)
 
 - scan: 17 levels, 63 phases, mean factor 1.40 (sd 0.23); level starts: 39 90 118 131 156 298 456 534 1006 1130 1209 1644 1962 2120
@@ -2218,6 +2228,7 @@ None of them halts. The run was followed through 91 macro events, up to tape wid
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1RB 1LC0RE ---1LD 0RA1LB 1RA1LF 0LE1LE - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1RB_1LC0RE_---1LD_0RA1LB_1RA1LF_0LE1LE)
 - **Related to no. [55](#55) (22 Nov 2026).** After renaming the states of no. 55 (A→E, B→A, C→D, D→B, E→C), its table is `0RD1RB_1LC0RE_---1LD_1LE1LB_1RA1LF_0LE1LE`, started in state E. It differs from no. 50 (`1RB1RB_1LC0RE_---1LD_0RA1LB_1RA1LF_0LE1LE`) in only two transitions: A0 (50: `1RB`, 55: `0RD`) and D0 (50: `0RA`, 55: `1LE`). Both follow the same kind of map: two numbers, the difference of the two plus a factor 3 (no. 50) or 6 (no. 55, in b), HALT when the two numbers come within 1 or 2 of each other.
 - **Same event map as no. [34](#34) (22 Nov 2026).** No. 34, renamed and mirrored, differs from no. 50 only in D0, and it follows exactly the same map X(a, c); only the start differs (34: X(1, 5), 50: X(1, 3)). Details in chapter 34.
 - **BusyBeaverWiki article:** [1RB1RB_1LC0RE_---1LD_0RA1LB_1RA1LF_0LE1LE](https://wiki.bbchallenge.org/wiki/1RB1RB_1LC0RE_---1LD_0RA1LB_1RA1LF_0LE1LE)
@@ -2244,6 +2255,7 @@ None of them halts. The run was followed through 91 macro events, up to tape wid
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0RE 1LC0RA 1LA1LD 1LC1LF 0LC0LB 1LE--- - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0RE_1LC0RA_1LA1LD_1LC1LF_0LC0LB_1LE---)
 - **Same table as nos. [61](#61), [71](#71), [93](#93), other start state (13 Nov 2026).** No. 51 is no. 61 (mirrored) started in state D; no. 71 (mirrored) started in state B; no. 93 (mirrored) started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA)
@@ -2364,6 +2376,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LF 0RC1RD 1LA1LD 1LE0RA ---1LC 0LA1LA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LF_0RC1RD_1LA1LD_1LE0RA_---1LC_0LA1LA)
 - **Related to no. [50](#50) (22 Nov 2026).** Renamed (A→E, B→A, C→D, D→B, E→C), no. 55 is `0RD1RB_1LC0RE_---1LD_1LE1LB_1RA1LF_0LE1LE` started in state E; it differs from no. 50 only in A0 (`1RB` → `0RD`) and D0 (`0RA` → `1LE`). Same kind of map (difference plus factor, HALT when the two numbers are nearly equal).
 - **BusyBeaverWiki article:** [1RB1LF_0RC1RD_1LA1LD_1LE0RA_---1LC_0LA1LA](https://wiki.bbchallenge.org/wiki/1RB1LF_0RC1RD_1LA1LD_1LE0RA_---1LC_0LA1LA)
 
@@ -2388,6 +2401,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LE 1LB1LC 1RD0LE ---0RB 1RF1LA 0RA0RD - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LE_1LB1LC_1RD0LE_---0RB_1RF1LA_0RA0RD)
 - **BusyBeaverWiki article:** [1RB1LE_1LB1LC_1RD0LE_---0RB_1RF1LA_0RA0RD](https://wiki.bbchallenge.org/wiki/1RB1LE_1LB1LC_1RD0LE_---0RB_1RF1LA_0RA0RD)
 
 - scan: 14 levels, 28 phases, mean factor 1.43 (sd 0.32); level starts: 10 24 27 31 35 51 57 61 73 102 204 224 349 1056
@@ -2414,6 +2428,7 @@ Nos. 57–108 are all machines classified "Bell-like" in the community BB6 sheet
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1RC 1LC1LE 1RA1RD 0RF0RE 1LA0LB ---1RA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1RC_1LC1LE_1RA1RD_0RF0RE_1LA0LB_---1RA)
 - BB6 sheet: row 1057, **CRYPTID**, Bell-like, notes: A variant of Hydra and Antihydra
 - diagram: 248,932 steps, tape width 1001 cells
 
@@ -2426,6 +2441,7 @@ Nos. 57–108 are all machines classified "Bell-like" in the community BB6 sheet
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LD 1RC1RF 1LA0RA 0LA0LE 1LD1LA 0RB--- - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LD_1RC1RF_1LA0RA_0LA0LE_1LD1LA_0RB---)
 - **Same table as no. [68](#68), other start state (13 Nov 2026).** No. 58 is no. 68 (mirrored) started in state B. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 - BB6 sheet: row 1058, **CRYPTID**, Bell-like, notes: Antihydra-like cryptid, probviously nonhalting
@@ -2440,6 +2456,7 @@ Nos. 57–108 are all machines classified "Bell-like" in the community BB6 sheet
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1RA 0LC1LE 1LD1LC 1LA0LB 1LF1RE ---0RA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1RA_0LC1LE_1LD1LC_1LA0LB_1LF1RE_---0RA)
 - BB6 sheet: row 1059, **CRYPTID**, Bell-like, notes: Antihydra. Part of Category 1
 - diagram: 564,453 steps, tape width 1001 cells
 
@@ -2452,6 +2469,7 @@ Nos. 57–108 are all machines classified "Bell-like" in the community BB6 sheet
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1RA 0RC1RC 1LD0LF 0LE1LE 1RA0LB ---0LC - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1RA_0RC1RC_1LD0LF_0LE1LE_1RA0LB_---0LC)
 - BB6 sheet: row 1061, **CRYPTID**, Bell-like, notes: One of (canonical) collection of 16 probviously halting tetrational cryptids
 - diagram: 703,225 steps, tape width 1001 cells
 
@@ -2464,6 +2482,7 @@ Nos. 57–108 are all machines classified "Bell-like" in the community BB6 sheet
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB--- 0RC0RE 1RD1RF 1LE0LB 1RC0LD 1RC1RA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA)
 - **Same table as nos. [51](#51), [71](#71), [93](#93), other start state (13 Nov 2026).** No. 61 is no. 51 (mirrored) started in state F; no. 71 started in state F; no. 93 started in state F. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA)
@@ -2484,6 +2503,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LD 1RC1RA 1LD0RB 1LE1LA 1RF0RC ---1RE - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LD_1RC1RA_1LD0RB_1LE1LA_1RF0RC_---1RE)
 - BB6 sheet: row 1064, **CRYPTID**, Bell-like, notes: Probviously halting cryptid
 - BusyBeaverWiki: [1RB0LD_1RC1RA_1LD0RB_1LE1LA_1RF0RC_---1RE](https://wiki.bbchallenge.org/wiki/1RB0LD_1RC1RA_1LD0RB_1LE1LA_1RF0RC_---1RE) (analysis by mxdys, 30 Jul 2025; rules proved in Rocq and Lean)
 - **Exact macro rules (8 Nov 2026).** Tools: `scan/m62/`. At every right record in state C the tape is `1^c 0 (01)^b [11] 0` (state (c, b, t), t = 1 if the tail `11` is present). One cycle lowers c by 1:
@@ -2505,6 +2525,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LC 1LC0RD 1LF1LA 1LB1RE 1RB1LE ---0LE - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LC_1LC0RD_1LF1LA_1LB1RE_1RB1LE_---0LE)
 - BB6 sheet: row 1065, **CRYPTID**, Bell-like, notes: Probviously halting tetrational cryptid
 - diagram: 1,197,908 steps, tape width 1001 cells
 - **BusyBeaverWiki article:** [1RB0LC_1LC0RD_1LF1LA_1LB1RE_1RB1LE_---0LE](https://wiki.bbchallenge.org/wiki/1RB0LC_1LC0RD_1LF1LA_1LB1RE_1RB1LE_---0LE). Racheline: probviously halting tetrational cryptid, it "uses the hydra map", lower bound for the halting time about 10^10^120395, chance about 1/4 per exponentiation. mxdys (21 Sep 2025): equivalence class of 3 machines, `1RB0LC_1LC0RD_1LF1LA_1LB1RE_1RB1LE_---0LE`, `1RB1LA_1LC0RE_1LF1LD_1RB0LC_1LB1RA_---0LA`, `1RB1LA_1LC0RE_1LF1LD_0RA0LC_1LB1RA_---0LA`. Our no. [98](#98) is not in this class. Lean-verified local rules by Opus 4.7 / DrDisentangle ("5-step bump family").
@@ -2523,6 +2544,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0RE 1LC1LD 0RA0LD 1LB0LA 1RF1RA ---1LB - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0RE_1LC1LD_0RA0LD_1LB0LA_1RF1RA_---1LB)
 - BB6 sheet: row 1066, **CRYPTID**, Bell-like, notes: Probviously halting tetrational cryptid
 - diagram: 282,270 steps, tape width 1001 cells
 
@@ -2535,6 +2557,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1RE 1LC1LD ---1LA 1LB1LE 0RF0RA 1LD1RF - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1RE_1LC1LD_---1LA_1LB1LE_0RF0RA_1LD1RF)
 - BB6 sheet: row 1067, **CRYPTID**, Bell-like, notes: Probviously halting tetrational cryptid
 - BusyBeaverWiki: [1RB1RE_1LC1LD_---1LA_1LB1LE_0RF0RA_1LD1RF](https://wiki.bbchallenge.org/wiki/1RB1RE_1LC1LD_---1LA_1LB1LE_0RF0RA_1LD1RF)
 - diagram: 181,696 steps, tape width 1001 cells
@@ -2598,6 +2621,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LC 0LC0RF 1RD1LC 0RA1LE ---0LD 1LF1LA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LC_0LC0RF_1RD1LC_0RA1LE_---0LD_1LF1LA)
 - BB6 sheet: row 1068, **CRYPTID**, Bell-like, notes: Probviously halting tetrational cryptid, Part of Category 1
 - diagram: 945,825 steps, tape width 1001 cells
 
@@ -2610,6 +2634,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LD 1RC1RE 0LA1LB 0LD1LC 1RF0RA ---0RC - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LD_1RC1RE_0LA1LB_0LD1LC_1RF0RA_---0RC)
 - BB6 sheet: row 1069, **CRYPTID**, Bell-like, notes: Probviously nonhalting cryptid, similar to Antihydra
 - diagram: 511,588 steps, tape width 1001 cells
 
@@ -2622,6 +2647,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LB 1LC0RE 1LA1LD 0LC--- 0RB0RF 1RE1RB - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LB_1LC0RE_1LA1LD_0LC---_0RB0RF_1RE1RB)
 - **Same table as no. [58](#58), other start state (13 Nov 2026).** No. 68 is no. 58 (mirrored) started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 - BB6 sheet: row 1070, **CRYPTID**, Bell-like, notes: Probviously nonhalting cryptid, similar to Antihydra
@@ -2636,6 +2662,7 @@ Wiki: [1RB---_0RC0RE_1RD1RF_1LE0LB_1RC0LD_1RC1RA - BusyBeaverWiki](https://wiki.
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LE 0LC0LB 1RD1LC 1RD1RA 1RF0LA ---1RE - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LE_0LC0LB_1RD1LC_1RD1RA_1RF0LA_---1RE)
 - BB6 sheet: row 1071, **CRYPTID**, Bell-like, notes: Tetrational cryptid (3/5 of becoming TC, 2/5 of halting), see source 2 for more exact chances and refinements, Part of Category 1
 - diagram: 268,228 steps, tape width 1001 cells
 - **BusyBeaverWiki article:** [1RB1LE_0LC0LB_1RD1LC_1RD1RA_1RF0LA_---1RE](https://wiki.bbchallenge.org/wiki/1RB1LE_0LC0LB_1RD1LC_1RD1RA_1RF0LA_---1RE): tetrational cryptid found by Racheline (30 Jul 2024), "the first discovered Cryptid which is neither probviously halting nor probviously non-halting"; estimate 3/5 translated cycler, 2/5 HALT. Rules (Racheline) with A(n + 6, m) = `0^inf <C (10)^n 1^m 0^inf`: A(2n, m) → A(3n, m − 3), A(2n + 1, m) → A(3n + 1, m − 2) (m ≥ 3); A(n, 1) = A(n + 1, 0); A(2n, 0) → translated cycler; A(2n + 1, 0) → A(6, 6n − 15); A(2n, 2) → HALT; A(2n + 1, 2) → A(6, 6n − 10); start A(6, 3). Formalized in Lean (rwst).
@@ -2742,6 +2769,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1RD 1LC0LE 1RA0LB 1RA1RF 0RA0RC 1RE--- - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1RD_1LC0LE_1RA0LB_1RA1RF_0RA0RC_1RE---)
 - **Same table as nos. [51](#51), [61](#61), [93](#93), other start state (13 Nov 2026).** No. 71 is no. 51 (mirrored) started in state C; no. 61 started in state C; no. 93 started in state B. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 - BB6 sheet: row 1075, Bell-like, notes: Could be solvable
@@ -2867,6 +2895,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0RD 1RC0LF 1LA0LB ---1RE 1LB1RA 0LC0RA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0RD_1RC0LF_1LA0LB_---1RE_1LB1RA_0LC0RA)
 - **Never halts**: open [PR 70](https://github.com/ccz181078/busycoq/pull/70) by Zohu (16 Nov 2026), proof of nonhalting with an opaque-block certificate; holdout #42. Together with [77](#77) (same table, other start), both machines are covered by open PRs.
 
 - **Same table as no. [77](#77), other start state (13 Nov 2026).** No. 74 is no. 77 started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
@@ -2911,6 +2940,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LF 1LC0LA 1RA0RD ---1RE 1LA1RC 0LB0RC - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LF_1LC0LA_1RA0RD_---1RE_1LA1RC_0LB0RC)
 - **Never halts**: open [PR 69](https://github.com/ccz181078/busycoq/pull/69) by Zohu (16 Nov 2026), proof of nonhalting with an opaque-block certificate; holdout #140. Together with [74](#74) (same table, other start), both machines are covered by open PRs.
 
 - **Same table as no. [74](#74), other start state (13 Nov 2026).** No. 77 is no. 74 started in state B. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
@@ -3235,6 +3265,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LC 1RC1RE 1LA0LD 0RB0RA 1RB1RF 1RD--- - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LC_1RC1RE_1LA0LD_0RB0RA_1RB1RF_1RD---)
 - **Same table as nos. [51](#51), [61](#61), [71](#71), other start state (13 Nov 2026).** No. 93 is no. 51 (mirrored) started in state B; no. 61 started in state E; no. 71 started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 - BB6 sheet: row 1114, Bell-like
@@ -3265,6 +3296,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB0LE 1RC--- 1RD1RE 1LA0RF 0RC0LA 0LC0RB - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB0LE_1RC---_1RD1RE_1LA0RF_0RC0LA_0LC0RB)
 - **Status:** **decided (never halts), 3 Nov 2026** ([Discord](https://discord.com/channels/960643023006490684/1239205785913790465/1567184717650862173))
 - **From the Rocq proof:** `1RB0LE_1RC---_1RD1RE_1LA0RF_0RC0LA_0LC0RB`. No custom checker: only `ES_v3` and `Individual62`. The machine has no chaotic tail. At its left records the tape is a few periodic blocks with counts plus a short fixed end word, so it runs as a register machine on eight tape forms. Every rule is linear in the counts, for example N1(a, b, d) -> N1(a+3, b+12, d-2); the only case splits are small d, parity of the counts, and z = 1..5 at the end of a conversion. An inductive invariant of linear inequalities keeps every rule applicable, and no rule halts. The main theorem is `progress_nonhalt` on that invariant, with 34 one-line rules (`es'`, or a local `esr` for more than three counts). Before Rocq: the register machine equals the plain machine's tapes cell by cell on all 4,534 records from step 50,497 to 5.1e9.
 
@@ -3360,6 +3392,7 @@ Checks:
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LA 1LC0RE 1LF1LD 1RE0LC 1LB1RA ---0LA - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LA_1LC0RE_1LF1LD_1RE0LC_1LB1RA_---0LA)
 - BB6 sheet: row 1123, Bell-like
 - diagram: 1,197,278 steps, tape width 1001 cells
 - **BusyBeaverWiki article:** [1RB1LA_1LC0RE_1LF1LD_1RE0LC_1LB1RA_---0LA](https://wiki.bbchallenge.org/wiki/1RB1LA_1LC0RE_1LF1LD_1RE0LC_1LB1RA_---0LA): potential cryptid found by Marco Dos Santos (with Gemini), "probvious behavior not yet analyzed". His rules use C(a, b, c, d) = `0^inf 1^(a+1) C> 00 1^(b+4) (01)^c 1^d 011 0^inf`, d ∈ {3, 6}; start C(4, 0, 0, 3) after 162 steps.
@@ -3620,6 +3653,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LE 0LC1RE ---1LD 0RD1LA 0RF1RF 1RA0LB - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LE_0LC1RE_---1LD_0RD1LA_0RF1RF_1RA0LB)
 - **Halts**: open [PR 75](https://github.com/ccz181078/busycoq/pull/75) by Zohu (16 Nov 2026), proof that it halts; holdout #87.
 
 - source: [Machines at the Edge](https://wiki.bbchallenge.org/wiki/User:RobinCodes/Machines_at_the_Edge) (RobinCodes), Racheline's list of possibly tetrational machines
@@ -3661,6 +3695,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 
 <details><summary>show / hide</summary>
 
+- Wiki: [1RB1LD 1RC0LE 1LA1RE 0LF1LA 1RB0RB ---0LB - BusyBeaverWiki](https://wiki.bbchallenge.org/wiki/1RB1LD_1RC0LE_1LA1RE_0LF1LA_1RB0RB_---0LB)
 - source: [Machines at the Edge](https://wiki.bbchallenge.org/wiki/User:RobinCodes/Machines_at_the_Edge) (RobinCodes), probviously halting cryptids
 - BB6 sheet: row 560, CRYPTID, Shift-overflow bouncer counter, notes: Probviously halting cryptid
 - diagram: 388,426 steps, tape width 1001 cells
