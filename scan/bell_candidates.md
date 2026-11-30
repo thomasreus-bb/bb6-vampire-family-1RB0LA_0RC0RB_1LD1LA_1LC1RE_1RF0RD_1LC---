@@ -3809,6 +3809,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 5 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 148](#148): same table, other start: this machine is no. 148 mirrored, started in state C.
+- **Analysis (30 Nov 2026), details in [`m116/README.md`](m116/README.md).** The tape is a sequence of blocks `1^8 0^2` with a few defects. Each defect is a digit with a cycle of 7 states; the head passes it in 2 of the 7 states and turns back otherwise, so the tape is a counter. A Bell starts when a carry runs through all defects to the right end (the head then extends the tape on the right and arrives at the left end in state B). The defects move right by about 2, 7, 28, 98, 345, 1,212 blocks per Bell (rank 1, 2, 3, … from the right). Macro simulator up to Bell 68 (3.4·10¹¹ steps), no HALT. Not a vampire (no single growing block).
 - diagram: 920,657 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LB_1RC0LA_1RD---_0RE1LD_1LF0RF_1LA1RB.png" alt="space-time diagram" height="350">

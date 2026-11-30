@@ -1,0 +1,68 @@
+BELL 1 steps=1.0000000000e+01 lo=-1 hi=4 | 1^1 || 18000^1
+BELL 2 steps=4.3400000000e+02 lo=-10 hi=15 | 1b6^1 || f3cf0^1
+BELL 3 steps=1.9900000000e+03 lo=-23 hi=20 | 6^1 || 7f9fe^1 7f9e7^1 80000^1
+BELL 4 steps=3.5360000000e+03 lo=-40 hi=23 | 66db6^1 || ff3cc^1 cff3c^1 f0000^1
+BELL 5 steps=8.2670000000e+03 lo=-60 hi=26 | || fff9f^1 e7f9f^2 e79e7^1 9e000^1
+BELL 6 steps=1.4610000000e+04 lo=-86 hi=33 | 19^1 || ff3fc^3 f333f^1 cff3f^1 cf3c0^1
+BELL 7 steps=2.8322000000e+04 lo=-123 hi=36 | 6^1 || 7f9fe^5 7999e^1 79fe7^1 f9e78^1
+BELL 8 steps=4.4484000000e+04 lo=-162 hi=39 | 3^1 || 3fcff^5 3cccf^1 f3fcf^2 333fc^1 ff3cf^1
+BELL 9 steps=1.2290500000e+05 lo=-260 hi=46 | || fff9f^1 e7f9f^13 e79e7^1 9e000^1
+BELL 10 steps=1.3774000000e+05 lo=-286 hi=53 | 19^1 || ff3fc^3 f333f^1 cff3f^12 cf3c0^1
+BELL 11 steps=1.5528000000e+05 lo=-323 hi=56 | 6^1 || 7f9fe^5 7999e^1 79fe7^1 f9fe7^11 f9e78^1
+BELL 12 steps=1.7527000000e+05 lo=-362 hi=59 | 3^1 || 3fcff^5 3cccf^1 f3fcf^2 333fc^1 ff3fc^11 ff3cf^1
+BELL 13 steps=2.6362400000e+05 lo=-463 hi=62 | 6^1 || 7f9fe^14 7f9e7^1 9fe7f^10 9fe79^1 e0000^1
+BELL 14 steps=3.0335200000e+05 lo=-514 hi=65 | 1b6c^1 || 3fcff^6 3cf3f^1 cff3f^10 cff3c^1 f3fcf^10 3c000^1
+BELL 15 steps=4.3695400000e+05 lo=-633 hi=68 | db6^1 || 9fe7f^16 9fe79^1 99fe7^1 f9fe7^7 9e7f9^1 fe7f9^8 e7800^1
+BELL 16 steps=6.7476200000e+05 lo=-782 hi=71 | 3^1 || 3fcff^21 3cccf^1 f3fcf^6 f3ccc^1 ff3fc^5 f3cff^1 3fcff^7 3cf00^1
+BELL 17 steps=1.7236600000e+06 lo=-1135 hi=74 | 36de^1 || 7f9fe^49 7f9e7^1 9fe7f^2 9e79f^1 e7f9f^6 e79e0^1
+BELL 18 steps=2.0404800000e+06 lo=-1268 hi=77 | 6c^1 || fcff3^18 fcf3c^1 ff3fc^41 f333c^1 ccff3^1 fcff3^4 fcf3c^1
+BELL 19 steps=2.5100280000e+06 lo=-1475 hi=80 | 36de^1 || 7f9fe^28 7f9e6^1 67f9f^1 e7f9f^3 e7f9e^1 667f9^1 fe7f9^36 fe79e^1 7f9fe^4 7f9e7^1 80000^1
+BELL 20 steps=3.3557640000e+06 lo=-1766 hi=80 | 19^1 || ff3fc^41 f333f^1 cff3f^9 cf3de^1 7f9fe^35 7fff9^1 fe7f9^3 fe7ff^1 80000^1
+BELL 21 steps=3.4253020000e+06 lo=-1803 hi=80 | 6^1 || 7f9fe^5 7999f^1 e7f9f^37 e7f9e^1 79fe7^1 f9fe7^8 f9e79^1 fe7f9^35 fe79f^1 fe7f9^3 fe7ff^1 80000^1
+BELL 22 steps=3.9472500000e+06 lo=-2014 hi=83 | 1b6c^1 || 3fcff^29 3cccf^1 f3fcf^28 333fc^1 ff3fc^5 ff3cf^1 3fcff^34 3fcf3^1 cff3f^3 cff3c^1 f0000^1
+BELL 23 steps=7.9924340000e+06 lo=-2703 hi=86 | 6^1 || 7f9fe^98 7999f^1 e7f9f^36 e7f9e^1 79fe7^1 f9fe7^2 9e000^1
+BELL 24 steps=8.6416360000e+06 lo=-2860 hi=89 | 66db6^1 || ff3fc^20 ff3cc^1 cff3f^87 cff3c^1 ccff3^1 fcff3^34 cf3fc^1 ff3fc^1 f3c00^1
+BELL 25 steps=1.0231036000e+07 lo=-3231 hi=92 | 36c^1 || e7f9f^52 e7f9e^1 79fe7^1 f9fe7^77 f9e66^1 7f9fe^32 79e7f^1 9e780^1
+BELL 26 steps=1.1899026000e+07 lo=-3588 hi=99 | 6c^1 || fcff3^50 fcf3c^1 ff3fc^29 f333f^1 cff3f^70 cff3c^1 ccff3^1 fcff3^30 cf3cf^1
+BELL 27 steps=1.8210538000e+07 lo=-4429 hi=106 | d9^1 || f9fe7^119 f9e66^1 7f9fe^9 7f9e6^1 67f9f^1 e7f9f^64 e7f9e^1 79fe7^1 f9fe7^29 9e000^1
+BELL 28 steps=2.1934266000e+07 lo=-4942 hi=109 | 3^1 || 3fcff^73 3cccf^1 f3fcf^85 3cff3^1 fcff3^63 cf3fc^1 ff3fc^28 f3c00^1
+BELL 29 steps=2.5547548000e+07 lo=-5487 hi=112 | 36^1 || fe7f9^77 e667f^1 9fe7f^36 9e667^1 f9fe7^75 999fe^1 7f9fe^60 79e7f^1 9fe7f^27 9e780^1
+BELL 30 steps=4.1680866000e+07 lo=-6850 hi=115 | 1b6^1 || f3fcf^194 f3cf3^1 fcff3^1 cf3fc^1 ff3fc^64 ff3cc^1 cff3f^58 cf3cf^1 f3fcf^26 f3cf0^1
+BELL 31 steps=4.7551863000e+07 lo=-7420 hi=118 | || fff9f^1 e7f9f^80 e7999^1 fe7f9^156 fe799^1 9fe7f^55 9e667^1 f9fe7^55 f9e79^1 fe7f9^25 fe79e^1
+BELL 32 steps=6.6496418000e+07 lo=-8822 hi=121 | 3^1 || 3fcff^200 3fcf3^1 cff3f^121 cf3cf^1 f3fcf^45 333fc^1 ff3fc^52 ff3cf^1 3fcff^24 3fcf3^1 c0000^1
+BELL 33 steps=1.0284019100e+08 lo=-10700 hi=124 | || f9fff^1 fe7f9^266 fe799^1 9fe7f^76 9e667^1 f9fe7^85 f9e79^1 fe7f9^34 fe799^1 9fe7f^50 9fe79^1 e7f9f^23 e7f9e^1 78000^1
+BELL 34 steps=2.5802970100e+08 lo=-14940 hi=127 | || 33cff^1 f3fcf^605 f3ccc^1 ff3fc^49 ff3cf^1 3fcff^24 3cccf^1 f3fcf^48 3cff3^1 fcff3^22 cf000^1
+BELL 35 steps=3.1589601200e+08 lo=-16809 hi=130 | d9^1 || f9fe7^266 f9e79^1 fe7f9^481 fe799^1 9fe7f^14 9fe79^1 e7f9f^13 e7f9e^1 667f9^1 fe7f9^45 e79fe^1 7f9fe^21 79e00^1
+BELL 36 steps=4.0626165000e+08 lo=-19714 hi=130 | 1b6c^1 || 3fcff^414 3cf3f^1 cff3f^73 cf333^1 fcff3^426 fcf3d^1 e7f9f^8 e7fff^1 9fe7f^44 9fe79^1 fe7f9^21 ffe00^1
+BELL 37 steps=4.0845381700e+08 lo=-19860 hi=130 | || fff9f^1 e7f9f^19 e7f9e^1 79fe7^1 f9fe7^404 9e7f9^1 fe7f9^70 e79fe^1 7f9fe^425 7f9e7^1 9fe7f^8 9fe79^1 ffe7f^1 9fe7f^43 9fe79^1 fe7f9^21 ffe00^1
+BELL 38 steps=4.1052162200e+08 lo=-20172 hi=130 | 6d9^1 || cff3f^43 cff3c^1 f79fe^1 7f9fe^398 7ffff^1 9fe7f^68 9fe79^1 fe7f9^425 fe7ff^1 9fe7f^8 9fe79^1 ffe7f^1 9fe7f^43 9fe79^1 fe7f9^21 ffe00^1
+BELL 39 steps=4.1063692800e+08 lo=-20181 hi=130 | 1^1 || 1fe7f^1 9e667^1 f9fe7^43 9e7f9^1 fe7f9^398 fe79e^1 7f9fe^68 7f9ff^1 fe7f9^425 fe7ff^1 9fe7f^8 9fe79^1 ffe7f^1 9fe7f^43 9fe79^1 fe7f9^21 ffe00^1
+BELL 40 steps=5.3659379500e+08 lo=-23700 hi=133 | || 3ff3f^1 cff3f^501 cff3c^1 ccff3^1 fcff3^197 cf3fc^1 ff3fc^10 ff3cc^1 cff3f^409 cf333^1 fcff3^3 fcf33^1 3fcff^43 3cf3f^1 cff3f^20 cf3c0^1
+BELL 41 steps=8.0261627000e+08 lo=-28889 hi=136 | d9^1 || f9fe7^740 f9e79^1 fe7f9^158 e79fe^1 7f9fe^99 79e7f^1 9fe7f^389 9e79f^1 e7f9f^40 e79e7^1 f9fe7^19 f9e78^1
+BELL 42 steps=1.2593448840e+09 lo=-35620 hi=139 | 66db6^1 || ff3fc^960 f3cff^1 3fcff^293 3fcf3^1 33fcf^1 f3fcf^30 333fc^1 ff3fc^62 ff3cc^1 cff3f^379 cf333^1 fcff3^37 fcf3c^1 ff3fc^18 ff3cf^1
+BELL 43 steps=1.6651609500e+09 lo=-41447 hi=139 | 36^1 || fe7f9^832 fe79e^1 7f9fe^573 7f9e7^1 9fe7f^183 9fe79^1 ef3fc^1 ff3fc^53 f3cff^1 3fcff^376 3cf3f^1 cff3f^36 cff3c^1 3cff3^1 fcff3^17 fcfff^1
+BELL 44 steps=1.6702076560e+09 lo=-41608 hi=139 | 6c^1 || fcff3^22 fcf3c^1 ff3fc^821 ff3cc^1 cff3f^570 cff3c^1 f3fcf^183 3cff3^1 fcff3^53 ffcff^1 3fcff^376 3cf3f^1 cff3f^36 cff3c^1 3cff3^1 fcff3^17 fcfff^1
+BELL 45 steps=3.3231865900e+09 lo=-55361 hi=142 | 1^1 || 1fe7f^1 9fe7f^1964 9e667^1 f9fe7^261 f9e66^1 7f9fe^94 7999f^1 e7f9f^28 e79e7^1 f9fe7^369 999fe^1 7f9fe^34 7f9e7^1 9fe7f^17 9fe79^1 e0000^1
+BELL 46 steps=5.7094655820e+09 lo=-70350 hi=145 | 1b6^1 || f3fcf^2140 f3cf3^1 fcff3^973 fcf3c^1 ff3fc^358 ff3cc^1 cff3f^32 cff3c^1 f3fcf^17 3c000^1
+BELL 47 steps=5.8711428040e+09 lo=-72221 hi=148 | 1^1 || 1fe7f^1 9fe7f^266 9e667^1 f9fe7^2016 999fe^1 7f9fe^937 7f9e7^1 9fe7f^348 9e667^1 f9fe7^30 9e7f9^1 fe7f9^15 e7800^1
+BELL 48 steps=6.1842034710e+09 lo=-76960 hi=151 | || 33fff^1 fcff3^675 fcf3c^1 ff3fc^1893 f333f^1 cff3f^902 cff3c^1 f3fcf^338 333fc^1 ff3fc^27 f3cff^1 3fcff^14 3cf00^1
+BELL 49 steps=6.7174246340e+09 lo=-83489 hi=154 | d9^1 || f9fe7^932 f9e79^1 fe7f9^242 fe799^1 9fe7f^1769 9e667^1 f9fe7^868 9e7f9^1 fe7f9^326 fe799^1 9fe7f^25 9e79f^1 e7f9f^13 e79e0^1
+BELL 50 steps=8.6402717970e+09 lo=-98020 hi=157 | || 3ff3f^1 cff3f^2074 cff3c^1 f3fcf^1645 f3ccc^1 ff3fc^833 f3cff^1 3fcff^316 3cccf^1 f3fcf^22 f3cf3^1 fcff3^12 fcf3c^1
+BELL 51 steps=9.4349419380e+09 lo=-104553 hi=160 | db6^1 || 9fe7f^932 9e79f^1 e7f9f^1641 e7f9e^1 667f9^1 fe7f9^1520 fe799^1 9fe7f^798 9e79f^1 e7f9f^305 e7f9e^1 667f9^1 fe7f9^19 fe79e^1 7f9fe^11 7f9e7^1 80000^1
+BELL 52 steps=1.2092163738e+10 lo=-121130 hi=163 | 1b6^1 || f3fcf^2368 3cff3^1 fcff3^1207 fcf33^1 3fcff^1397 3fcf3^1 33fcf^1 f3fcf^762 f3cf3^1 fcff3^295 fcf33^1 3fcff^17 3fcf3^1 cff3f^10 cff3c^1 f0000^1
+BELL 53 steps=1.7437342687e+10 lo=-143960 hi=166 | || fff9f^1 e7f9f^3260 e7999^1 fe7f9^853 fe79e^1 7f9fe^775 7999f^1 e7f9f^1273 e7f9e^1 667f9^1 fe7f9^727 fe79e^1 7f9fe^285 7999f^1 e7f9f^14 e7f9e^1 79fe7^1 f9fe7^9 9e000^1
+BELL 54 steps=3.9802733572e+10 lo=-194814 hi=169 | 1b6c^1 || 3fcff^7264 3cf3f^1 cff3f^340 cff3c^1 ccff3^1 fcff3^1150 cccff^1 3fcff^692 3fcf3^1 cff3f^274 cff3c^1 ccff3^1 fcff3^12 cf3fc^1 ff3fc^8 f3c00^1
+BELL 55 steps=4.6175562577e+10 lo=-213220 hi=172 | || f9fff^1 fe7f9^2628 e79fe^1 7f9fe^7097 7999f^1 e7f9f^657 e7f9e^1 79fe7^1 f9fe7^263 f9e66^1 7f9fe^10 79e7f^1 9fe7f^7 9e780^1
+BELL 56 steps=4.7384686954e+10 lo=-219748 hi=175 | 6c^1 || fcff3^932 fcf3c^1 ff3fc^2195 f333f^1 cff3f^6973 cf333^1 fcff3^623 cf3fc^1 ff3fc^253 f333f^1 cff3f^7 cf3cf^1 f3fcf^6 f3cf0^1
+BELL 57 steps=5.0456245968e+10 lo=-236323 hi=178 | 6^1 || 7f9fe^2368 79e7f^1 9fe7f^1760 9fe79^1 99fe7^1 f9fe7^6849 f9e66^1 7f9fe^588 79e7f^1 9fe7f^242 9fe79^1 99fe7^1 f9fe7^4 f9e79^1 fe7f9^5 fe79e^1
+BELL 58 steps=5.6215762450e+10 lo=-259160 hi=181 | 66db6^1 || ff3fc^3260 ff3cc^1 cff3f^853 cff3c^1 f3fcf^1328 f3ccc^1 ff3fc^6726 ff3cc^1 cff3f^553 cf3cf^1 f3fcf^232 f3ccc^1 ff3fc^2 ff3cf^1 3fcff^4 3fcf3^1 c0000^1
+BELL 59 steps=7.8995490290e+10 lo=-310009 hi=184 | d9^1 || f9fe7^7264 f9e79^1 fe7f9^894 e667f^1 9fe7f^6602 9fe79^1 99fe7^1 f9fe7^517 f9e79^1 fe7f9^222 e6679^1 e7f9f^3 e7f9e^1 78000^1
+BELL 60 steps=8.0704220220e+10 lo=-316040 hi=187 | 66db6^1 || ff3fc^860 f3cff^1 3fcff^6864 3cf3f^1 cff3f^779 cf333^1 fcff3^6570 fcf33^1 3fcff^509 3cf3f^1 cff3f^218 cff3c^1 ccff3^1 fcff3^3 cf000^1
+BELL 61 steps=8.3999200380e+10 lo=-331333 hi=190 | db6^1 || 9fe7f^2184 9fe79^1 99fe7^1 f9fe7^6464 9e7f9^1 fe7f9^664 fe799^1 9fe7f^6538 9e667^1 f9fe7^500 9e7f9^1 fe7f9^215 fe79e^1 7f9fe^3 79e00^1
+BELL 62 steps=9.0516640192e+10 lo=-354650 hi=193 | 1b6^1 || f3fcf^3330 f3cf3^1 fcff3^638 cf3fc^1 ff3fc^6022 ff3cf^1 3fcff^538 3fcf3^1 cff3f^6502 cf333^1 fcff3^490 cccff^1 3fcff^212 3fcf3^1 cff3f^2 cf3c0^1
+BELL 63 steps=1.1103895629e+11 lo=-401515 hi=196 | 36de^1 || 7f9fe^6694 79e7f^1 9fe7f^221 9fe79^1 e7f9f^5591 e79e7^1 f9fe7^415 9e7f9^1 fe7f9^6466 e79fe^1 7f9fe^479 7f9e6^1 67f9f^1 e7f9f^209 e7f9e^1 79fe7^1 f9e78^1
+BELL 64 steps=1.2505170869e+11 lo=-432860 hi=199 | || 33fff^1 fcff3^4476 fcf33^1 3fcff^4615 3fcf3^1 33fcf^1 f3fcf^5155 f3cf3^1 fcff3^290 fcf33^1 3fcff^6431 3cf3f^1 cff3f^469 cf333^1 fcff3^208 cf3cf^1
+BELL 65 steps=1.4730047213e+11 lo=-478620 hi=206 | || f9fff^1 fe7f9^6536 e79fe^1 7f9fe^1441 79e7f^1 9fe7f^3748 9e79f^1 e7f9f^4908 e7999^1 fe7f9^219 fe79e^1 7f9fe^6411 7999f^1 e7f9f^463 e79e7^1 f9fe7^207 9e000^1
+BELL 66 steps=2.0319301452e+11 lo=-555810 hi=209 | 1b6^1 || f3fcf^11027 333fc^1 ff3fc^1416 f333f^1 cff3f^3315 cf333^1 fcff3^4784 fcf33^1 3fcff^184 3fcf3^1 cff3f^6400 cff3c^1 ccff3^1 fcff3^460 fcf3c^1 ff3fc^206 f3c00^1
+BELL 67 steps=2.6817745383e+11 lo=-632040 hi=212 | || f9fff^1 fe7f9^10888 fe799^1 9fe7f^5970 9fe79^1 99fe7^1 f9fe7^2883 999fe^1 7f9fe^4660 7f9e6^1 67f9f^1 e7f9f^148 e7f9e^1 79fe7^1 f9fe7^6389 f9e66^1 7f9fe^458 7f9e7^1 9fe7f^205 9e780^1
+BELL 68 steps=3.4084113149e+11 lo=-711914 hi=215 | 1b6c^1 || 3fcff^11410 3cf3f^1 cff3f^5590 cf333^1 fcff3^4457 cf3fc^1 ff3fc^2450 ff3cc^1 cff3f^4537 cff3c^1 ccff3^1 fcff3^114 cf3fc^1 ff3fc^6379 f333f^1 cff3f^455 cff3c^1 f3fcf^204 f3cf0^1
