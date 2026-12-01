@@ -1,0 +1,49 @@
+# No. 116: closure analysis and a HALT indicator (1 Dec 2026)
+
+Question: can a local situation ever make no. 116 halt (C reads a 1, i.e. B on a 0 with a 1 to its right)?
+
+## 1. What really occurs (`real116.c`)
+A *cluster* is a group of defects whose gaps are all < 12 blocks (left end and right end included).
+Recording every cluster at every sweep start of the real run (with `bell116.c`):
+
+| up to Bell | distinct clusters |
+|---|---|
+| 100 | 863 |
+| 200 | 881 |
+| 400 | 904 |
+| 1100 / 1200 | 904 |
+
+No new local situation since Bell ≈ 400 (85 at the left end, 694 in the middle, 125 at the right end;
+list in `real_clusters116.txt`). None of them halts.
+
+## 2. Naive closure does not work (`closure116.c`)
+Abstraction: clusters separated by long gaps; moves = an arrival in a normal sweep, an arrival in the Bell sweep,
+and the merge of two neighbouring clusters when a long gap shrinks below 12 blocks (gap 11 or 12−1…).
+Every move is a certified TM window (as in `bell116.c`).
+
+- With all merges (`./closure116 600`) the set explodes (> 400,000 clusters) and contains halting clusters.
+- Even with only elementary collisions (two single defects, `./closure116 600 1`) halting clusters appear in the
+  first round, e.g. the word `1^8 0 1^4 0^2 1^4` (normal arrival → HALT).
+- The set of real clusters is not closed either: one normal/Bell move from the 904 real clusters gives 47 new ones
+  (mostly Bell-sweep results of clusters that in reality are never in a passing state at a Bell).
+
+Reason: the abstraction forgets the **timing of the counter**. It allows a Bell sweep whenever one cluster could
+pass, but in reality a Bell needs all defects to pass at the same time.
+
+## 3. What the halting derivations need
+All derivations to HALT found (shortest ones listed by `closure116`) have the same shape: the left-end cluster gets
+**4–7 Bell sweeps in quick succession, only 8–30 sweeps apart**, so that several new defects pile up within
+12 blocks of the left end, collide there, and finally produce a word like `1^8 0 1^4 0^2 1^4` that halts.
+
+## 4. Indicator ("distance to HALT")
+Quick Bells in the real run (Bells 23–1200):
+- A Bell start with a defect closer than 12 blocks to the left end happens 84 times; the gap is then always 2 blocks
+  (5 sweeps after the previous Bell, 66 times) or 10 blocks (19 sweeps after, 18 times).
+- **Never two such Bells in a row**: quick Bells come at most as a pair (normal Bell + one extra Bell).
+- The halting derivations need at least 4 quick Bells in a row.
+
+Indicator: the length of the longest run of quick Bells (Bell starts with the leftmost defect < 12 blocks from the
+left end). Real value: 1 (up to Bell 1200). In the abstract derivations HALT needs ≥ 4.
+This is a heuristic gap, not a proof: the minimal halting run length in the abstraction is not determined, and the
+abstraction does not show that 4 quick Bells are impossible. A proof would need a refined abstraction that keeps
+the counter timing (for example: the left-end cluster together with the number of sweeps until the next Bell).
