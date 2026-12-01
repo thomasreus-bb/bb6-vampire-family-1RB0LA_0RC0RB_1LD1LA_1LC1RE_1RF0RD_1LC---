@@ -67,6 +67,6 @@ is in its normal form, and only for defects whose automaton has been computed. E
 the left end after each Bell, collisions, the merge into E, the Bell sweep itself, unknown words — is done sweep
 by sweep on certified windows, i.e. by the TM itself.
 
-Limits: this is an argument checked by the program, not a formal proof; it is as good as the code (about 600
+Limits: this is an argument checked by the program, not a formal proof; it is as good as the code (about 530
 lines) and has not been checked in Rocq. It does not decide HALT for all time: it only shows that up to the
 computed Bell no halting configuration occurs.
