@@ -110,6 +110,7 @@ Last Bell computed: Bell 112 at 1,846,566,433,083,106 steps, width 49,596,512:
 `B^1263958 X B^392083 Y B^894629 X B^1934482 X B^61668 Y B^354814 X B^15938 X B^22625 X B^6253 Y B^12089 X B^752 Y B^344 E`.
 
 ## Tools
+- `bell116.c` (+ `big.h`): Bell-level simulator with the closed counter formulas and certified TM windows for everything else; Bells 1–1200 in 13 minutes, see [`README_bell116.md`](README_bell116.md).
 - `dsim116.c`, `dec_dsim116.py`, `cmp116.py`: fast simulator, decoder, comparison with `bs116.c` (see above).
 - `bs116.c`: exact backsymbol macro simulator (`./bs116 <TM> <bells> 240`), `decbs116.py` decodes its output.
 - `local116.py`: derives the digit table by running the TM on small windows; `bell_rules116.py`: closed-form rule.
