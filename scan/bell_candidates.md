@@ -138,7 +138,7 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 7 | `1RB1LD_1LC---_1RE0LD`<br>`1LC1LD_1RF0RE_1RA0RC` | #20: start A, rules known<br>#588: start F, rules known | Structural counter + chaotic edge |
 | 8 | `1RB0LD_1RC0RF_1LA1RF`<br>`0LA0RE_1LD---_0RA0RD` | #21 = [118](#118): start A, lottery<br>#106 = [129](#129): start C, mirrored, lottery<br>#182 = [140](#140): start E, mirrored, lottery<br>#214 = [144](#144): start B, lottery | Skelet 1-like Class 1 |
 | 9 | `1RB1RA_1LC0RF_1LD1LC`<br>`1LE0LB_0LF---_1RA1RB` | #23: start A<br>#215: start B, mirrored<br>#288: start D, mirrored<br>#502: start F | – |
-| 10 | `1RB1RE_0RC---_1RD0RD`<br>`1LE0LF_1RA0LD_1LC1RB` | #25 = [43](#43): start A, lottery<br>#37 = [42](#42): start D, mirrored, lottery<br>#336 = [22](#22): start C, lottery | Quadratic Mess |
+| 10 | `1RB1RE_0RC---_1RD0RD`<br>`1LE0LF_1RA0LD_1LC1RB` | #25 = [43](#43): start A, lottery, **halting reduction: open PR [#127](https://github.com/ccz181078/busycoq/pull/127)**<br>#37 = [42](#42): start D, mirrored, lottery (not covered by PR #127)<br>#336 = [22](#22): start C, lottery, **halting reduction: open PR [#127](https://github.com/ccz181078/busycoq/pull/127)** | Quadratic Mess |
 | 11 | `1RB0RE_1RC0RA_0LD0LB`<br>`0LA1LE_1LC1LF_0LA---` | #28: start A, **merged PR [#49](https://github.com/ccz181078/busycoq/pull/49)**<br>#430: start E, mirrored, **merged PR [#49](https://github.com/ccz181078/busycoq/pull/49)** | Chaotic Bell Class 3 |
 | 12 | `1RB1RA_1LC1LE_1RA1LD`<br>`0LB0LC_1LF0RE_1LB---` | #30: start A, rules known<br>#73: start B, mirrored, rules known<br>#169: start E, mirrored, rules known<br>#354: start F, mirrored, rules known | Shift-overflow counter |
 | 13 | `1RB1LF_1LC1RB_1LF1LD`<br>`1LE0RD_1LB---_1LA0LA` | #31: start A, rules known<br>#222: start B, mirrored, rules known | Shift-overflow structural counter |
@@ -2033,6 +2033,7 @@ A heuristic estimate, not a proof. It treats the Bell map as a random map and us
 
 <details><summary>show / hide</summary>
 
+- **busycoq PR [#127](https://github.com/ccz181078/busycoq/pull/127) (open, 1 Dec 2026)** gives an exact halting reduction (not a nonhalting proof) for nos. [43](#43) and [22](#22), which have the same transition table. No. 42 (mirrored, start D) is **not** covered: the reduction is proved only for the runs of 43 and 22 from the blank tape.
 - **Same table as nos. [22](#22), [43](#43), other start state (13 Nov 2026).** No. 42 is no. 22 (mirrored) started in state B; no. 43 (mirrored) started in state D. No common configuration found; the runs of 22 and 42 drift apart. Overview: *Related machines among the candidates* at the top.
 
 - scan: 14 levels, 45 phases, mean factor 1.42 (sd 0.23); level starts: 13 15 37 44 53 72 155 198 257 407 458 593 975 1200
