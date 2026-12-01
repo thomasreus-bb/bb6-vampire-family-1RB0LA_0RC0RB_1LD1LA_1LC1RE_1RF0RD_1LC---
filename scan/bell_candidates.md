@@ -566,7 +566,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_yellow.png" width="14" height="14" alt="yellow"> <a id="t113"></a>[113](#113) | <img src="diagrams/mark_yellow.png" width="14" height="14" alt="yellow"><br>– | <img src="diagrams/mark_yellow.png" width="14" height="14" alt="yellow"><br>`1RB0LC_1LC0RE`<br>`1LD1LB_1LA1LD`<br>`1RF0RA_---1RE` | – | binary odometer with "fuel tanks"; same table as #581 (halts, open PR [#76](https://github.com/ccz181078/busycoq/pull/76)), other start; no HALT up to about 10²⁵¹ steps; in the model HALT with probability 1, but the next chance only at about 10¹³⁰⁰⁰ steps (24 Nov 2026) | – | **#133 Reported by others**: Others have worked on it or discussed it. |
 | <a id="t114"></a>[114](#114) | – | `1RB1RF_1LC1LB`<br>`1RD1LD_1RE0RA`<br>`---0LB_0LF0RC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026) | – | **#1 Reported by others**: Others have worked on it or discussed it. |
 | <a id="t115"></a>[115](#115) | – | `1RB1LE_0RC1RC`<br>`0RD0RB_1RE0RF`<br>`1LA0LE_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 1 similar machine (see chapter) | – | **#7 Some structure seen**: Recursive copy structure. |
-| <a id="t116"></a>[116](#116) | – | `1RB0LB_1RC0LA`<br>`1RD---_0RE1LD`<br>`1LF0RF_1LA1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 1 similar machine (see chapter) | – | **#13 Little known**: Skelet 1-like Class 1 |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t116"></a>[116](#116) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LB_1RC0LA`<br>`1RD---_0RE1LD`<br>`1LF0RF_1LA1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 1 similar machine (see chapter) | – | **#13 Little known**: Skelet 1-like Class 1 |
 | <a id="t117"></a>[117](#117) | – | `1RB0LE_1RC1RF`<br>`1RD0RA_1LE0RC`<br>`1LC0LD_0RD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 14 similar machines (see chapter) | – | **#17 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <a id="t118"></a>[118](#118) | – | `1RB0LD_1RC0RF`<br>`1LA1RF_0LA0RE`<br>`1LD---_0RA0RD` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#21 Little known**: Skelet 1-like Class 1 |
 | <a id="t119"></a>[119](#119) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#32 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
@@ -3805,7 +3805,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="116"></a>
-## [116](#t116). `1RB0LB_1RC0LA_1RD---_0RE1LD_1LF0RF_1LA1RB` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [116](#t116). `1RB0LB_1RC0LA_1RD---_0RE1LD_1LF0RF_1LA1RB` (for later analysis)
 
 <details><summary>show / hide</summary>
 
