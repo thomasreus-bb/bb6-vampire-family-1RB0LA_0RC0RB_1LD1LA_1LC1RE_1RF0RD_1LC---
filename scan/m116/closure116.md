@@ -47,3 +47,21 @@ left end). Real value: 1 (up to Bell 1200). In the abstract derivations HALT nee
 This is a heuristic gap, not a proof: the minimal halting run length in the abstraction is not determined, and the
 abstraction does not show that 4 quick Bells are impossible. A proof would need a refined abstraction that keeps
 the counter timing (for example: the left-end cluster together with the number of sweeps until the next Bell).
+
+## 5. Can two quick Bells follow each other? (`quick116.c`, 1 Dec 2026)
+At every quick Bell up to Bell 1200 the program records the left part of the tape (exact cells from the left end up
+to the first gap of at least 60 blocks) and then runs the TM exactly for 60 further sweeps on
+`left part · B^60 · (Y · B^20)^6 · E` (the right side only has to send the head back normally).
+
+- In 84 quick Bells only **2 different left parts** occur: one 40 cells long (66 times, first at Bell 39, the
+  5-sweep case) and one 120 cells long (18 times, first at Bell 75, the 19-sweep case).
+- For both, the 60 following sweeps produce **no further Bell** (no new leftmost cell in state B).
+- So a second quick Bell right after a quick one could only come from an overflow of the counter within 19 sweeps.
+  This is not excluded by the local check. In all 84 cases the next Bell came at least 1,759 sweeps later; at
+  Bell 1200 a Bell interval has about 10³² sweeps, so if the timing of an extra Bell were independent of the
+  counter, an overflow within 19 sweeps would have a chance of the order of 19/10³² per quick Bell.
+- Correction to section 4: quick Bells do not always follow a regular overflow. Bells 37–39 are a chain of extra
+  Bells (37 and 38 are not quick, 39 is), and the tape at a quick Bell can show defects in the middle of their cycle.
+
+(The check of the right side in `quick116.c` assumes X/Y defects at the right end; this assumption does not hold at
+quick Bells and is not used for the conclusion above.)

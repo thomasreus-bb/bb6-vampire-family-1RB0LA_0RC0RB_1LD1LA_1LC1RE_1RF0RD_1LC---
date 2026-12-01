@@ -1,0 +1,4 @@
+quick Bells 84, distinct left parts 2, right-side condition failed 84 times
+left part first at Bell 75, seen 18 times, length 120 cells: no further Bell after 60 sweeps
+left part first at Bell 39, seen 66 times, length 40 cells: no further Bell after 60 sweeps
+left parts with a second Bell within 60 sweeps: 0
