@@ -65,3 +65,22 @@ to the first gap of at least 60 blocks) and then runs the TM exactly for 60 furt
 
 (The check of the right side in `quick116.c` assumes X/Y defects at the right end; this assumption does not hold at
 quick Bells and is not used for the conclusion above.)
+
+## 6. Test: closure with timing rules (1 Dec 2026, `closure2.c`, `closure3.c`)
+Question: if "no two quick Bells in a row" were proved, would the closure become finite and HALT-free?
+
+- `closure2 600 1 1`: the left-end cluster carries the number of sweeps since its last Bell; a Bell is not allowed
+  if this and the previous interval are both ≤ 19 sweeps. Result: still explodes (> 250,000 clusters after round 2),
+  5 halting clusters, and the abstraction itself produces 97 pairs of quick extra Bells (it is too coarse even to
+  reproduce the rule).
+- `closure3 600 1 1 200`: stronger rule, an overflow Bell at the left end only ≥ 200 sweeps after the previous
+  overflow (in reality ≥ 1,759 sweeps, and from the counter at least 69 sweeps as soon as 3 X/Y defects sit far
+  apart before E). The halting derivations through repeated Bells at the left end disappear, but the closure still
+  explodes and 5 halting clusters remain. Their derivations contain middle clusters that get a Bell sweep every
+  7–20 arrivals. That only happens to the defects next to E (rank 1 gets 6–7 arrivals per Bell, rank 2 about 21).
+
+**Answer:** No. Proving "no two quick Bells in a row" alone would not prove nonhalting. The abstraction then still
+allows halting routes, now through collisions at the right end (defects merging with each other or with E while
+Bell sweeps come every few arrivals). A proof would need an abstraction that keeps the counter timing per rank,
+for example the right end (rank 1, rank 2, E) as an exact finite system and the left end with a minimum distance
+between overflows. In the real run none of the 125 right-end clusters halts.
