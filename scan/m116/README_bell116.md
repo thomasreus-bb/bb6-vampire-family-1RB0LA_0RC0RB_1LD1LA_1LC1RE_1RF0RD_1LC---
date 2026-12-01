@@ -9,7 +9,12 @@ gcc -O2 -o bell116 bell116.c          # needs big.h in the same folder, no other
 ./bell116 -n 100 -w                   # check mode: every sweep on a TM window, no formulas
 ```
 
-Output line per Bell start: `BELL n steps=… sweeps=… width=… : B^g1 u1 B^g2 u2 …` with u = X, Y, E or a raw word.
+Output line per Bell start: `BELL n steps=… sweeps=… width=… quick=… run=… maxrun=… : B^g1 u1 B^g2 u2 …` with u = X, Y, E or a raw word.
+
+**HALT indicator** ([`closure116.md`](closure116.md)): `quick=1` if the leftmost defect is closer than 12 blocks to the left end
+(a "quick Bell"), `run` = quick Bells in a row, `maxrun` = longest run so far. Up to Bell 1200 the longest run is 1;
+the halting derivations of the closure analysis need ≥ 4. A run ≥ 3 is reported on stderr, and the summary at the end
+gives the number of quick Bells and the longest run.
 `steps` is the exact step at which the head reaches the new leftmost cell in state B.
 If the machine halted inside any computed window, the program would print `HALT reached inside a window`
 and stop; if any check below fails, it stops with a message (it never continues on an unchecked rule).

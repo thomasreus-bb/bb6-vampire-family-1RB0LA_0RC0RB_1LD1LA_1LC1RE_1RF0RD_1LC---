@@ -6,6 +6,8 @@
 //           -n BELLS  number of Bell starts to compute (default 200)
 //           -w        window mode only (every sweep with the TM window, no formulas; for checking)
 //           -q        quiet: print only one summary line per Bell (no tape)
+//   Each line also shows the HALT indicator: quick=1 if the leftmost defect is < 12 blocks from the left end,
+//   run = current number of quick Bells in a row, maxrun = longest run so far (see closure116.md).
 //
 // How it works (details in README_bell116.md):
 //  * The tape at the start of a sweep (head at a new leftmost cell in state D) is
@@ -439,10 +441,16 @@ static int formula_step(void){
 // ---------------------------------------------------------------- output
 static const char *uname(int i){ if(i==m && !strcmp(c[i],"1111001111")) return "E";
   if(!strcmp(c[i],"111100111100")) return "Y"; if(!strcmp(c[i],"11110011001100")) return "X"; return NULL; }
+// HALT indicator (see closure116.md): a "quick Bell" is a Bell start whose leftmost defect is closer than
+// GT blocks to the left end. Halting derivations in the closure analysis need >= 4 quick Bells in a row.
+static int qrun=0,qmax=0,qcount=0,qmaxbell=0;
 static void print_bell(int n,big bs){
   char b1[800],b2[800],b3[800];
+  int quick = m>=1 && big_cmpll(g[0],GT)<0 && strcmp(c[1],"1111001111");
+  if(quick){ qrun++; qcount++; if(qrun>qmax){ qmax=qrun; qmaxbell=n; } } else qrun=0;
   big width=big_ll(0); for(int i=0;i<=m;i++){ width=big_addll(width,strlen(c[i])); if(i<m) width=big_add(width,big_mulll(g[i],10)); }
-  printf("BELL %d steps=%s sweeps=%s width=%s",n,big_str(bs,b1),big_str(sweeps_bell,b2),big_str(width,b3));
+  printf("BELL %d steps=%s sweeps=%s width=%s quick=%d run=%d maxrun=%d",n,big_str(bs,b1),big_str(sweeps_bell,b2),big_str(width,b3),quick,qrun,qmax);
+  if(qrun>=3) fprintf(stderr,"*** HALT indicator: %d quick Bells in a row at Bell %d ***\n",qrun,n);
   if(!quiet){ printf(" :"); for(int i=1;i<=m;i++){ const char*nm=uname(i); printf(" B^%s %s",big_str(g[i-1],b1),nm?nm:"[raw]"); if(!nm) printf("=%s",c[i]); } }
   printf("\n"); fflush(stdout);
 }
@@ -482,6 +490,7 @@ int main(int argc,char**argv){
     big bs; int r=window_sweep(&bs); sweeps_bell=big_addll(sweeps_bell,1);
     if(r==1){ bell++; print_bell(bell,bs); sweeps_bell=big_ll(0); }
   }
+  fprintf(stderr,"HALT indicator: %d quick Bells, longest run %d (at Bell %d); halting derivations need >= 4\n",qcount,qmax,qmaxbell);
   fprintf(stderr,"window sweeps %lld, formula steps %lld, memo windows %lld, automaton states %d\n",nwin,nform,nmemo,nent);
   return 0;
 }
