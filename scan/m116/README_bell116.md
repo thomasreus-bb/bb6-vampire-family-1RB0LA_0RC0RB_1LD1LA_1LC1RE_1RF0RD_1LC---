@@ -24,6 +24,7 @@ and stop; if any check below fails, it stops with a message (it never continues 
 - Bell 1000: 9.06·10⁹⁵ steps, tape width 1.29·10⁴⁸ cells, 84 defects.
 - Bell 1200: 4.28·10¹¹⁴ steps, width ≈ 10⁵⁸, 104 defects.
 - Bell 2170 (run by Thomas Reus on his own computer, 1 Dec 2026, about 1¾ hours): 2.42·10¹⁹⁷ steps, width 6.70·10⁹⁸; no HALT, empty error log; 71 quick Bells in Bells 1201–2170, longest run 1.
+- Bell 3000 (same run, finished 2 Dec 2026): 5.19·10²⁶⁷ steps, width 8.28·10¹³³; no HALT; 133 quick Bells in Bells 1201–3000, longest run 1.
 - Check: identical tapes, step counts and sweep counts with the window-only mode (`-w`) for Bells 23–100, and
   identical with `dsim116.c` / `bs116.c` (Bells 23–112 / 23–85).
 - The number of defects grows about linearly (≈ Bell number / 11), so the time per Bell grows slowly; numbers
