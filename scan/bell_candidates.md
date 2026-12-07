@@ -188,7 +188,7 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 57 | `1RB1RE_1RC0RF_0LD---`<br>`1LE1LD_1RA0LB_0RE1RF` | #138: start A, lottery<br>#227: start E, lottery<br>#308: start B, lottery<br>#358: start D, mirrored, lottery | Unknown |
 | 58 | `1RB0LE_0RC---_1RD0LA`<br>`1RE0RA_1LC0LF_0RC1LC` | #141: start A, rules known<br>#315: start E, mirrored, rules known | Monotone list |
 | 59 | `1RB0LC_1RC0RA_1LA0LD`<br>`1LE0RB_1RB1LF_0LA---` | #145 = [136](#136): start A, structure<br>#310 = [156](#156): start C, mirrored, structure<br>#313 = [157](#157): start B, structure | Chaotic Bell Class 3 |
-| 60 | `1RB0LE_0LC0RB_1RD1LD`<br>`1RA1LF_0LB1LE_---1LB` | #147: start A, structure<br>#394: start C, structure | Shift-overflow counter |
+| 60 | `1RB0LE_0LC0RB_1RD1LD`<br>`1RA1LF_0LB1LE_---1LB` | #147: start A, structure, **nonhalting: open PR [#132](https://github.com/ccz181078/busycoq/pull/132)**<br>#394: start C, structure, **nonhalting: open PR [#133](https://github.com/ccz181078/busycoq/pull/133)** | Shift-overflow counter |
 | 61 | `1RB0RE_1LC0LE_---1LD`<br>`1LE1LB_1RA0LF_0RD1LA` | #149: start A, rules known<br>#328: start D, mirrored, rules known | Quadratic Mess |
 | 62 | `1RB1LF_1RC1LD_1LB1LE`<br>`1LE0LD_0LA0RE_1RD---` | #150 = [78](#78): start A, lottery<br>#160 = [79](#79): start B, lottery<br>#349 = [92](#92): start D, mirrored, lottery | Bell-like |
 | 63 | `1RB0RF_1LC1LF_1RD1LC`<br>`---1RE_0RC1RF_1RA0LB` | #151: start A, rules known<br>#472: start F, rules known | Shift-overflow counter |
@@ -209,7 +209,7 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 78 | `1RB0LD_1LC0RA_1RA1LB`<br>`1LA1LE_1RF0LC_---0RE` | #186 = [24](#24): start A, **cryptid**<br>#317: start D, mirrored, **cryptid**<br>#573: start C, **cryptid** | Quadratic Mess |
 | 79 | `1RB0RB_1LC1RA_1LF0LD`<br>`0LE1LD_1LA1LC_---1LA` | #187: start A, structure<br>#516: start E, mirrored, structure | Shift-overflow bouncer counter |
 | 80 | `1RB1RE_1RC0RF_0LD---`<br>`1LE1LD_1RA0LB_0RE0RF` | #188: start A, structure<br>#415: start B, structure<br>#426: start D, mirrored, structure<br>#429: start E, structure | Chaotic Bell Class 1 |
-| 81 | `1RB1LE_1RC1LD_1RD0LF`<br>`0LA0RD_---1LB_0LD1LF` | #190: start A, structure<br>#277: start B, structure | Shift-overflow counter |
+| 81 | `1RB1LE_1RC1LD_1RD0LF`<br>`0LA0RD_---1LB_0LD1LF` | #190: start A, structure, **nonhalting: open PR [#134](https://github.com/ccz181078/busycoq/pull/134)**<br>#277: start B, structure, **nonhalting: open PR [#135](https://github.com/ccz181078/busycoq/pull/135)** | Shift-overflow counter |
 | 82 | `1RB0LD_0LB1RC_0RD---`<br>`1RE0RF_1LF0RA_0LA0LF` | #201 = [142](#142): start A, lottery<br>#505 = [176](#176): start D, lottery | Skelet 1-like Class 1 |
 | 83 | `1RB1RA_1LC0RD_1LD1LB`<br>`1LE0LF_0RA---_0LB1RE` | #210: start A, structure<br>#439: start B, mirrored, structure<br>#546: start C, mirrored, structure | Unknown |
 | 84 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0LA---` | #216 = [145](#145): start A, lottery<br>#219 = [146](#146): start B, mirrored, lottery | Skelet 1-like Class 1 |
