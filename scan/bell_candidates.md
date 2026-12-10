@@ -584,10 +584,10 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <a id="t131"></a>[131](#131) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RC---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#52 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t132"></a>[132](#132) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RD1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#54 Some structure seen**: Two arrays of balanced-ternary codes. Automaton-style proofs have failed on it so far. |
 | <a id="t133"></a>[133](#133) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RD---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#68 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t134"></a>[134](#134) | – | `1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **Nonhalting proof in Rocq: open busycoq [PR #146](https://github.com/ccz181078/busycoq/pull/146) (9 Dec 2026)**; **#69 Little known**: Skelet 1-like Class 1 |
+| 🟩 <a id="t134"></a>[134](#134) | 🟩<br>– | 🟩<br>`1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **Nonhalting proof in Rocq: open busycoq [PR #146](https://github.com/ccz181078/busycoq/pull/146) (9 Dec 2026)**; **#69 Little known**: Skelet 1-like Class 1 |
 | <a id="t135"></a>[135](#135) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LC---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#71 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t136"></a>[136](#136) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RB1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#145 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t137"></a>[137](#137) | – | `1RB1RE_1LC0RC`<br>`1RA1LD_1RB0LA`<br>`0LC1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **Nonhalting proof in Rocq: open busycoq [PR #148](https://github.com/ccz181078/busycoq/pull/148) (9 Dec 2026)**; **#166 Little known**: Skelet 1-like Class 1 |
+| 🟩 <a id="t137"></a>[137](#137) | 🟩<br>– | 🟩<br>`1RB1RE_1LC0RC`<br>`1RA1LD_1RB0LA`<br>`0LC1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **Nonhalting proof in Rocq: open busycoq [PR #148](https://github.com/ccz181078/busycoq/pull/148) (9 Dec 2026)**; **#166 Little known**: Skelet 1-like Class 1 |
 | <a id="t138"></a>[138](#138) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1LC1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#168 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <a id="t139"></a>[139](#139) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#170 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t140"></a>[140](#140) | – | `1RB---_0RC0LA`<br>`1LD0RB_1LE0LF`<br>`1RC1LF_0LC0LB` | – | for later analysis; added as a machine similar to no. [118](#118), [129](#129) (30 Nov 2026) | – | **#182 Little known**: Skelet 1-like Class 1 |
@@ -4351,7 +4351,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="134"></a>
-## [134](#t134). `1RB1LD_1RC1RE_1LA0RA_1RC0LB_0LA1RF_---1RD` (for later analysis)
+## 🟩 [134](#t134). `1RB1LD_1RC1RE_1LA0RA_1RC0LB_0LA1RF_---1RD` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4403,7 +4403,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="137"></a>
-## [137](#t137). `1RB1RE_1LC0RC_1RA1LD_1RB0LA_0LC1RF_---1RD` (for later analysis)
+## 🟩 [137](#t137). `1RB1RE_1LC0RC_1RA1LD_1RB0LA_0LC1RF_---1RD` (for later analysis)
 
 <details><summary>show / hide</summary>
 
