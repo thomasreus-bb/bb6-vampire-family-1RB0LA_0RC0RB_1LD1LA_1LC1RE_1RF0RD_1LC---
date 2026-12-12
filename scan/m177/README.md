@@ -73,3 +73,28 @@ from the start cell; the right end is cell 19.
   trip is a question about the y values and gaps of all levels, i.e. the same nested dynamics whose table of
   meeting rules is not known to be closed. **Not proved.** The thin margin (1.024) shows that a simple
   size argument (e.g. "the reach shrinks by a fixed factor") is not true.
+
+## Zooms of the turns (`sections/`)
+
+`sections/section1..9.png`: space-time zooms (time downwards) of the first 9 turns of the main unit, at steps
+739, 4,971, 38,363, 334,463, 2,989,231, 26,782,043, 240,898,155, 2,166,713,871, 19,487,962,571 (ratio ≈ 8.994);
+cells from a little left of the erased block to the right end, steps from just before the erase to 12 % later.
+From section 6 on each section looks like a reduced copy of the whole diagram. Made with `sections/zoom.c`
+(input: step and erased cells) and `sections/render.py`.
+
+## Turn rule T (12 Dec 2026)
+
+    0^4 E> 00 (10)^n 100100 1^w 0   ->   1^(2n+7) 00 11 0^(w+1) A> 0      in 6n + w + 34 steps
+
+for all n >= 0, w >= 0, whatever stands left of the 0^4 and right of the last 0 (the head stays inside).
+It is the turn of a unit whose y has run out: (10)^n becomes the wall 1^(2n+7), the block 1^w is erased and
+becomes the gap of the next unit. Composition of four parts, each fixed steps or a shift rule:
+(1) A runs right, `A> 0 (10)^n -> 1^2n A> 0`, and B turns at the `00`; (2) C/D run left, `1^2k <C -> <C (01)^k`
+alternating, and use two of the four 0s; (3) A runs right again over the new `(10)`s and makes the border `00 11`;
+(4) `A> 1^w -> 0^w A>` erases the block (the white gap in the diagrams). Checked for all n, w < 60 by direct
+simulation, and `turn_check.c` finds 87 occurrences in the run from blank tape up to 2·10^10 steps, all
+following the rule exactly. Examples in section 3: the gap at step 38,363 (occurrence at step 37,490, n = 140,
+w = 96) and the turn of the level-1 unit at step 40,416 (n = 23, w = 18). The explorer's Lean turn
+`0^9 A>0 U x 0 w -> 1^(2x+10) <A 1 0 1^(w+4) 0` describes the same event cut at another moment.
+A single rule like this is provable; the open part is that the set of rules (cycle/phase, turn, return,
+meeting rules) is not known to cover every configuration reached from blank tape.
