@@ -219,3 +219,19 @@ counts kept inside a piece); the spurious halts came from restoring forgotten ta
   Local windows, even with the real n-grams, are not enough; a proof needs a global description of the
   tape (the word pattern of the left part, the piece shapes of the right part, the units near the head) as
   the language whose closure is checked.
+
+## Closure check with a global description of the tape (`langproof.py`, 12 Dec 2026)
+
+Instead of n-grams the far parts must belong to two fixed languages, read outward from the head:
+left `(A | B)* END` with A = `1^even (10) 0 1 (10) 0^even`, B = `1^odd (10) 0` (as on the tape); right
+`(S_1 | … | S_47)* T END` with the 47 piece shapes of the snapshots (counts > 32 by parity, `rightlang.pkl`)
+and the fixed tail T. Windows are extended along the automata; runs that leave a window must be read by the
+automaton (else: violation).
+Result: after 751 abstract configurations the halting transition is reached. Cause: the left language
+allows the far part to be empty at any word boundary, so the abstraction lets the head run into the left
+end of the tape too early (`| 1 (10) 0 1^2 <D …`, then a sweep that ends with `| <F 0^4`). In the real run
+the number of words on the left (one per level) is tied to the levels on the right; a description that
+forgets how many words there are cannot exclude this. Two early violations (the early right end of the tape
+is not yet the tail T) also show that the tail must be described with its history.
+Next step would be a description that couples the two sides (e.g. one word on the left per frozen level
+on the right), i.e. a counter-like (non-regular) invariant, which is beyond this kind of finite automaton.
