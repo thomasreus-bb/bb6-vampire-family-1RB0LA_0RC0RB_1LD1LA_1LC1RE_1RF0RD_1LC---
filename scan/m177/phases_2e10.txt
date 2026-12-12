@@ -1,0 +1,11 @@
+main phase 1 at step 21: y=0 w=2  tape 11 cells
+main phase 2 at step 173: y=4 w=2  3y_prev+4=4 ok  tape 31 cells
+main phase 3 at step 1225: y=14 w=2  3y_prev+4=16 DIFFERENT  tape 75 cells
+main phase 4 at step 5625: y=46 w=2  3y_prev+4=46 ok  tape 175 cells
+main phase 5 at step 42717: y=142 w=2  3y_prev+4=142 ok  tape 475 cells
+main phase 6 at step 372173: y=430 w=3  3y_prev+4=430 ok  tape 1343 cells
+main phase 7 at step 3254457: y=1294 w=2  3y_prev+4=1294 ok  tape 3939 cells
+main phase 8 at step 29227657: y=3886 w=3  3y_prev+4=3886 ok  tape 11719 cells
+main phase 9 at step 261912685: y=11662 w=2  3y_prev+4=11662 ok  tape 35051 cells
+main phase 10 at step 2345451753: y=34990 w=3  3y_prev+4=34990 ok  tape 105039 cells
+no halt in 20000000000 steps, 10 main phases

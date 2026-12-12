@@ -1,0 +1,48 @@
+# No. 177: `1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC` (bbchallenge id 154944)
+
+Analysis of 12 Dec 2026.
+
+## External work
+
+fractal-geometry-explorer, busy-beaver-explorer, folder
+[`holdouts/1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC`](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/tree/main/holdouts/1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC)
+(last change commit a567379, PR #903, 11 Dec 2026). Nothing on this machine or its sister no. 115 in busycoq (BB6 branch and PRs up to #170).
+
+- **Units.** The tape is a row of units `U x y w = (10)^x 00 (10)^y 110 0 1^w 0`.
+- **Phase.** With blank cells to its left a unit cycles: `0^6 A>0 U x (y+1) w -> A>0 U (x+3) y (w+2)` in 8x+4y+30 steps
+  (one pair out of y, three pairs into x, two 1s into w, six blank cells used). Against a wall of 1s a slower cycle
+  takes two 1s of the wall: `1 1 <A U (x+1) (y+1) w -> <A U (x+2) y (w+2)`.
+- **Turn.** When y = 0: `0^9 A>0 U x 0 w -> 1^(2x+10) <A 1 0 1^(w+4) 0`: x becomes a wall of 1s, the w-block
+  becomes the blank cells (gap) of the next unit to the right, which runs its own phase: nested levels.
+- **Return.** When the gap is used up: `0^4 A>0 (10)^(x+1) 11 000 -> A>0 U 1 x 2`, a new unit whose y is the old x.
+- **Main phases** at the left end (`P 1 y w`): y = 4, 14, 46, 142, 430, ..., y -> 3y+4, **except from no. 17 to 18**
+  (488,413,207 = 3·229,582,510 + 4 − 200,334,327: the unit of level 1 went on 200,334,327 times against the wall of
+  level 0 with the slower cycle). So y -> 3y+4 is not a law.
+- **Table of 134 meeting rules** (one per kind of left turn), each proved in Lean for all sizes and any tape around
+  (`meet_000` ... `meet_133`); every one of the 35.6 million left turns up to 5.1·10^36 steps is an instance of a rule
+  or of a proved phase jump. Not known to be complete: new rules appeared at 1.3·10^14, 1.2·10^18 and 8.1·10^32 steps.
+- **Lean (kernel):** cycle and phase at any depth, turn, return, `phase_gap`, `phase_ones`, `main_to_turn`,
+  `main_from_ret`; reachability of the first three main phases (native_decide).
+- **Run:** exact run-length simulator `c/macro.c`: no halt to 5.1·10^36 steps (37 main phases; 64-bit counters are the limit).
+- **Closure attempts** (abstract runs, n-grams up to 8, lengths mod 6/12): either reach spurious halting frames or do
+  not close; a closing language must describe the levels (walls with gaps, frozen units with joints).
+- **Halting:** the only missing transition is F0; F is entered only from E1, E only from D0. A halt is a left sweep
+  (C keeps a cell, D turns a 1 into 0, alternately) that finds `0 1 0` just left of a cell C passed, e.g. a sweep
+  arriving in C on the right end of `(10)^2 1^m` with m odd (m even passes): a question of parities at the joints.
+- **Sister:** no. 115 (`1RB1LE_0RC1RC_0RD0RB_1RE0RF_1LA0LE_---1RB`) is this table mirrored, started in state B;
+  a different run (no common configuration in the first 10^7 steps), its own halting question.
+
+## Own check
+
+`phases.c`: plain simulation, prints every main-phase start `P 1 y w` (state A, blank to the left,
+`10 00 (10)^y 110 0 1^w 0` to the right). `phases_2e10.txt`: 2·10^10 steps, no halt, main phases at steps
+173, 1,225, 5,625, 42,717, 372,173, 3,254,457, 29,227,657, 261,912,685, 2,345,451,753 with
+y = 4, 14, 46, 142, 430, 1294, 3886, 11662, 34990 (y -> 3y+4 from the second on, as the explorer says; an extra
+start y = 0 at step 21 before them). Each main phase takes about 9 times as long as the one before (y triples,
+the time grows like y²). w alternates between 2 and 3 from phase 430 on.
+
+## Relation to the proof method of nos. 120/125/134/137
+
+Macro layer: present (134 proved meeting rules plus the phase rules). Invariant layer: the number of levels grows
+without bound and the table of meeting rules is not known to be closed; the 17 -> 18 exception shows that the
+main-phase recursion is not a fixed rule, so a fixed-tier invariant like InvM5 does not fit.
