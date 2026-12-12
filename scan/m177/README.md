@@ -179,3 +179,25 @@ run these lengths are linked arithmetically over several runs (gap ↔ block of 
 which an n-gram abstraction with independent counts cannot express. Next step would be a relational
 abstraction: describe the tape as units with parameters and carry the invariant relations between them
 (to be found from the theory of the turn/return/meeting rules or mined from rsim runs and then proved).
+
+## Relations in the real run (12 Dec 2026)
+
+`rsim.c` can now write snapshots of the whole tape (`RSIM_SNAP=a1,a2,... RSIM_SNAPBASE=prefix`, action numbers)
+and the variable values of every rule application (`RSIM_ENVLOG=file`, first 20,000 uses per rule).
+Run with `rules_v3` (194 rules): 3.8·10^39 steps in 400 s, no single machine step at all.
+
+- **Shape of the tape** (snapshots at 1.2·10^29 and 5.7·10^35 steps, `tape_roles.py`, `tape_roles_out.txt`):
+  left of the head a short active part: walls and gaps alternating, `1^W (10) 0 1 (10) 0^G`, with
+  W, G huge (up to 10^18) and all even, sometimes `1^W (10) 0 1^W'` with W' odd; near the head the units
+  `(10)^x 00 (10)^y 110 0 1^w`. **Right of the head (10.5 million runs at 5.7·10^35) the tape consists of
+  only 78 different frozen pieces**, each repeated many times, e.g. `(10)^61 00 (10)^118 110 0 1^44`
+  27,136 times, `(10)^511 00 (10)^674 110 0 1^344` 5,711 times: units that froze long ago and are copied
+  as the counter goes on.
+- **Relations between the counts a rule sees** (`relations.py`, `relations_out.txt`): many counts have a
+  fixed parity (walls before `(10) 0 1 (10)` even, others odd), several are fixed mod 3 (e.g. always
+  ≡ 2 mod 3); exact linear relations only in rare rules (e.g. #63/#65: l2 = 3·r4 − 4, the y → 3y + 4 of the
+  main phases). Among the frequent rules no relation between two counts mod 12 holds in all uses.
+
+Consequence for the closure proof: the far right part is a sequence over a finite set of frozen pieces, which
+suggests describing the tape with these pieces as single symbols (n-grams over pieces instead of runs, exact
+counts kept inside a piece); the spurious halts came from restoring forgotten tape run by run.

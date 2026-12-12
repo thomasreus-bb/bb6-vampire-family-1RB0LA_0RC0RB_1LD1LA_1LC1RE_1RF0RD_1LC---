@@ -128,6 +128,7 @@ static Rule* find(i128*env){
 /* main-phase starts (state A, facing left, nothing to the left, tape 1000 (10)^y ... to the right), for comparison
    with rg177 --reach (reach_mainphases.txt) */
 static char* d128(i128 v);
+static FILE*envf=NULL; static long long envmax=20000;
 static i128 lastmain=-1; static int nmain=0; static FILE*mainf=NULL;
 static void main_check(void){
   if(!(st==0&&face==-1&&Ls.n==0&&Rs.n>0)) return;
@@ -147,9 +148,13 @@ int main(int c,char**v){
   if(c<3){ fprintf(stderr,"usage: rsim RULES SECONDS [DUMPFILE [MAXDUMPS]]\n"); return 1; }
   parse_tm("1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC");
   if(getenv("RSIM_MAIN")) mainf=fopen(getenv("RSIM_MAIN"),"w");
+  if(getenv("RSIM_ENVLOG")) envf=fopen(getenv("RSIM_ENVLOG"),"w");   /* rule id and variable values, first 20000 uses per rule */
   load_rules(v[1]); double secs=atof(v[2]); FILE*df= c>3? fopen(v[3],"w") : NULL; long maxd= c>4? atol(v[4]) : 2000;
   printf("%d rules loaded\n",nrules);
   long long stopat = getenv("RSIM_ACTIONS")? atoll(getenv("RSIM_ACTIONS")) : 0;
+  /* snapshots: RSIM_SNAP="a1,a2,..." (action numbers, increasing), RSIM_SNAPBASE=file prefix */
+  long long snapact[64]; int nsnap=0, isnap=0; const char*snapbase=getenv("RSIM_SNAPBASE")?getenv("RSIM_SNAPBASE"):"snap";
+  if(getenv("RSIM_SNAP")){ char buf[1024]; strncpy(buf,getenv("RSIM_SNAP"),1023); buf[1023]=0; for(char*p=strtok(buf,",");p&&nsnap<64;p=strtok(NULL,",")) snapact[nsnap++]=atoll(p); }
   bzero_(&steps); clock_t t0=clock(); long long actions=0, singles=0, pieces=0, dumps=0; double lastp=0;
   int seg_n=0; char segbuf[20000]; int seglen=0; Big segstep; int segst=0, segface=0;
   i128 env[65];
@@ -160,6 +165,7 @@ int main(int c,char**v){
         if(df && dumps<maxd){ fprintf(df,"D %s %d %d %d %s\n",bstr(&segstep),segst,segface,seg_n,segbuf); dumps++;
           if(dumps<=30) printf("uncovered piece of %d single steps at step %s (written to the dump file)\n",seg_n,bstr(&segstep)); }
         seg_n=0; }
+      if(envf && r->uses < envmax){ fprintf(envf,"%d",r->rid); for(int q=0;q<r->nv;q++) fprintf(envf," %s",d128(env[q])); fprintf(envf,"\n"); }
       apply(r,env); if(mainf) main_check();
     } else {
       if(seg_n==0){ /* remember the place: 40 runs each side, top first */
@@ -175,6 +181,14 @@ int main(int c,char**v){
       if(seg_n>5000){ printf("more than 5000 single steps in one piece at step %s: stopping\n",bstr(&steps)); break; }
     }
     actions++;
+    if(nsnap && actions==snapact[isnap]){ /* whole tape, left to right: runs as t:count, head marked */
+      char fn[256]; snprintf(fn,sizeof fn,"%s.%d.txt",snapbase,isnap); FILE*sf=fopen(fn,"w");
+      fprintf(sf,"actions %lld step %s state %d face %d\n",actions,bstr(&steps),st,face);
+      for(long i=0;i<Ls.n;i++) fprintf(sf,"%d %s\n",Ls.a[i].t,d128(Ls.a[i].n));
+      fprintf(sf,"H\n");
+      for(long i=Rs.n-1;i>=0;i--) fprintf(sf,"%d %s\n",Rs.a[i].t,d128(Rs.a[i].n));
+      fclose(sf); printf("snapshot %d at step %s written to %s\n",isnap,sci(&steps),fn); fflush(stdout);
+      if(++isnap>=nsnap) nsnap=0; }
     if(stopat && actions>=stopat){ u64 h=1469598103934665603ULL; const u64 P=2305843009213693951ULL;
       for(long i=0;i<Ls.n;i++){ h=(u64)(((u128)h*1000003ULL+Ls.a[i].t+1)%P); h=(u64)(((u128)h*1000003ULL+(u64)(Ls.a[i].n%P))%P); }
       h=(h*7+12345)%P;
