@@ -1,0 +1,48 @@
+1 | step 1 | right end 1 | state B | runs 1 | jumps 0 | t 0.0s | 1 B> 
+2 | step 10 | right end 2 | state A | runs 2 | jumps 0 | t 0.0s | 1^4 0 A> 
+3 | step 11 | right end 3 | state B | runs 3 | jumps 0 | t 0.0s | 1^4 0 1 B> 
+4 | step 104 | right end 4 | state A | runs 5 | jumps 0 | t 0.0s | 1^10 (10)^1 0 11 0^5 A> 
+5 | step 105 | right end 5 | state B | runs 6 | jumps 0 | t 0.0s | 1^10 (10)^1 0 11 0^5 1 B> 
+6 | step 114 | right end 6 | state A | runs 7 | jumps 0 | t 0.0s | 1^10 (10)^1 0 11 00 1^4 0 A> 
+7 | step 115 | right end 7 | state B | runs 8 | jumps 0 | t 0.0s | 1^10 (10)^1 0 11 00 1^4 0 1 B> 
+8 | step 960 | right end 8 | state A | runs 10 | jumps 2 | t 0.0s | 1^31 (10)^1 0 1^12 (10)^1 0 11 0^6 1^4 0^3 A> 
+9 | step 961 | right end 9 | state B | runs 11 | jumps 2 | t 0.0s | 1^31 (10)^1 0 1^12 (10)^1 0 11 0^6 1^4 0^3 1 B> 
+10 | step 970 | right end 10 | state A | runs 10 | jumps 2 | t 0.0s | 1^31 (10)^1 0 1^12 (10)^1 0 11 0^6 1^8 0 A> 
+11 | step 971 | right end 11 | state B | runs 11 | jumps 2 | t 0.0s | 1^31 (10)^1 0 1^12 (10)^1 0 11 0^6 1^8 0 1 B> 
+12 | step 39068 | right end 12 | state A | runs 19 | jumps 6 | t 0.0s | 1^286 (10)^1 0 11 0^93 1^17 (10)^1 0 1^10 (10)^1 0 1^14 (10)^1 0 1^12 (10)^1 0 11 0^9 A> 
+13 | step 39069 | right end 13 | state B | runs 20 | jumps 6 | t 0.0s | 1^286 (10)^1 0 11 0^93 1^17 (10)^1 0 1^10 (10)^1 0 1^14 (10)^1 0 1^12 (10)^1 0 11 0^9 1 B> 
+14 | step 39078 | right end 14 | state A | runs 21 | jumps 6 | t 0.0s | 1^286 (10)^1 0 11 0^93 1^17 (10)^1 0 1^10 (10)^1 0 1^14 (10)^1 0 1^12 (10)^1 0 11 0^6 1^4 0 A> 
+15 | step 39079 | right end 15 | state B | runs 22 | jumps 6 | t 0.0s | 1^286 (10)^1 0 11 0^93 1^17 (10)^1 0 1^10 (10)^1 0 1^14 (10)^1 0 1^12 (10)^1 0 11 0^6 1^4 0 1 B> 
+16 | step 39160 | right end 16 | state A | runs 21 | jumps 6 | t 0.0s | 1^286 (10)^1 0 11 0^93 1^17 (10)^1 0 1^10 (10)^1 0 1^14 (10)^1 0 1^12 (10)^1 1^6 (10)^1 0 11 0^5 A> 
+17 | step 39161 | right end 17 | state B | runs 22 | jumps 6 | t 0.0s | 1^286 (10)^1 0 11 0^93 1^17 (10)^1 0 1^10 (10)^1 0 1^14 (10)^1 0 1^12 (10)^1 1^6 (10)^1 0 11 0^5 1 B> 
+18 | step 39170 | right end 18 | state A | runs 23 | jumps 6 | t 0.0s | 1^286 (10)^1 0 11 0^93 1^17 (10)^1 0 1^10 (10)^1 0 1^14 (10)^1 0 1^12 (10)^1 1^6 (10)^1 0 11 00 1^4 0 A> 
+19 | step 39171 | right end 19 | state B | runs 24 | jumps 6 | t 0.0s | 1^286 (10)^1 0 11 0^93 1^17 (10)^1 0 1^10 (10)^1 0 1^14 (10)^1 0 1^12 (10)^1 1^6 (10)^1 0 11 00 1^4 0 1 B> 
+progress | t 60s | step 574394798921808401879120091585922656 | right end 19 | runs L 66 R 11434991 | macro 339738624 | jumps 2405963
+progress | t 120s | step 46500495938703642075011304905298831250 | right end 19 | runs L 76 R 22729060 | macro 675282944 | jumps 4782193
+progress | t 180s | step 418526305430248111406862784923264479984 | right end 19 | runs L 83 R 34058273 | macro 1011875840 | jumps 7165886
+progress | t 240s | step 3764158456471626097456987199129687626614 | right end 19 | runs L 51 R 45352346 | macro 1347420160 | jumps 9542132
+progress | t 300s | step 3765269467948560211927572310732913243975 | right end 19 | runs L 106 R 56681547 | macro 1684013056 | jumps 11925810
+progress | t 361s | step 3772009868726642820589536170306170679527 | right end 19 | runs L 109 R 68010872 | macro 2020605952 | jumps 14309478
+progress | t 421s | step 33793687305654384870363244785356908920312 | right end 19 | runs L 102 R 79269560 | macro 2355101696 | jumps 16678311
+progress | t 481s | step 33794792617102007272386474454494281848548 | right end 19 | runs L 108 R 90351752 | macro 2684354560 | jumps 19010018
+progress | t 541s | step 33860496473396790130455414109001198950396 | right end 19 | runs L 123 R 101610431 | macro 3018850304 | jumps 21378845
+progress | t 601s | step 303312823092374559719133512503062430590544 | right end 19 | runs L 57 R 112763384 | macro 3350200320 | jumps 23725386
+progress | t 661s | step 303313933811878235736033123852088114131509 | right end 19 | runs L 109 R 123845514 | macro 3679453184 | jumps 26057088
+progress | t 721s | step 303322749786802085449341266969544078309522 | right end 19 | runs L 114 R 134892463 | macro 4007657472 | jumps 28381355
+progress | t 781s | step 303402705175220450130591737793810766119858 | right end 19 | runs L 123 R 146257035 | macro 4345298944 | jumps 30772459
+progress | t 841s | step 303853686463139927383992129019854838388581 | right end 19 | runs L 76 R 157162852 | macro 4669308928 | jumps 33067032
+progress | t 901s | step 324826869139791226346574201933845912832514 | right end 19 | runs L 63 R 168245129 | macro 4998561792 | jumps 35398727
+progress | t 961s | step 324827985388934902982927264241870521987196 | right end 19 | runs L 84 R 179468477 | macro 5332008960 | jumps 37760132
+progress | t 1021s | step 324916076008193009763746980683958867812334 | right end 19 | runs L 109 R 190797762 | macro 5668601856 | jumps 40143802
+progress | t 1082s | step 324916757713411698599836506302249707758686 | right end 19 | runs L 122 R 202197590 | macro 6007291904 | jumps 42542340
+progress | t 1142s | step 325623954284847615881956183701074787632460 | right end 19 | runs L 119 R 213456310 | macro 6341787648 | jumps 44911160
+progress | t 1202s | step 2917684227954562502563414347895332388110833 | right end 19 | runs L 112 R 224609089 | macro 6673137664 | jumps 47257720
+progress | t 1262s | step 2917695358825957741808798002871319100798446 | right end 19 | runs L 119 R 235867758 | macro 7007633408 | jumps 49626552
+progress | t 1322s | step 26246222228668270073130229761267504532647587 | right end 19 | runs L 104 R 247091223 | macro 7341080576 | jumps 51987947
+progress | t 1382s | step 26246223339679747687225230163477719509837151 | right end 19 | runs L 65 R 258314682 | macro 7674527744 | jumps 54349352
+progress | t 1442s | step 26246232155379503628606601968985682171394588 | right end 19 | runs L 115 R 269643931 | macro 8011120640 | jumps 56733020
+progress | t 1502s | step 26649882729159310963801220956471657852779334 | right end 19 | runs L 138 R 280796660 | macro 8342470656 | jumps 59079580
+progress | t 1562s | step 26717692634010278690784163213870915548290662 | right end 19 | runs L 103 R 291878906 | macro 8671723520 | jumps 61411288
+stack full at step 26724057791741107463683631010174929290077025, runs L 110 R 299999992, state A face -1
+ R[299999980]=Z3 R[299999981]=T1 R[299999982]=O1 R[299999983]=T1 R[299999984]=Z1 R[299999985]=T1 R[299999986]=O1 R[299999987]=Z1 R[299999988]=T1 R[299999989]=O1 R[299999990]=T4 R[299999991]=Z2
+ L[98]=O2 L[99]=Z30213 L[100]=O2536 L[101]=T1 L[102]=Z1 L[103]=O2 L[104]=Z179 L[105]=O646 L[106]=T1 L[107]=Z1 L[108]=O2 L[109]=Z195

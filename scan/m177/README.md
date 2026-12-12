@@ -46,3 +46,13 @@ the time grows like y²). w alternates between 2 and 3 from phase 430 on.
 Macro layer: present (134 proved meeting rules plus the phase rules). Invariant layer: the number of levels grows
 without bound and the table of meeting rules is not known to be closed; the 17 -> 18 exception shows that the
 main-phase recursion is not a fixed rule, so a fixed-tier invariant like InvM5 does not fit.
+
+## Right-end growth (fast simulator)
+
+`rg177.c`: run-length simulator with the shift rules and the Lean-proved phase jumps, steps counted exactly in
+256 bits; it lists every growth of the tape on the right (`--check N` compares the first N growths with a plain
+simulation, `--lockstep S` compares the whole tape after every macro move up to step S; both pass for 19 growths
+and 328,421 steps). `rg177_30min.txt`: a run of 26 minutes (stopped when the run stack reached 3·10^8 runs,
+about 5 GB): **19 growths on the right, all by step 39,171; after that the right end stays 19 cells right of the
+start cell up to 2.67·10^43 steps**. The tape grows only to the left (the units grow leftwards).
+`rightgrow.c` / `rightgrow_first10.txt`: the same list from the plain simulator (first 10).
