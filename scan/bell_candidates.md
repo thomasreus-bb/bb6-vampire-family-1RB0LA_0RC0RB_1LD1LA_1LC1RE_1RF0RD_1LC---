@@ -572,7 +572,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <a id="t119"></a>[119](#119) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#32 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | 🟩 <a id="t120"></a>[120](#120) | 🟩<br>– | 🟩<br>`1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: open busycoq [PR #150](https://github.com/ccz181078/busycoq/pull/150) (10 Dec 2026)**; **#47 Little known**: Skelet 1-like Class 1 |
 | <a id="t121"></a>[121](#121) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#49 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t122"></a>[122](#122) | – | `1RB0LD_1RC0RF`<br>`0LD0LE_1RF1LC`<br>`0LB1LE_0RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 2 similar machines (see chapter) | – | **#65 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t122"></a>[122](#122) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LD_1RC0RF`<br>`0LD0LE_1RF1LC`<br>`0LB1LE_0RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 2 similar machines (see chapter) | – | **#65 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t123"></a>[123](#123) | – | `1RB---_0LC0LB`<br>`1RF0LD_1RE0RB`<br>`1LB0RC_0RD1RA` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#78 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t124"></a>[124](#124) | – | `1RB1RA_1RC0RE`<br>`0RD1LE_0LE---`<br>`1LF0LC_0RA1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026) | – | **#86 Some structure seen**: A periodic background with defects. |
 | 🟩 <a id="t125"></a>[125](#125) | 🟩<br>– | 🟩<br>`1RB0LB_1LC1RE`<br>`1LA1LD_0RB1LF`<br>`1LA0RC_---1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: open busycoq [PR #151](https://github.com/ccz181078/busycoq/pull/151) (10 Dec 2026)**; **#91 Little known**: Skelet 1-like Class 1 |
@@ -618,7 +618,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <a id="t165"></a>[165](#165) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RC---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#346 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t166"></a>[166](#166) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#347 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t167"></a>[167](#167) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#359 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t168"></a>[168](#168) | – | `1RB0RD_0LC0LF`<br>`1RD1LB_0RE---`<br>`1RA0LC_0LA1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#381 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t168"></a>[168](#168) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RD_0LC0LF`<br>`1RD1LB_0RE---`<br>`1RA0LC_0LA1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#381 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t169"></a>[169](#169) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#403 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t170"></a>[170](#170) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LA---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#406 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t171"></a>[171](#171) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#408 Reported by others**: Others have worked on it or discussed it. |
@@ -637,7 +637,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <a id="t184"></a>[184](#184) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#580 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t185"></a>[185](#185) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#582 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t186"></a>[186](#186) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#586 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t187"></a>[187](#187) | – | `1RB1LE_0RC---`<br>`1RD0LA_1RE0RB`<br>`0LA0LF_0LD1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#590 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t187"></a>[187](#187) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LE_0RC---`<br>`1RD0LA_1RE0RB`<br>`0LA0LF_0LD1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#590 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 
 <a id="1"></a>
 ## 🟩 [1](#t1). `1RB0RF_1LC---_1RD0LC_0RE0RD_1LF1LC_1LE1RA` (class A)
@@ -4006,10 +4006,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="122"></a>
-## [122](#t122). `1RB0LD_1RC0RF_0LD0LE_1RF1LC_0LB1LE_0RA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [122](#t122). `1RB0LD_1RC0RF_0LD0LE_1RF1LC_0LB1LE_0RA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Analysis of the sister machine [no. 187](#187) (12 Dec 2026)** applies here too (same transition table, no. 122 = no. 187 started in state C): nested base-4 odometer of walls between blocks `100` (fractal-geometry-explorer, busy-beaver-explorer [PR #567](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/pull/567), [PR #589](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/pull/589)); the proof method of nos. 120/125/134/137 transfers only at the macro layer, not at the invariant layer (unbounded number of blocks); artificial start tapes of the correct form show that HALT is locally possible after block run-outs (wall merge `11110` → `11`), so a nonhalt proof must exclude these coincidences for the real run. Details and scripts: chapter [187](#187), [`m187/`](m187/).
 - Holdout list of 515: position 54, bbchallenge id 18251; Holdout Guide #65 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 29 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4964,10 +4965,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="168"></a>
-## [168](#t168). `1RB0RD_0LC0LF_1RD1LB_0RE---_1RA0LC_0LA1LF` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [168](#t168). `1RB0RD_0LC0LF_1RD1LB_0RE---_1RA0LC_0LA1LF` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Analysis of the sister machine [no. 187](#187) (12 Dec 2026)** applies here too (same transition table, other start state): nested base-4 odometer of walls between blocks `100` (fractal-geometry-explorer, busy-beaver-explorer [PR #567](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/pull/567), [PR #589](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/pull/589)); the proof method of nos. 120/125/134/137 transfers only at the macro layer, not at the invariant layer (unbounded number of blocks); artificial start tapes of the correct form show that HALT is locally possible after block run-outs (wall merge `11110` → `11`), so a nonhalt proof must exclude these coincidences for the real run. Details and scripts: chapter [187](#187), [`m187/`](m187/).
 - Holdout list of 515: position 323, bbchallenge id 106698; Holdout Guide #381 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 29 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5314,7 +5316,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="187"></a>
-## [187](#t187). `1RB1LE_0RC---_1RD0LA_1RE0RB_0LA0LF_0LD1LF` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [187](#t187). `1RB1LE_0RC---_1RD0LA_1RE0RB_0LA0LF_0LD1LF` (for later analysis)
 
 <details><summary>show / hide</summary>
 
