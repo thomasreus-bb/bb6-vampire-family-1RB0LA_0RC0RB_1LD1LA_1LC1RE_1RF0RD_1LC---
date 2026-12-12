@@ -1,0 +1,114 @@
+192 rules loaded
+uncovered piece of 31 single steps at step 102 (written to the dump file)
+uncovered piece of 31 single steps at step 39158 (written to the dump file)
+progress: 30 s, step 8.05e32, 49152000 actions, 62 single machine steps in 2 uncovered pieces, runs 5170300
+progress: 60 s, step 5.74e35, 98435072 actions, 62 single machine steps in 2 uncovered pieces, runs 10354252
+progress: 90 s, step 5.16e36, 147914752 actions, 62 single machine steps in 2 uncovered pieces, runs 15559122
+progress: 120 s, step 4.65e37, 197066752 actions, 62 single machine steps in 2 uncovered pieces, runs 20729401
+progress: 150 s, step 4.18e38, 246349824 actions, 62 single machine steps in 2 uncovered pieces, runs 25913488
+progress: 180 s, step 4.18e38, 295763968 actions, 62 single machine steps in 2 uncovered pieces, runs 31111366
+progress: 210 s, step 4.19e38, 344784896 actions, 62 single machine steps in 2 uncovered pieces, runs 36267943
+progress: 240 s, step 4.19e38, 394330112 actions, 62 single machine steps in 2 uncovered pieces, runs 41479584
+progress: 270 s, step 3.76e39, 443285504 actions, 62 single machine steps in 2 uncovered pieces, runs 46629167
+progress: 300 s, step 3.76e39, 490209280 actions, 62 single machine steps in 2 uncovered pieces, runs 51565150
+progress: 330 s, step 3.76e39, 537919488 actions, 62 single machine steps in 2 uncovered pieces, runs 56583758
+progress: 360 s, step 3.76e39, 586022912 actions, 62 single machine steps in 2 uncovered pieces, runs 61643737
+progress: 390 s, step 3.77e39, 635371520 actions, 62 single machine steps in 2 uncovered pieces, runs 66834760
+progress: 420 s, step 3.37e40, 684916736 actions, 62 single machine steps in 2 uncovered pieces, runs 72046475
+progress: 450 s, step 3.37e40, 732889088 actions, 62 single machine steps in 2 uncovered pieces, runs 77092682
+progress: 480 s, step 3.37e40, 781647872 actions, 62 single machine steps in 2 uncovered pieces, runs 82221583
+progress: 510 s, step 3.37e40, 830341120 actions, 62 single machine steps in 2 uncovered pieces, runs 87343640
+progress: 540 s, step 3.37e40, 877723648 actions, 62 single machine steps in 2 uncovered pieces, runs 92327847
+progress: 570 s, step 3.38e40, 926613504 actions, 62 single machine steps in 2 uncovered pieces, runs 97470569
+progress: 600 s, step 3.38e40, 976355328 actions, 62 single machine steps in 2 uncovered pieces, runs 102702866
+progress: 630 s, step 3.38e40, 1025966080 actions, 62 single machine steps in 2 uncovered pieces, runs 107921474
+progress: 660 s, step 3.38e40, 1075118080 actions, 62 single machine steps in 2 uncovered pieces, runs 113091730
+progress: 690 s, step 3.03e41, 1124794368 actions, 62 single machine steps in 2 uncovered pieces, runs 118317259
+progress: 720 s, step 3.03e41, 1174536192 actions, 62 single machine steps in 2 uncovered pieces, runs 123549553
+progress: 750 s, step 3.03e41, 1223557120 actions, 62 single machine steps in 2 uncovered pieces, runs 128706178
+progress: 780 s, step 3.03e41, 1272709120 actions, 62 single machine steps in 2 uncovered pieces, runs 133876447
+progress: 810 s, step 3.03e41, 1321730048 actions, 62 single machine steps in 2 uncovered pieces, runs 139032991
+progress: 840 s, step 3.03e41, 1368784896 actions, 62 single machine steps in 2 uncovered pieces, runs 143982585
+progress: 870 s, step 3.03e41, 1417805824 actions, 62 single machine steps in 2 uncovered pieces, runs 149139120
+stopped at step 303402713219964845232677088290882558224469 (3.03e41) after 1464336384 actions, 900.0 s; 62 single machine steps in 2 uncovered pieces; runs 154033731
+  rule #1 used 319339706 x
+  rule #2 used 317171760 x
+  rule #3 used 1 x
+  rule #5 used 367 x
+  rule #6 used 1966046 x
+  rule #7 used 42 x
+  rule #8 used 89177055 x
+  rule #9 used 17892153 x
+  rule #10 used 38508291 x
+  rule #11 used 43433485 x
+  rule #13 used 23152687 x
+  rule #15 used 19657849 x
+  rule #16 used 19657852 x
+  rule #17 used 19657852 x
+  rule #18 used 39475578 x
+  rule #19 used 23152686 x
+  rule #21 used 1 x
+  rule #22 used 1 x
+  rule #23 used 13967438 x
+  rule #25 used 1 x
+  rule #26 used 1 x
+  rule #28 used 3724352 x
+  rule #30 used 3724352 x
+  rule #32 used 33785156 x
+  rule #38 used 11656280 x
+  rule #39 used 8161448 x
+  rule #41 used 3494832 x
+  rule #44 used 5690394 x
+  rule #45 used 1966044 x
+  rule #61 used 73 x
+  rule #63 used 92 x
+  rule #65 used 23 x
+  rule #66 used 1897020 x
+  rule #68 used 59835184 x
+  rule #69 used 5621373 x
+  rule #70 used 5621375 x
+  rule #71 used 4666614 x
+  rule #72 used 1 x
+  rule #73 used 1437935 x
+  rule #74 used 113401232 x
+  rule #76 used 1 x
+  rule #77 used 1 x
+  rule #82 used 3494834 x
+  rule #83 used 22013242 x
+  rule #85 used 41 x
+  rule #94 used 4666613 x
+  rule #95 used 12828058 x
+  rule #97 used 2 x
+  rule #98 used 2 x
+  rule #99 used 2 x
+  rule #101 used 19657854 x
+  rule #105 used 22013247 x
+  rule #106 used 17288695 x
+  rule #108 used 226 x
+  rule #110 used 2 x
+  rule #114 used 19 x
+  rule #115 used 16412398 x
+  rule #116 used 3494831 x
+  rule #117 used 3494831 x
+  rule #118 used 3494831 x
+  rule #119 used 3494831 x
+  rule #120 used 3494831 x
+  rule #122 used 1 x
+  rule #123 used 1 x
+  rule #124 used 1 x
+  rule #125 used 2 x
+  rule #129 used 25687715 x
+  rule #130 used 3 x
+  rule #131 used 2 x
+  rule #132 used 1 x
+  rule #133 used 1 x
+  rule #140 used 958341 x
+  rule #146 used 1451464 x
+  rule #149 used 5842444 x
+  rule #153 used 4666611 x
+  rule #156 used 22480317 x
+  rule #164 used 3700574 x
+  rule #175 used 7810007 x
+  rule #178 used 1560983 x
+  rule #180 used 3433826 x
+  rule #183 used 4 x

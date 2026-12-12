@@ -589,6 +589,10 @@ def run(args):
                 f'({nbase:,} single machine steps), {len(book.rules)} rules, tape runs {len(cfg.L) + len(cfg.R) - 2}')
     say(f'piece statistics: {PST}, sequences of states: {len(groups)}; proof time {PROOF["time"]:.0f} s, proofs skipped for time: {PROOF["skipped"]:,}')
     say(f'stopped at step {cfg.steps:,} after {actions:,} actions ({nbase:,} single machine steps), {time.time() - t0:.1f} s; {len(book.rules)} rules')
+    rules_table(book, say)
+    return book
+
+def rules_table(book, say):
     for r in book.rules:
         say(f'  #{r.rid:<3d} level {r.level} {"chain " if r.chain else "single"} used {r.uses:>9,}x ({r.apps:,} applications): {r.fmt()}')
 
@@ -615,6 +619,73 @@ def check_plain(P, cfg, TM, limit):
     if bad or P['s'] != cfg.st:
         raise SystemExit(f'CHECK FAILED at step {cfg.steps}: cells {sorted(bad)[:10]}, state plain {P["s"]} fast {cfg.st}')
 
+
+# ---------------------------------------------------------------- export for the C simulator (rsim.c) and learning from its dumps
+from math import lcm
+def export_rules(book, path):
+    """text format, one rule per block; see rsim.c"""
+    order = sorted(book.rules, key=lambda r: (r.chain is None, -r.level, -r.rid))
+    rank = {r.rid: i for i, r in enumerate(order)}
+    T = {'Z': 0, 'O': 1, 'T': 2}
+    with open(path, 'w') as f:
+        f.write(f'{len(book.rules)}\n')
+        for r in book.rules:
+            names = sorted({sp[1] for _, sp in r.Lp + r.Rp if sp[0] == 'ge'})
+            vi = {v: i for i, v in enumerate(names)}
+            def pat(P):
+                out = [str(len(P))]
+                for t, sp in P:
+                    if sp[0] == 'eq': out.append(f'{T[t]} e {sp[1]} 0 0 0')
+                    else: out.append(f'{T[t]} g {vi[sp[1]]} {sp[2]} {sp[3]} {sp[4]}')
+                return ' '.join(out)
+            def outs(O):
+                out = [str(len(O))]
+                for t, c in O:
+                    c = L_(c); out.append(f'{T[t]} {c.c} {len(c.a)} ' + ' '.join(f'{vi[v]} {x}' for v, x in c.a.items()))
+                return ' '.join(out)
+            if r.chain is not None:
+                J = '__j'
+                sub = {v: Poly({(v,): Fraction(1)}) + Poly({(J,): Fraction(r.chain.get(v, 0))}) for v in names}
+                P = chain_sum_poly(r.steps.subst(sub), J, Poly({('__k',): Fraction(1)}))
+            else:
+                P = r.steps
+            D = 1
+            for c in P.t.values(): D = lcm(D, c.denominator)
+            terms = []
+            for m, c in P.t.items():
+                idx = [len(names) if v == '__k' else vi[v] for v in m]
+                terms.append(f'{int(c * D)} {len(idx)} ' + ' '.join(map(str, idx)))
+            ch = ' '.join(str(r.chain.get(v, 0)) for v in names) if r.chain is not None else ''
+            f.write(f'R {r.rid} {rank[r.rid]} {r.st} {r.face} {int(r.Lend == BLANK)} {int(r.Rend == BLANK)} {r.nst} {r.nface} '
+                    f'{int(r.chain is not None)} {len(names)} {r.level}\n')
+            f.write(pat(r.Lp) + '\n' + pat(r.Rp) + '\n' + outs(r.Lo) + '\n' + outs(r.Ro) + '\n')
+            f.write((ch or '-') + '\n')
+            f.write(f'{D} {len(terms)} ' + ' '.join(terms) + '\n')
+
+def learn_from_dumps(book, path):
+    """dump lines from rsim.c: step state face n_single  nL (t c)*  Lend  nR (t c)*  Rend   (runs listed top first)"""
+    new = []
+    for line in open(path):
+        x = line.split()
+        if not x or x[0] != 'D': continue
+        step, st, face, n = x[1], int(x[2]), int(x[3]), int(x[4])
+        p = 5
+        def side(p, name):
+            k = int(x[p]); p += 1; runs = []
+            for i in range(k): runs.append(('ZOT'[int(x[p])], int(x[p + 1]))); p += 2
+            end = BLANK if x[p] == 'B' else UNK; p += 1
+            out = [end]; conc = {}
+            for i, (t, c) in enumerate(reversed(runs)):
+                v = f'{name}{k - 1 - i}'; out.append((t, v)); conc[v] = c
+            return p, out, conc
+        p, L0, cl = side(p, 'l'); p, R0, cr = side(p, 'r')
+        conc = dict(cl); conc.update(cr)
+        PROOF['start'] = None; PROOF['time'] = 0.0
+        mr = prove(book, (L0, R0, conc), st, face, len(book.rules) + 1, seq=(0,) * n)
+        if mr is not None and not any(o.fmt() == mr.fmt() for o in book.rules):
+            mr.kind = 'piece'; book.add(mr); new.append((step, mr))
+    return new
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--tm', default='1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC')
@@ -624,4 +695,20 @@ if __name__ == '__main__':
     ap.add_argument('--progress', type=float, default=30)
     ap.add_argument('--quiet', action='store_true', help='do not print each piece rule')
     ap.add_argument('--no-macros', dest='macros', action='store_false')
-    run(ap.parse_args())
+    ap.add_argument('--save', help='pickle the rule book at the end')
+    ap.add_argument('--export', help='write the rules for rsim.c at the end')
+    ap.add_argument('--load', help='load a pickled rule book')
+    ap.add_argument('--learn', help='prove piece rules from an rsim.c dump file (with --load), then save/export')
+    a = ap.parse_args()
+    import pickle
+    if a.learn:
+        book = pickle.load(open(a.load, 'rb')); book.TM = parse_tm(a.tm)
+        new = learn_from_dumps(book, a.learn)
+        for step, r in new: print(f'step {step}: new piece rule #{r.rid}: {r.fmt()}')
+        print(f'{len(new)} new rules, {len(book.rules)} in all')
+        if a.save: pickle.dump(book, open(a.save, 'wb'))
+        if a.export: export_rules(book, a.export)
+    else:
+        book = run(a)
+        if a.save: pickle.dump(book, open(a.save, 'wb'))
+        if a.export: export_rules(book, a.export)

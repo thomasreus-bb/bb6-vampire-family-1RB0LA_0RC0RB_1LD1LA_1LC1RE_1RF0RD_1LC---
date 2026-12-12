@@ -140,3 +140,23 @@ depends on it (minimum, residue, or exact value). Proofs get at most 30 % of the
   evidence, not a proof, that the rule set is closed: a proof would have to show that every configuration
   reached is matched by one of them (the explorer saw new kinds of meetings at 1.3·10^14, 1.2·10^18 and
   8.1·10^32 steps; ours covers the first two without new piece rules, the last one is beyond this run).
+
+### C version (`rsim.c`)
+
+`rulesim.py` learns and proves the rules (Python); `--save BOOK --export RULES` writes them, `rsim.c` applies
+them on the run-length tape (counts 128 bits, steps exact in 1024 bits), always the best-ranked matching rule
+as in Python. Where no rule matches it makes single machine steps and writes the place to a dump file;
+`rulesim.py --load BOOK --learn DUMP --save BOOK --export RULES` proves piece rules from the dumps.
+Check: after 1.5 million actions (2.09·10^24 steps) step count, state, number of runs and a fingerprint of
+the whole tape agree exactly with the Python version (`RSIM_ACTIONS=1500000 rsim rules_v2.txt 100`).
+
+    gcc -O3 -march=native -o rsim rsim.c
+    ./rsim rules_v2.txt 900 dump.txt          # rules_v2.txt: 192 rules from a 3-minute Python run (rules_v2.pkl)
+
+`rsim_15min.txt` (15 minutes, stopped by the time limit; 1.5·10^8 runs on the tape, about 2.6 GB):
+**3.03·10^41 steps, 1.46·10^9 rule applications, and only 62 single machine steps, all in two pieces at
+steps 102 and 39,158** (the first steps of the Python run, before the rules existed; `--learn` turns them into
+rules #193/#194). From step 39,158 to 3.03·10^41 every step was one of the proved rules; 81 of the 192 rules
+were used. No new rule was needed beyond 8.1·10^32, where the explorer still found a new kind of meeting.
+This is strong evidence that the learned rule set is closed for the run from blank tape; it is not a proof
+(that would need a description of all configurations reached and a check that each one is matched).
