@@ -1,0 +1,10 @@
+ 1  step 1  right end now at cell +1  state B  tape: 1B>0
+ 2  step 10  right end now at cell +2  state A  tape: 11110A>0
+ 3  step 11  right end now at cell +3  state B  tape: 111101B>0
+ 4  step 104  right end now at cell +4  state A  tape: 11111111111001100000A>0
+ 5  step 105  right end now at cell +5  state B  tape: 111111111110011000001B>0
+ 6  step 114  right end now at cell +6  state A  tape: 1111111111100110011110A>0
+ 7  step 115  right end now at cell +7  state B  tape: 11111111111001100111101B>0
+ 8  step 960  right end now at cell +8  state A  tape: 1111111111111111111111111111111100111111111111100110000001111000A>0
+ 9  step 961  right end now at cell +9  state B  tape: 11111111111111111111111111111111001111111111111001100000011110001B>0
+10  step 970  right end now at cell +10  state A  tape: 111111111111111111111111111111110011111111111110011000000111111110A>0
