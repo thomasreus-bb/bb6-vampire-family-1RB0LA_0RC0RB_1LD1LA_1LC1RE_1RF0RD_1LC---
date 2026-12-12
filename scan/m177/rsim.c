@@ -128,7 +128,7 @@ static Rule* find(i128*env){
 /* main-phase starts (state A, facing left, nothing to the left, tape 1000 (10)^y ... to the right), for comparison
    with rg177 --reach (reach_mainphases.txt) */
 static char* d128(i128 v);
-static FILE*envf=NULL; static long long envmax=20000;
+static FILE*envf=NULL; static FILE*winf=NULL; static long long winevery=1000; static long long envmax=20000;
 static i128 lastmain=-1; static int nmain=0; static FILE*mainf=NULL;
 static void main_check(void){
   if(!(st==0&&face==-1&&Ls.n==0&&Rs.n>0)) return;
@@ -148,6 +148,7 @@ int main(int c,char**v){
   if(c<3){ fprintf(stderr,"usage: rsim RULES SECONDS [DUMPFILE [MAXDUMPS]]\n"); return 1; }
   parse_tm("1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC");
   if(getenv("RSIM_MAIN")) mainf=fopen(getenv("RSIM_MAIN"),"w");
+  if(getenv("RSIM_WINLOG")){ winf=fopen(getenv("RSIM_WINLOG"),"w"); if(getenv("RSIM_WINEVERY")) winevery=atoll(getenv("RSIM_WINEVERY")); }
   if(getenv("RSIM_ENVLOG")) envf=fopen(getenv("RSIM_ENVLOG"),"w");   /* rule id and variable values, first 20000 uses per rule */
   load_rules(v[1]); double secs=atof(v[2]); FILE*df= c>3? fopen(v[3],"w") : NULL; long maxd= c>4? atol(v[4]) : 2000;
   printf("%d rules loaded\n",nrules);
@@ -189,6 +190,9 @@ int main(int c,char**v){
       for(long i=Rs.n-1;i>=0;i--) fprintf(sf,"%d %s\n",Rs.a[i].t,d128(Rs.a[i].n));
       fclose(sf); printf("snapshot %d at step %s written to %s\n",isnap,sci(&steps),fn); fflush(stdout);
       if(++isnap>=nsnap) nsnap=0; }
+    if(winf && actions%winevery==0){ /* the 40 runs nearest the head on each side, top first; B = end of tape */
+      int k=Ls.n<40?Ls.n:40; fprintf(winf,"L %d",k); for(int i=0;i<k;i++){ Run*x=&Ls.a[Ls.n-1-i]; fprintf(winf," %d %s",x->t,d128(x->n)); } fprintf(winf," %c",Ls.n<=40?'B':'U');
+      k=Rs.n<40?Rs.n:40; fprintf(winf," R %d",k); for(int i=0;i<k;i++){ Run*x=&Rs.a[Rs.n-1-i]; fprintf(winf," %d %s",x->t,d128(x->n)); } fprintf(winf," %c\n",Rs.n<=40?'B':'U'); }
     if(stopat && actions>=stopat){ u64 h=1469598103934665603ULL; const u64 P=2305843009213693951ULL;
       for(long i=0;i<Ls.n;i++){ h=(u64)(((u128)h*1000003ULL+Ls.a[i].t+1)%P); h=(u64)(((u128)h*1000003ULL+(u64)(Ls.a[i].n%P))%P); }
       h=(h*7+12345)%P;

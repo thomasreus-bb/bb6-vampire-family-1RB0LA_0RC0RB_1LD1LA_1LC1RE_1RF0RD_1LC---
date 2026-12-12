@@ -42,8 +42,7 @@ def canon(lb, m, r):
     r %= m
     lb = max(lb, 0)
     lb += (r - lb) % m
-    while lb > K + m: lb -= m
-    if lb <= K and False: pass
+    if lb > K + m: lb -= ((lb - (K + 1)) // m) * m
     return ('A', lb, m, r)
 def isA(c): return isinstance(c, tuple)
 def norm_exact(x): return x if x <= K else canon(x, MOD, x % MOD)
@@ -246,6 +245,14 @@ def apply_abstract(rule, L, R, env):
     return results
 
 # ------------------------------------------------------------------ closure
+def fmt_run(x):
+    if x == END: return '|'
+    t, c = x; s = '0' if t == 0 else '1' if t == 1 else '(10)'
+    if isA(c):
+        _, lb, m, r = c; cs = f'>={lb}' + ('' if m == 1 else f',={r} mod {m}')
+    else: cs = str(c)
+    return s if cs == '1' else f'{s}^{cs}'
+
 def fmt(st, face, L, R):
     def run(x):
         if x == END: return '|'
@@ -262,7 +269,8 @@ def main():
     global K, MOD
     ap = argparse.ArgumentParser()
     ap.add_argument('rules'); ap.add_argument('--n', type=int, default=3); ap.add_argument('--extraD', type=int, default=0)
-    ap.add_argument('--maxconf', type=int, default=5000000); ap.add_argument('--mod', type=int, default=12); ap.add_argument('--seconds', type=float, default=3600)
+    ap.add_argument('--maxconf', type=int, default=5000000); ap.add_argument('--mod', type=int, default=12)
+    ap.add_argument('--grams', help='fixed n-grams from the real run (build_grams.py): check instead of learn'); ap.add_argument('--seconds', type=float, default=3600)
     a = ap.parse_args()
     book = pickle.load(open(a.rules, 'rb'))
     order = sorted(book.rules, key=lambda r: (r.chain is None, -r.level, -r.rid))
@@ -276,7 +284,35 @@ def main():
     for r in order: cands[(r.st, r.face)].append(r)
     Lend = {r.rid: r.Lend == rs.BLANK for r in order}; Rend = {r.rid: r.Rend == rs.BLANK for r in order}
 
-    def record(win, side):
+    fixed = None
+    if a.grams:
+        fixed = pickle.load(open(a.grams, 'rb'))
+        for side in (0, 1):
+            for g in fixed[side]:
+                if len(g) <= n:
+                    grams[side].add(g); byprefix[side][g[:-1]].add(g[-1])
+        print(f'fixed n-grams from the real run: L {len(grams[0])} R {len(grams[1])}', flush=True)
+    violations = collections.Counter(); vexample = {}
+    def canon_opts(x):
+        """the data abstraction values a window entry stands for"""
+        if x == END or not isA(x[1]): return [x]
+        t, (_, lb, m, r) = x
+        out = [(t, v) for v in range(lb, K + 1) if (v - r) % m == 0]
+        for r2 in range(MOD):
+            if (r2 - r) % m == 0: out.append((t, canon(K + 1, MOD, r2)))
+        return out
+    def check(win, side, cfg_info):
+        import itertools
+        for k in range(1, n + 1):
+            for i in range(len(win) - k + 1):
+                g = tuple(win[i:i + k])
+                if END in g[:-1]: continue
+                for inst in itertools.product(*[canon_opts(x) for x in g]):
+                    if inst not in grams[side]:
+                        key = (side, inst); violations[key] += 1
+                        if key not in vexample: vexample[key] = cfg_info
+    def record(win, side, info=None):
+        if fixed is not None: return check(win, side, info)
         """all k-grams (2 <= k <= n) of the window; the extension uses the longest available context"""
         for k in range(1, n + 1):
             for i in range(len(win) - k + 1):
@@ -291,8 +327,8 @@ def main():
         pre = tuple(w[max(0, len(w) - (n - 1)):])
         return [w + [x] for x in byprefix[side].get(pre, ())]
 
-    def truncate(win, side, D):
-        record(win, side)
+    def truncate(win, side, D, info=None):
+        record(win, side, info)
         if win and win[-1] == END and len(win) - 1 <= D: return tuple(win)
         return tuple(win[:D])
 
@@ -339,7 +375,7 @@ def main():
                         done = True; break
                     env = dict(eL); env.update(eR)
                     for L2, R2 in apply_abstract(r, L, R, env):
-                        c2 = (r.nst, r.nface, truncate(L2, 0, DL), truncate(R2, 1, DR))
+                        c2 = (r.nst, r.nface, truncate(L2, 0, DL, f'rule #{r.rid}'), truncate(R2, 1, DR, f'rule #{r.rid}'))
                         if c2 not in parent: parent[c2] = (cfg, f'rule #{r.rid}'); todo.append(c2)
                     nrule[r.rid] += 1; done = True; break
                 if done: continue
@@ -352,7 +388,7 @@ def main():
                 res = abstract_step(st, face, L, R)
                 if res == 'HALT': halted = (cfg, L, R); break
                 for s2, f2, L2, R2 in res:
-                    c2 = (s2, f2, truncate(L2, 0, DL), truncate(R2, 1, DR))
+                    c2 = (s2, f2, truncate(L2, 0, DL, 'single step'), truncate(R2, 1, DR, 'single step'))
                     if c2 not in parent: parent[c2] = (cfg, 'single step'); todo.append(c2)
         print(f'round {rounds}: {len(seen):,} abstract configurations, n-grams L {len(grams[0])} R {len(grams[1])}, '
               f'{nsingle:,} single-step expansions, {len(nrule)} rules used, {time.time() - t0:.0f} s', flush=True)
@@ -363,6 +399,14 @@ def main():
             while c is not None and len(path) < 40:
                 p = parent.get(c); path.append((c, p[1] if p else 'start')); c = p[0] if p else None
             for c, how in reversed(path): print('   ', how, '->', fmt(*c))
+            return
+        if fixed is not None:
+            if violations:
+                print(f'NOT CLOSED: {len(violations)} n-grams outside the real-run set were needed, e.g.:')
+                for (side, g), c in violations.most_common(10):
+                    print(f'   {"L" if side == 0 else "R"} {c}x ', ' '.join(fmt_run(x) for x in g), '   at', vexample[(side, g)])
+            else:
+                print(f'CLOSED with the real-run n-grams: {len(seen):,} abstract configurations, no halting transition.')
             return
         if (len(grams[0]), len(grams[1])) == gsize:
             print(f'CLOSED: {len(seen):,} abstract configurations, no halting transition reachable.')

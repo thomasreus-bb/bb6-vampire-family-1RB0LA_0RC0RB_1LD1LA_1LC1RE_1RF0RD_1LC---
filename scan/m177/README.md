@@ -201,3 +201,21 @@ Run with `rules_v3` (194 rules): 3.8·10^39 steps in 400 s, no single machine st
 Consequence for the closure proof: the far right part is a sequence over a finite set of frozen pieces, which
 suggests describing the tape with these pieces as single symbols (n-grams over pieces instead of runs, exact
 counts kept inside a piece); the spurious halts came from restoring forgotten tape run by run.
+
+## Frozen pieces over time, and the closure check with real-run n-grams (12 Dec 2026)
+
+- `pieces.py` on four snapshots (2.6·10^22, 1.2·10^29, 5.7·10^35, 4.2·10^38 steps): the right part (split after
+  every long 1-block) has **38, 57, 78, 85 distinct pieces** (8 to 22 new ones each time; the largest count
+  in a piece grows from 2·10^9 to 2·10^16), so the exact pieces are not a finite set. With counts above 32
+  replaced by their parity there are **27, 37, 42, 44 piece shapes** (11, 6, 3 new: the growth slows down);
+  with residues mod 12: 36, 54, 73, 80. About 27 pieces occur only once (one per level).
+- The left part follows a simple pattern in all snapshots: a sequence of the two words
+  `1^even (10) 0 1 (10) 0^even` and `1^odd (10) 0` (counts huge).
+- `build_grams.py` collects the n-grams (n ≤ 8) of the real run (windows of 40 runs every 997 actions up to
+  5.7·10^35 steps, plus three full snapshots), and `absproof.py --grams` checks the closure against this
+  fixed set instead of learning n-grams. Result (mod 2, n = 4, 6, 8): the abstraction still reaches the
+  halting transition; the path combines n-grams that each occur in the real run into a left context that
+  does not (e.g. `0 (10) 0 1^odd (10) 1^even` next to the head, then a sweep that leaves four 0s before F).
+  Local windows, even with the real n-grams, are not enough; a proof needs a global description of the
+  tape (the word pattern of the left part, the piece shapes of the right part, the units near the head) as
+  the language whose closure is checked.
