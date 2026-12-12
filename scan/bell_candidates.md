@@ -570,12 +570,12 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <a id="t117"></a>[117](#117) | – | `1RB0LE_1RC1RF`<br>`1RD0RA_1LE0RC`<br>`1LC0LD_0RD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 14 similar machines (see chapter) | – | **#17 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <a id="t118"></a>[118](#118) | – | `1RB0LD_1RC0RF`<br>`1LA1RF_0LA0RE`<br>`1LD---_0RA0RD` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#21 Little known**: Skelet 1-like Class 1 |
 | <a id="t119"></a>[119](#119) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#32 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t120"></a>[120](#120) | – | `1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: open busycoq [PR #150](https://github.com/ccz181078/busycoq/pull/150) (10 Dec 2026)**; **#47 Little known**: Skelet 1-like Class 1 |
+| 🟩 <a id="t120"></a>[120](#120) | 🟩<br>– | 🟩<br>`1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: open busycoq [PR #150](https://github.com/ccz181078/busycoq/pull/150) (10 Dec 2026)**; **#47 Little known**: Skelet 1-like Class 1 |
 | <a id="t121"></a>[121](#121) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#49 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t122"></a>[122](#122) | – | `1RB0LD_1RC0RF`<br>`0LD0LE_1RF1LC`<br>`0LB1LE_0RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 2 similar machines (see chapter) | – | **#65 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t123"></a>[123](#123) | – | `1RB---_0LC0LB`<br>`1RF0LD_1RE0RB`<br>`1LB0RC_0RD1RA` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#78 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t124"></a>[124](#124) | – | `1RB1RA_1RC0RE`<br>`0RD1LE_0LE---`<br>`1LF0LC_0RA1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026) | – | **#86 Some structure seen**: A periodic background with defects. |
-| <a id="t125"></a>[125](#125) | – | `1RB0LB_1LC1RE`<br>`1LA1LD_0RB1LF`<br>`1LA0RC_---1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: open busycoq [PR #151](https://github.com/ccz181078/busycoq/pull/151) (10 Dec 2026)**; **#91 Little known**: Skelet 1-like Class 1 |
+| 🟩 <a id="t125"></a>[125](#125) | 🟩<br>– | 🟩<br>`1RB0LB_1LC1RE`<br>`1LA1LD_0RB1LF`<br>`1LA0RC_---1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: open busycoq [PR #151](https://github.com/ccz181078/busycoq/pull/151) (10 Dec 2026)**; **#91 Little known**: Skelet 1-like Class 1 |
 | <a id="t126"></a>[126](#126) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0LC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#97 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t127"></a>[127](#127) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#100 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t128"></a>[128](#128) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RB---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#105 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
@@ -3935,7 +3935,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="120"></a>
-## [120](#t120). `1RB1LD_1RC1RE_1LA0RA_1RC0LB_0LA1RF_---1RB` (for later analysis)
+## 🟩 [120](#t120). `1RB1LD_1RC1RE_1LA0RA_1RC0LB_0LA1RF_---1RB` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4089,7 +4089,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="125"></a>
-## [125](#t125). `1RB0LB_1LC1RE_1LA1LD_0RB1LF_1LA0RC_---1LC` (for later analysis)
+## 🟩 [125](#t125). `1RB0LB_1LC1RE_1LA1LD_0RB1LF_1LA0RC_---1LC` (for later analysis)
 
 <details><summary>show / hide</summary>
 
