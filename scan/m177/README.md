@@ -160,3 +160,22 @@ rules #193/#194). From step 39,158 to 3.03·10^41 every step was one of the prov
 were used. No new rule was needed beyond 8.1·10^32, where the explorer still found a new kind of meeting.
 This is strong evidence that the learned rule set is closed for the run from blank tape; it is not a proof
 (that would need a description of all configurations reached and a check that each one is matched).
+
+## Closure attempt (`absproof.py`, 12 Dec 2026)
+
+Goal: show that the proved rules cover every configuration reached from blank tape (then the machine never
+halts). Method: an abstract closure at the level of rules. Abstract configuration = state, direction, the
+runs nearest the head; counts exact up to K = 32 (the largest threshold in any rule) or a class
+"≥ lb, ≡ r mod m" (m | 12), split only when a rule needs it; runs that drop out of the window are
+remembered through n-grams of runs and restored in every way the n-grams allow. The best-ranked matching
+rule is applied as in rsim.c, single machine steps where no rule matches; a closure without the halting
+transition would be a proof (given correct rules and code).
+
+Result so far: **no proof**. With parities only and with residues mod 12, n = 2 … 9, the abstraction reaches
+the halting transition (`0 <F 0^4 …`) after 1,000–85,000 abstract configurations (n = 3 with mod 12 did not
+finish in 250 s). The paths look spurious: when the window is restored from n-grams, a wall `1^k` is combined
+with a gap of the wrong size, and the following sweep then leaves exactly four 0s in front of F. In the real
+run these lengths are linked arithmetically over several runs (gap ↔ block of the unit that made it ↔ wall),
+which an n-gram abstraction with independent counts cannot express. Next step would be a relational
+abstraction: describe the tape as units with parameters and carry the invariant relations between them
+(to be found from the theory of the turn/return/meeting rules or mined from rsim runs and then proved).
