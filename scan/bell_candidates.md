@@ -569,74 +569,74 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t116"></a>[116](#116) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LB_1RC0LA`<br>`1RD---_0RE1LD`<br>`1LF0RF_1LA1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 1 similar machine (see chapter) | – | **#13 Little known**: Skelet 1-like Class 1 |
 | <a id="t117"></a>[117](#117) | – | `1RB0LE_1RC1RF`<br>`1RD0RA_1LE0RC`<br>`1LC0LD_0RD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 14 similar machines (see chapter) | – | **#17 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <a id="t118"></a>[118](#118) | – | `1RB0LD_1RC0RF`<br>`1LA1RF_0LA0RE`<br>`1LD---_0RA0RD` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#21 Little known**: Skelet 1-like Class 1 |
-| <a id="t119"></a>[119](#119) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#32 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t119"></a>[119](#119) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#32 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | 🟩 <a id="t120"></a>[120](#120) | 🟩<br>– | 🟩<br>`1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: open busycoq [PR #150](https://github.com/ccz181078/busycoq/pull/150) (10 Dec 2026)**; **#47 Little known**: Skelet 1-like Class 1 |
-| <a id="t121"></a>[121](#121) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#49 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t121"></a>[121](#121) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#49 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t122"></a>[122](#122) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LD_1RC0RF`<br>`0LD0LE_1RF1LC`<br>`0LB1LE_0RA---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 2 similar machines (see chapter) | – | **#65 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
-| <a id="t123"></a>[123](#123) | – | `1RB---_0LC0LB`<br>`1RF0LD_1RE0RB`<br>`1LB0RC_0RD1RA` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#78 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t123"></a>[123](#123) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB---_0LC0LB`<br>`1RF0LD_1RE0RB`<br>`1LB0RC_0RD1RA` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#78 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t124"></a>[124](#124) | – | `1RB1RA_1RC0RE`<br>`0RD1LE_0LE---`<br>`1LF0LC_0RA1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026) | – | **#86 Some structure seen**: A periodic background with defects. |
 | 🟩 <a id="t125"></a>[125](#125) | 🟩<br>– | 🟩<br>`1RB0LB_1LC1RE`<br>`1LA1LD_0RB1LF`<br>`1LA0RC_---1LC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: open busycoq [PR #151](https://github.com/ccz181078/busycoq/pull/151) (10 Dec 2026)**; **#91 Little known**: Skelet 1-like Class 1 |
-| <a id="t126"></a>[126](#126) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0LC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#97 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t127"></a>[127](#127) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#100 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t128"></a>[128](#128) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RB---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#105 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t126"></a>[126](#126) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0LC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#97 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t127"></a>[127](#127) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#100 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t128"></a>[128](#128) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RB---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#105 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t129"></a>[129](#129) | – | `1RB1LD_1LC0RE`<br>`1LA0LD_0LB0LE`<br>`0RB0LF_1RE---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#106 Little known**: Skelet 1-like Class 1 |
 | <a id="t130"></a>[130](#130) | – | `1RB0LE_1RC0LB`<br>`1RD1RF_1RE0RB`<br>`1LA0RD_0RE---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#11 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t131"></a>[131](#131) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RC---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#52 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t131"></a>[131](#131) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RC---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#52 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t132"></a>[132](#132) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RD1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#54 Some structure seen**: Two arrays of balanced-ternary codes. Automaton-style proofs have failed on it so far. |
-| <a id="t133"></a>[133](#133) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RD---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#68 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t133"></a>[133](#133) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RD---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#68 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | 🟩 <a id="t134"></a>[134](#134) | 🟩<br>– | 🟩<br>`1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **Nonhalting proof in Rocq: open busycoq [PR #146](https://github.com/ccz181078/busycoq/pull/146) (9 Dec 2026)**; **#69 Little known**: Skelet 1-like Class 1 |
-| <a id="t135"></a>[135](#135) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LC---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#71 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t135"></a>[135](#135) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LC---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#71 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t136"></a>[136](#136) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RB1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#145 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | 🟩 <a id="t137"></a>[137](#137) | 🟩<br>– | 🟩<br>`1RB1RE_1LC0RC`<br>`1RA1LD_1RB0LA`<br>`0LC1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **Nonhalting proof in Rocq: open busycoq [PR #148](https://github.com/ccz181078/busycoq/pull/148) (9 Dec 2026)**; **#166 Little known**: Skelet 1-like Class 1 |
 | <a id="t138"></a>[138](#138) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1LC1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#168 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t139"></a>[139](#139) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#170 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t139"></a>[139](#139) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#170 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t140"></a>[140](#140) | – | `1RB---_0RC0LA`<br>`1LD0RB_1LE0LF`<br>`1RC1LF_0LC0LB` | – | for later analysis; added as a machine similar to no. [118](#118), [129](#129) (30 Nov 2026) | – | **#182 Little known**: Skelet 1-like Class 1 |
 | <a id="t141"></a>[141](#141) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1RD1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#200 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <a id="t142"></a>[142](#142) | – | `1RB0LD_0LB1RC`<br>`0RD---_1RE0RF`<br>`1LF0RA_0LA0LF` | – | for later analysis; added as a machine similar to no. [119](#119), [123](#123) (30 Nov 2026) | – | **#201 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
-| <a id="t143"></a>[143](#143) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#213 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t143"></a>[143](#143) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#213 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t144"></a>[144](#144) | – | `1RB0RF_1LC1RF`<br>`1RA0LD_0LC0RE`<br>`1LD---_0RC0RD` | – | for later analysis; added as a machine similar to no. [118](#118), [129](#129) (30 Nov 2026) | – | **#214 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
-| <a id="t145"></a>[145](#145) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#216 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t146"></a>[146](#146) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#219 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t147"></a>[147](#147) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LC---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#232 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t145"></a>[145](#145) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#216 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t146"></a>[146](#146) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#219 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t147"></a>[147](#147) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LC---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#232 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t148"></a>[148](#148) | – | `1RB0LB_1RC1LD`<br>`1LD0RD_1LE0RC`<br>`1LF---_0LA1RF` | – | for later analysis; added as a machine similar to no. [116](#116) (30 Nov 2026) | – | **#243 Little known**: Skelet 1-like Class 1 |
-| <a id="t149"></a>[149](#149) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1LB---` | – | for later analysis; added as a machine similar to no. [121](#121), [127](#127), [119](#119), [126](#126), [128](#128), [123](#123) (30 Nov 2026) | – | **#248 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t150"></a>[150](#150) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#249 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t151"></a>[151](#151) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#263 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t149"></a>[149](#149) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1LB---` | – | for later analysis; added as a machine similar to no. [121](#121), [127](#127), [119](#119), [126](#126), [128](#128), [123](#123) (30 Nov 2026) | – | **#248 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t150"></a>[150](#150) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#249 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t151"></a>[151](#151) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#263 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t152"></a>[152](#152) | – | `1RB0LC_1LA1RF`<br>`1LD0LE_1RE0RA`<br>`1LC0RD_0RE---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#272 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t153"></a>[153](#153) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#276 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t153"></a>[153](#153) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#276 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t154"></a>[154](#154) | – | `1RB1RF_1RC0RE`<br>`1LD0RB_1RE0LC`<br>`1RA0LE_0RC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#287 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t155"></a>[155](#155) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#298 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t155"></a>[155](#155) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#298 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t156"></a>[156](#156) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1LC1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#310 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <a id="t157"></a>[157](#157) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1RA1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#313 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <a id="t158"></a>[158](#158) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1RA1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#332 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t159"></a>[159](#159) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0LE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#333 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t160"></a>[160](#160) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RA---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#334 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t161"></a>[161](#161) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#335 Looks like a lottery**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t162"></a>[162](#162) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LE---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#338 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t163"></a>[163](#163) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#340 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t159"></a>[159](#159) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0LE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#333 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t160"></a>[160](#160) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RA---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#334 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t161"></a>[161](#161) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#335 Looks like a lottery**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t162"></a>[162](#162) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LE---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#338 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t163"></a>[163](#163) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#340 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <a id="t164"></a>[164](#164) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1LB1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#342 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t165"></a>[165](#165) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RC---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#346 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t166"></a>[166](#166) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#347 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t167"></a>[167](#167) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#359 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t165"></a>[165](#165) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RC---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#346 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t166"></a>[166](#166) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#347 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t167"></a>[167](#167) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#359 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t168"></a>[168](#168) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RD_0LC0LF`<br>`1RD1LB_0RE---`<br>`1RA0LC_0LA1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#381 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
-| <a id="t169"></a>[169](#169) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#403 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
-| <a id="t170"></a>[170](#170) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LA---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#406 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t171"></a>[171](#171) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#408 Reported by others**: Others have worked on it or discussed it. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t169"></a>[169](#169) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#403 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t170"></a>[170](#170) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LA---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#406 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t171"></a>[171](#171) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#408 Reported by others**: Others have worked on it or discussed it. |
 | <a id="t172"></a>[172](#172) | – | `1RB0LE_1LC0RA`<br>`1LD0RC_1LE1LF`<br>`1LA0LC_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#423 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t173"></a>[173](#173) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#468 Looks like a lottery**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t174"></a>[174](#174) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#474 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t175"></a>[175](#175) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#480 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t173"></a>[173](#173) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#468 Looks like a lottery**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t174"></a>[174](#174) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#474 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t175"></a>[175](#175) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#480 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t176"></a>[176](#176) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0LE1RF_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [123](#123) (30 Nov 2026) | – | **#505 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <a id="t177"></a>[177](#177) | – | `1RB0RA_1LC1RA`<br>`0LD1LD_0LE0LC`<br>`1LA0LF_---1LC` | – | for later analysis; added as a machine similar to no. [115](#115) (30 Nov 2026) | – | **#535 Little known**: Chaotic Fractal Type 1 |
-| <a id="t178"></a>[178](#178) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#541 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t178"></a>[178](#178) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#541 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t179"></a>[179](#179) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1LD1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#545 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t180"></a>[180](#180) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#550 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t181"></a>[181](#181) | – | `1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; added as a machine similar to no. [121](#121), [123](#123), [127](#127), [119](#119), [126](#126), [128](#128) (30 Nov 2026) | – | **#563 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t180"></a>[180](#180) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#550 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t181"></a>[181](#181) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; added as a machine similar to no. [121](#121), [123](#123), [127](#127), [119](#119), [126](#126), [128](#128) (30 Nov 2026) | – | **#563 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t182"></a>[182](#182) | – | `1RB1LC_1LA0RE`<br>`0LD---_1RE0LF`<br>`1RF0RD_1LD0LB` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#570 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t183"></a>[183](#183) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#575 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t184"></a>[184](#184) | – | `1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#580 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t185"></a>[185](#185) | – | `1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#582 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t186"></a>[186](#186) | – | `1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#586 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t183"></a>[183](#183) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#575 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t184"></a>[184](#184) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#580 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t185"></a>[185](#185) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#582 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t186"></a>[186](#186) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#586 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t187"></a>[187](#187) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LE_0RC---`<br>`1RD0LA_1RE0RB`<br>`0LA0LF_0LD1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#590 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 
 <a id="1"></a>
@@ -3880,10 +3880,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="119"></a>
-## [119](#t119). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [119](#t119). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 29, bbchallenge id 9129; Holdout Guide #32 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 14 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -3953,10 +3954,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="121"></a>
-## [121](#t121). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1RA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [121](#t121). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1RA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 43, bbchallenge id 12989; Holdout Guide #49 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 22 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4023,10 +4025,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="123"></a>
-## [123](#t123). `1RB---_0LC0LB_1RF0LD_1RE0RB_1LB0RC_0RD1RA` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [123](#t123). `1RB---_0LC0LB_1RF0LD_1RE0RB_1LB0RC_0RD1RA` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 66, bbchallenge id 21561; Holdout Guide #78 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 38 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4108,10 +4111,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="126"></a>
-## [126](#t126). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [126](#t126). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 82, bbchallenge id 25702; Holdout Guide #97 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 32 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4161,10 +4165,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="127"></a>
-## [127](#t127). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1LD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [127](#t127). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1LD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 85, bbchallenge id 25839; Holdout Guide #100 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 22 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4214,10 +4219,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="128"></a>
-## [128](#t128). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [128](#t128). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 89, bbchallenge id 26817; Holdout Guide #105 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 35 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4299,10 +4305,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="131"></a>
-## [131](#t131). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [131](#t131). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 46, bbchallenge id 13768; Holdout Guide #52 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 23 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4334,10 +4341,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="133"></a>
-## [133](#t133). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [133](#t133). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 57, bbchallenge id 18495; Holdout Guide #68 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 32 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4371,10 +4379,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="135"></a>
-## [135](#t135). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [135](#t135). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 60, bbchallenge id 19849; Holdout Guide #71 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 35 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4439,10 +4448,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="139"></a>
-## [139](#t139). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [139](#t139). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 145, bbchallenge id 45197; Holdout Guide #170 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 14 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4506,10 +4516,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="143"></a>
-## [143](#t143). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [143](#t143). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 182, bbchallenge id 58579; Holdout Guide #213 ("Some structure seen", class "Skelet 1-like Class 1").
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 1 transition different (state names of this machine): F0 `1LA` here, `0LE` there; apart from that, no. 119 is this machine mirrored, started in state C.
@@ -4541,10 +4552,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="145"></a>
-## [145](#t145). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [145](#t145). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 185, bbchallenge id 59221; Holdout Guide #216 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 84 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4561,10 +4573,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="146"></a>
-## [146](#t146). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [146](#t146). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 188, bbchallenge id 59893; Holdout Guide #219 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 84 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4581,10 +4594,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="147"></a>
-## [147](#t147). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [147](#t147). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 197, bbchallenge id 65180; Holdout Guide #232 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 87 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4616,10 +4630,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="149"></a>
-## [149](#t149). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1LB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [149](#t149). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1LB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 209, bbchallenge id 67596; Holdout Guide #248 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 22 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4636,10 +4651,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="150"></a>
-## [150](#t150). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [150](#t150). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 210, bbchallenge id 67635; Holdout Guide #249 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 93 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4656,10 +4672,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="151"></a>
-## [151](#t151). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [151](#t151). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 221, bbchallenge id 69987; Holdout Guide #263 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 23 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4691,10 +4708,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="153"></a>
-## [153](#t153). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [153](#t153). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 233, bbchallenge id 72107; Holdout Guide #276 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 123](#123): 1 transition different (state names of this machine): F0 `0RE` here, `1LB` there; apart from that, no. 123 is this machine mirrored, started in state F.
@@ -4725,10 +4743,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="155"></a>
-## [155](#t155). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [155](#t155). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 252, bbchallenge id 79009; Holdout Guide #298 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 93 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4790,10 +4809,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="159"></a>
-## [159](#t159). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [159](#t159). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 281, bbchallenge id 93836; Holdout Guide #333 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 14 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4810,10 +4830,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="160"></a>
-## [160](#t160). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [160](#t160). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 282, bbchallenge id 94115; Holdout Guide #334 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 32 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4830,10 +4851,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="161"></a>
-## [161](#t161). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [161](#t161). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 283, bbchallenge id 95020; Holdout Guide #335 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 113 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4850,10 +4872,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="162"></a>
-## [162](#t162). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [162](#t162). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 286, bbchallenge id 95740; Holdout Guide #338 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 35 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4870,10 +4893,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="163"></a>
-## [163](#t163). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_1RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [163](#t163). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_1RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 287, bbchallenge id 95904; Holdout Guide #340 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 93 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4905,10 +4929,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="165"></a>
-## [165](#t165). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [165](#t165). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 292, bbchallenge id 97237; Holdout Guide #346 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 114 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4925,10 +4950,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="166"></a>
-## [166](#t166). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [166](#t166). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 293, bbchallenge id 97302; Holdout Guide #347 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 87 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4945,10 +4971,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="167"></a>
-## [167](#t167). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [167](#t167). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 305, bbchallenge id 99697; Holdout Guide #359 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 116 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -4981,10 +5008,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="169"></a>
-## [169](#t169). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [169](#t169). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 343, bbchallenge id 114051; Holdout Guide #403 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 38 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5001,10 +5029,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="170"></a>
-## [170](#t170). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0LA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [170](#t170). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0LA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 345, bbchallenge id 114464; Holdout Guide #406 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 125 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5021,10 +5050,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="171"></a>
-## [171](#t171). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [171](#t171). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 347, bbchallenge id 115768; Holdout Guide #408 ("Reported by others", class "Skelet 1-like Class 1").
 - Same transition table: group 38 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5056,10 +5086,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="173"></a>
-## [173](#t173). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [173](#t173). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 397, bbchallenge id 132708; Holdout Guide #468 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 113 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5076,10 +5107,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="174"></a>
-## [174](#t174). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [174](#t174). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 401, bbchallenge id 134083; Holdout Guide #474 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 113 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5096,10 +5128,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="175"></a>
-## [175](#t175). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [175](#t175). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 407, bbchallenge id 136458; Holdout Guide #480 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 114 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5147,10 +5180,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="178"></a>
-## [178](#t178). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [178](#t178). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 461, bbchallenge id 156951; Holdout Guide #541 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 23 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5182,10 +5216,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="180"></a>
-## [180](#t180). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [180](#t180). `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 470, bbchallenge id 159639; Holdout Guide #550 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 114 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5202,10 +5237,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="181"></a>
-## [181](#t181). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1LD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [181](#t181). `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1LD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 482, bbchallenge id 164766; Holdout Guide #563 ("Some structure seen", class "Skelet 1-like Class 1").
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 121](#121): 1 transition different (state names of this machine): B1 `1RF` here, `0RF` there; apart from that, no. 121 is this machine mirrored, started in state D.
@@ -5236,10 +5272,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="183"></a>
-## [183](#t183). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0LD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [183](#t183). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0LD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 491, bbchallenge id 168729; Holdout Guide #575 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 125 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5256,10 +5293,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="184"></a>
-## [184](#t184). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [184](#t184). `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 495, bbchallenge id 170624; Holdout Guide #580 ("Some structure seen", class "Skelet 1-like Class 1").
 - Same transition table: group 116 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5276,10 +5314,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="185"></a>
-## [185](#t185). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [185](#t185). `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
+- **Family F05 (12 Dec 2026):** one of 40 holdouts with the same five-state core (a nested block counter in base 5, see fractal-geometry-explorer, busy-beaver-explorer); they differ only in D1, F0 and the start state, and all 40 are candidates here. Analysis, external results (Lean visit rule for every depth, proved harmless F-event, exact block-list runs to 10^200 steps without a halt) and the list of all 40: chapter [186](#186), [`m186/`](m186/).
 - Holdout list of 515: position 496, bbchallenge id 172498; Holdout Guide #582 ("Looks like a lottery", class "Skelet 1-like Class 1").
 - Same transition table: group 87 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
@@ -5296,7 +5335,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="186"></a>
-## [186](#t186). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LD---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [186](#t186). `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LD---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
