@@ -121,3 +121,22 @@ and the phase against a wall of 1s (#14, two 1s per cycle, = phase_ones); the la
 actions are still single machine steps in short pieces (6–76 steps) between the rules: these are the
 meetings of units, which come in too many different settings for the simple macro learning (the explorer
 needed 134 meeting rules); a rule set that covers everything is still not reached.
+
+### Version 2: piece rules grouped by their sequence of states
+
+Pieces of single machine steps between two rule applications are now filed under their sequence of states.
+Whenever a piece was not covered by a rule, it is proved as a rule from the place where it happened, with
+**all** counts in a window of 40 runs as variables; the proof keeps a count fixed only where the piece really
+depends on it (minimum, residue, or exact value). Proofs get at most 30 % of the running time.
+
+`rulesim_v2_10min.txt` (10 minutes, 1.5·10^27 steps, 187 rules: 6 loop rules, 66 piece rules, 115 macro rules):
+- **all 1,639 single machine steps of the whole run happen at the beginning; the last piece rule was found
+  at step 2.5·10^8; from there to 1.5·10^27 every action is one of the proved rules** (no single machine step
+  and no new piece rule needed);
+- the loop rules: the three shift rules, the phase at the left end (step 43,313), the phase in a gap of 0s
+  (2,990,228) and the phase against a wall of 1s (1.05·10^16; before that the wall cycles were done by piece
+  and macro rules); macro rules (accelerations made of known rules) were added up to 2.1·10^24.
+- So about 70 proved rules (6 loop + 66 piece rules) carried the run over 19 orders of magnitude. This is
+  evidence, not a proof, that the rule set is closed: a proof would have to show that every configuration
+  reached is matched by one of them (the explorer saw new kinds of meetings at 1.3·10^14, 1.2·10^18 and
+  8.1·10^32 steps; ours covers the first two without new piece rules, the last one is beyond this run).

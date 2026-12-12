@@ -14,8 +14,11 @@ At the start the simulator knows nothing but the machine table. It learns rules 
   the rule only names what it uses.  If the new counts are the old ones plus constants, it is a chain rule:
   it is applied k times at once (k as large as the counts allow), the steps summed in closed form
   (Faulhaber sums).  Examples it finds by itself: A> 1^n -> 0^n A>, and the phase rules of the units.
-* Macro rules.  (a) A run of single machine steps between two rule applications that has been seen twice
-  in the same setting is proved as one rule.  (b) A sequence of 2..8 rule applications seen 3 times is
+* Piece rules.  A run of single machine steps between two rule applications is filed under its sequence of
+  states.  Whenever such a piece was not covered by a rule, it is proved as one rule from the place where it
+  happened, with all counts of a window of 40 runs as variables; the proof fixes only the counts that the
+  piece really depends on (minimums, residues, or exact values).
+* Macro rules.  (a) (see piece rules)  (b) A sequence of 2..8 rule applications seen 3 times is
   composed symbolically into one rule (counts affine in the variables, steps a polynomial).
   Macro rules are applied after the chain rules have had their chance.
 
@@ -23,8 +26,9 @@ Every new rule is printed with the number of machine steps simulated so far, at 
 often each rule was used.  `--check STEPS` compares the whole tape with a plain simulation after every action
 up to STEPS machine steps.
 
-usage: rulesim.py [--tm TM] [--seconds S] [--maxsteps N] [--check N] [--no-macros] [--progress S]
-       environment: RSWIN (window, default 10), RSDEBUG=1 (print failed proofs)
+usage: rulesim.py [--tm TM] [--seconds S] [--maxsteps N] [--check N] [--no-macros] [--progress S] [--quiet]
+       environment: RSWIN (window for loop rules, default 10), RSPIECEWIN (window for piece rules, 40),
+       RSTRIES (proofs per state sequence, 40), RSBUDGET (share of time for proofs, 0.3), RSDEBUG=1
 """
 import sys, time, argparse
 from fractions import Fraction
@@ -156,7 +160,8 @@ class TStack(list):
     def __delitem__(self, k):
         super().__delitem__(k); self.minlen = min(self.minlen, len(self))
 
-class NeedSmall(Exception): pass    # a count might be too small: raise the minimums
+class NeedSmall(Exception):         # a count might be too small: raise the minimums of these variables
+    def __init__(self, vars_=()): self.vars_ = list(vars_)
 class NeedDiv(Exception):           # a count must be known modulo d: refine the variables
     def __init__(self, vars_, d): self.vars_, self.d = vars_, d
 class Fail(Exception): pass         # cannot be proved this way (head leaves the window, ...)
@@ -182,9 +187,9 @@ def dec_top(S):
     if isinstance(c, int):
         c -= 1
     else:
-        if not c.nonneg_coefs() or c.c < 1: raise NeedSmall()
+        if not c.nonneg_coefs() or c.c < 1: raise NeedSmall(c.a)
         c = simp(c + (-1))
-        if isinstance(c, Lin) and c.c < 1: raise NeedSmall()     # the run might be empty now
+        if isinstance(c, Lin) and c.c < 1: raise NeedSmall(c.a)     # the run might be empty now
     if is_zero(c): S.pop()
     else: S[-1] = (t, c)
 
@@ -229,7 +234,10 @@ def base_step(cfg, TM):
 import os
 WIN = int(os.environ.get('RSWIN', 10))
 DEBUG = bool(os.environ.get('RSDEBUG'))
-SEGMIN = int(os.environ.get('RSSEG', 2))
+MAXTRIES = int(os.environ.get('RSTRIES', 40))
+BUDGET = float(os.environ.get('RSBUDGET', 0.3))
+PIECEWIN = int(os.environ.get('RSPIECEWIN', 40))
+PST = {'segs': 0, 'try': 0, 'fail': 0, 'dup': 0, 'capped': 0}
 def bucket(c): return 1 if c == 1 else 2
 def shape_key(cfg):
     L = cfg.L; R = cfg.R
@@ -237,14 +245,15 @@ def shape_key(cfg):
     rk = tuple((t, bucket(c)) for t, c in R[-1:max(0, len(R) - 1 - WIN):-1])
     return (cfg.st, cfg.face, lk, len(L) - 1 <= WIN, rk, len(R) - 1 <= WIN)
 
-def window(cfg):
-    """copy of the window; counts >= 2 get variable names. returns (L0, R0, {var: concrete count})"""
+def window(cfg, allvars=False, win=None):
+    """copy of the window; counts >= 2 (all counts if allvars) get variable names. returns (L0, R0, {var: count})"""
     conc = {}
+    W = win or WIN
     def side(S, name):
-        blocks = S[max(1, len(S) - WIN):]
-        out = [BLANK if len(S) - 1 <= WIN else UNK]
+        blocks = S[max(1, len(S) - W):]
+        out = [BLANK if len(S) - 1 <= W else UNK]
         for i, (t, c) in enumerate(blocks):
-            if c == 1: out.append((t, 1))
+            if c == 1 and not allvars: out.append((t, 1))
             else:
                 v = f'{name}{len(blocks) - 1 - i}'; out.append((t, v)); conc[v] = c
         return out
@@ -328,8 +337,8 @@ def match(rule, cfg):
                 env[v] = e // md
             else:
                 e = c + (-mn - rs)
-                if not e.nonneg_coefs(): raise NeedSmall()
-                if e.c < 0: raise NeedSmall()
+                if not e.nonneg_coefs(): raise NeedSmall(e.a)
+                if e.c < 0: raise NeedSmall(e.a)
                 bad = [u for u, x in e.a.items() if x % md]
                 if bad: raise NeedDiv(bad, md)
                 if e.c % md: return None
@@ -394,6 +403,11 @@ class Book:
         return out
     def add(self, rule):
         self.rules.append(rule); self.idx.setdefault(rule.index_key(), []).append(rule)
+    def find(self, cfg):
+        for r in self.candidates(cfg):
+            env = match(r, cfg)
+            if env is not None: return r, env
+        return None, None
     def try_rules(self, cfg, symbolic, loops_only=False):
         for r in self.candidates(cfg):
             if loops_only and r.kind != 'loop': continue
@@ -436,18 +450,37 @@ def symbolic_run(book, L0, R0, st, face, V, seq=None, limit=4000):
         if sym_shape(cfg) == start: return cfg, level + 1, parts
     raise Fail()
 
+PROOF = {'time': 0.0, 'start': None, 'skipped': 0}
 def prove(book, win, st, face, rid, seq=None, limit=4000):
+    """time budget: proofs may use at most BUDGET of the running time (after the first 5 seconds)"""
+    now = time.time()
+    if PROOF['start'] is None: PROOF['start'] = now
+    el = now - PROOF['start']
+    if el > 5 and PROOF['time'] > BUDGET * el:
+        PROOF['skipped'] += 1; return None
+    try: return _prove(book, win, st, face, rid, seq, limit)
+    finally: PROOF['time'] += time.time() - now
+
+def _prove(book, win, st, face, rid, seq=None, limit=4000):
     L0, R0, conc = win
     V = {v: (1, 1, 0) for v in conc}
-    for attempt in range(12):
+    fixed = set()
+    def fix_window(S):
+        return [S[0]] + [(t, conc[c]) if isinstance(c, str) and c in fixed else (t, c) for t, c in S[1:]]
+    for attempt in range(24):
         try:
-            end, level, parts = symbolic_run(book, L0, R0, st, face, V, seq, limit)
-            return rule_from(rid, 'macro' if seq else 'loop', L0, R0, V, st, face, end, level, parts)
-        except NeedSmall:
+            L1, R1 = fix_window(L0), fix_window(R0)
+            end, level, parts = symbolic_run(book, L1, R1, st, face, V, seq, limit)
+            return rule_from(rid, 'macro' if seq else 'loop', L1, R1, V, st, face, end, level, parts)
+        except NeedSmall as e:
             grew = False
-            for v, (mn, md, rs) in V.items():
+            targets = [v for v in e.vars_ if v in V and v not in fixed] or [v for v in V if v not in fixed]
+            for v in targets:
+                mn, md, rs = V[v]
                 if mn < conc[v]:
                     mn = min(conc[v], mn * 2 + 1); V[v] = (mn, md, (conc[v] - mn) % md); grew = True
+                elif e.vars_:
+                    fixed.add(v); grew = True          # this count has to stay as it is
             if not grew:
                 if DEBUG: print('  proof failed (small)', 'seq' if seq else 'loop', st, face, L0, R0)
                 return None
@@ -473,7 +506,7 @@ def run(args):
     book = Book(TM)
     cfg = Cfg([BLANK], [BLANK], 0, 1, 0)
     history = {}; seqbuf = []; ngram = {}; tried = set(); failed = set()
-    seg_snap = None; seg_n = 0; seg_prev = -1; segcount = {}
+    seg_snap = None; seg_n = 0; seg_prev = -1; groups = {}; seg_trace = []
     t0 = time.time(); actions = 0; lastp = t0; nbase = 0
     plain = {'t': {}, 'p': 0, 's': 0, 'n': 0} if args.check else None
     say = lambda m: print(m, flush=True)
@@ -481,13 +514,17 @@ def run(args):
     while True:
         if args.maxsteps and cfg.steps >= args.maxsteps: break
         if time.time() - t0 > args.seconds: break
-        pre = (window(cfg), cfg.st, cfg.face)
-        r, apps = book.try_rules(cfg, False)
+        pre_state = (cfg.st, cfg.face)
+        r, env = book.find(cfg)
         if r is None:
+            pre = None
+            pre_all = (window(cfg, True, PIECEWIN), cfg.st, cfg.face) if (seg_n == 0 and args.macros) else None
             if not base_step(cfg, TM):
                 say(f'HALT after {cfg.steps:,} steps'); break
             rid = 0; nbase += 1
         else:
+            pre = (window(cfg), cfg.st, cfg.face) if args.macros else None
+            apps = apply_rule(r, cfg, env, False)
             r.uses += 1; r.apps += apps; rid = r.rid
         actions += 1
         if plain is not None: check_plain(plain, cfg, TM, args.check)
@@ -505,22 +542,32 @@ def run(args):
         if len(history) > 100000: history.clear()
         seqbuf.append((rid, pre))
         if len(seqbuf) > 8: seqbuf.pop(0)
-        # macro rules for runs of single machine steps between two rule applications
+        # macro rules for runs of single machine steps between two rule applications, grouped by their
+        # sequence of states: a run whose sequence is known but which no rule covered here is proved again
+        # from this place, with all counts as variables (counts that matter are fixed by the proof)
         if rid == 0:
-            if seg_n == 0: seg_snap = pre
+            if seg_n == 0: seg_snap = pre_all; seg_trace = []
+            seg_trace.append(pre_state)
             seg_n += 1
         else:
             if seg_n >= 2 and args.macros and seg_snap is not None:
-                sk = (seg_prev, seg_n, rid, seg_snap[1], seg_snap[2])
-                segcount[sk] = segcount.get(sk, 0) + 1
-                if segcount[sk] == SEGMIN and ('seg',) + sk not in tried:
-                    tried.add(('seg',) + sk)
+                tk = tuple(seg_trace)
+                g = groups.setdefault(tk, {'seen': 0, 'tries': 0, 'rules': []})
+                g['seen'] += 1
+                PST['segs'] += 1
+                if g['tries'] >= MAXTRIES: PST['capped'] += 1
+                if g['tries'] < MAXTRIES:
+                    g['tries'] += 1
                     win, st, face = seg_snap
                     mr = prove(book, win, st, face, len(book.rules) + 1, seq=(0,) * seg_n)
+                    PST['try'] += 1
+                    if mr is None: PST['fail'] += 1
+                    elif any(o.fmt() == mr.fmt() for o in book.rules): PST['dup'] += 1
                     if mr is not None and not any(o.fmt() == mr.fmt() for o in book.rules):
-                        book.add(mr)
-                        say(f'step {cfg.steps:,} (action {actions:,}): new macro rule #{mr.rid}, level {mr.level}, '
-                            f'{"chain" if mr.chain else "single"}, = {seg_n} single machine steps: {mr.fmt()}')
+                        mr.kind = 'piece'; book.add(mr); g['rules'].append(mr.rid)
+                        if not args.quiet:
+                            say(f'step {cfg.steps:,} (action {actions:,}): new piece rule #{mr.rid} '
+                                f'({seg_n} machine steps, state sequence {"".join("ABCDEF"[x] for x, _ in tk)}, rule {len(g["rules"])} of this sequence): {mr.fmt()}')
             seg_n = 0; seg_prev = rid
         if rid and args.macros:
             for n in range(2, len(seqbuf) + 1):
@@ -540,6 +587,7 @@ def run(args):
             lastp = time.time()
             say(f'progress: {time.time() - t0:.0f} s, step {cfg.steps:,} (~1e{len(str(cfg.steps)) - 1}), {actions:,} actions '
                 f'({nbase:,} single machine steps), {len(book.rules)} rules, tape runs {len(cfg.L) + len(cfg.R) - 2}')
+    say(f'piece statistics: {PST}, sequences of states: {len(groups)}; proof time {PROOF["time"]:.0f} s, proofs skipped for time: {PROOF["skipped"]:,}')
     say(f'stopped at step {cfg.steps:,} after {actions:,} actions ({nbase:,} single machine steps), {time.time() - t0:.1f} s; {len(book.rules)} rules')
     for r in book.rules:
         say(f'  #{r.rid:<3d} level {r.level} {"chain " if r.chain else "single"} used {r.uses:>9,}x ({r.apps:,} applications): {r.fmt()}')
@@ -574,5 +622,6 @@ if __name__ == '__main__':
     ap.add_argument('--maxsteps', type=int, default=0)
     ap.add_argument('--check', type=int, default=0)
     ap.add_argument('--progress', type=float, default=30)
+    ap.add_argument('--quiet', action='store_true', help='do not print each piece rule')
     ap.add_argument('--no-macros', dest='macros', action='store_false')
     run(ap.parse_args())
