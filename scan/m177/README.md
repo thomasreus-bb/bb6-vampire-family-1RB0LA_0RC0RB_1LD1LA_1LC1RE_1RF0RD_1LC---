@@ -56,3 +56,20 @@ and 328,421 steps). `rg177_30min.txt`: a run of 26 minutes (stopped when the run
 about 5 GB): **19 growths on the right, all by step 39,171; after that the right end stays 19 cells right of the
 start cell up to 2.67·10^43 steps**. The tape grows only to the left (the units grow leftwards).
 `rightgrow.c` / `rightgrow_first10.txt`: the same list from the plain simulator (first 10).
+
+## Does the right end ever grow again? (attempt, 12 Dec 2026)
+
+`rg177 --reach SECONDS` prints, at every main-phase start, the largest head position reached since the previous
+main-phase start (`reach_mainphases.txt`, 42 main phases, 60 s, up to 3.0·10^41 steps). Positions are counted
+from the start cell; the right end is cell 19.
+
+- After step 40,625 the head never goes right of cell −35 (plain simulation to 3·10^9 steps, then the list).
+- The reach of each trip is **strictly decreasing from main phase 5 on**: −53, −63, −99, −449, −2,279, ...,
+  −4.47·10^18 (trip 41 to 42). It stays at about 0.7–2.4 % of the distance from the start cell to the left end,
+  so it moves left about 3 times per main phase, but not evenly: the smallest ratio of two consecutive reaches
+  is 1.024 (trips 19→20 and 20→21: −1.103·10^9, −1.130·10^9), the largest 46.
+- So "the right end never grows" is the statement "every trip turns back before the previous one did". A trip
+  goes one level deeper only when the unit of the level before it reaches y = 0 inside its gap; the depth of a
+  trip is a question about the y values and gaps of all levels, i.e. the same nested dynamics whose table of
+  meeting rules is not known to be closed. **Not proved.** The thin margin (1.024) shows that a simple
+  size argument (e.g. "the reach shrinks by a fixed factor") is not true.

@@ -185,8 +185,24 @@ static void lockstep(long long maxs){
       long lo=start-40, hi=start+40; for(long z=lo;z<hi;z++) putchar('0'+t[z]); putchar('\n'); for(long z=lo;z<hi;z++) putchar('0'+u[z]); putchar('\n'); exit(1); }
   }
   printf("lockstep ok to %lld steps\n",i); }
+
+/* --reach SECONDS: at every main-phase start (head at the left end, state A, tape 0 10 00 (10)^y ...) print y,
+   the left end and the largest head position reached since the previous main-phase start */
+static i128 lastmain=-1, reachmax=-((i128)1<<100), leftmost=0;
+static void reach_check(void){
+  if(!(st==0 && face==-1 && ln==0 && rn>0)) return;
+  Cur c={rn-1,0}; int pat[4]={1,0,0,0}; for(int q=0;q<4;q++){ if(cbit(c)!=pat[q]) return; cadv(&c,1); }
+  i128 y=cpairs(&c); if(y<1 || y==lastmain) return; lastmain=y;
+  static int nm=0; nm++;
+  printf("main phase %d | step %s | y %s | head %s | max head position since previous main phase %s\n", nm, dec256(steps), dec128(y), dec128(pos), dec128(reachmax));
+  fflush(stdout); reachmax=pos; }
+static void reach(double secs){ clock_t t0=clock();
+  while(!halted){ step(); if(pos>reachmax) reachmax=pos; if(pos>maxpos) maxpos=pos; reach_check();
+    if((msteps&0xFFFFF)==0 && (double)(clock()-t0)/CLOCKS_PER_SEC>secs) break; }
+  printf("stopped at step %s, right end %s\n",dec256(steps),dec128(maxpos)); }
 int main(int c,char**v){
   Ls=malloc(sizeof(Run)*LCAP); Rs=malloc(sizeof(Run)*RCAP); if(!Ls||!Rs) die("no memory");
+  if(c>=3 && !strcmp(v[1],"--reach")){ Ls=malloc(sizeof(Run)*LCAP); Rs=malloc(sizeof(Run)*RCAP); reach(atof(v[2])); return 0; }
   if(c>=3 && !strcmp(v[1],"--lockstep")){ lockstep(atoll(v[2])); return 0; }
   if(c>=3 && !strcmp(v[1],"--check")){ plaincheck(atoi(v[2])); return 0; }
   if(c<3){ fprintf(stderr,"usage: rg177 MAXEVENTS SECONDS [FULLTAPES]\n"); return 1; }
