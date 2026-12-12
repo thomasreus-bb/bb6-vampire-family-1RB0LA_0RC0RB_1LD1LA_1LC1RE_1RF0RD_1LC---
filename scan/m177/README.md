@@ -98,3 +98,26 @@ w = 96) and the turn of the level-1 unit at step 40,416 (n = 23, w = 18). The ex
 `0^9 A>0 U x 0 w -> 1^(2x+10) <A 1 0 1^(w+4) 0` describes the same event cut at another moment.
 A single rule like this is provable; the open part is that the set of rules (cycle/phase, turn, return,
 meeting rules) is not known to cover every configuration reached from blank tape.
+
+## Rule-learning simulator (`rulesim.py`, 12 Dec 2026)
+
+A simulator that starts with nothing but the machine table and works only with rules it has proved itself
+(details in the file header):
+- **loop rules**: when the shape of the tape near the head (state, direction, kinds of the 10 nearest runs on
+  each side, count 1 or larger) comes back, the window is run symbolically with the counts as variables
+  (count = min + res + mod·v; minimums and residues are refined until every decision is forced). If the
+  counts change by constants it is a **chain rule**, applied as often as possible at once with the steps
+  summed in closed form;
+- **macro rules**: a run of single machine steps between two rule applications seen twice in the same
+  setting, or a sequence of 2–8 rule applications seen 3 times, is composed symbolically into one rule.
+Each new rule is printed with the steps simulated so far. `--check N` compares the whole tape with a plain
+simulation after every action up to N steps (passes for 2·10^6 steps).
+
+`rulesim_10min.txt` (10 minutes): 1.9·10^25 steps, 29 rules. The rules it found by itself include the three
+shift rules (`A> 0 (10)^n`, `1^2n <D`, `A> 1^n`) and the three phase rules of the units that the explorer
+proved in Lean: the phase at the left end (#6), the phase in a gap of 0s (#11, six 0s per cycle, = phase_gap)
+and the phase against a wall of 1s (#14, two 1s per cycle, = phase_ones); the last loop rule was found at step
+335,019, the last macro rule at 3.0·10^21, none in the remaining 4 orders of magnitude. But 92 % of the
+actions are still single machine steps in short pieces (6–76 steps) between the rules: these are the
+meetings of units, which come in too many different settings for the simple macro learning (the explorer
+needed 134 meeting rules); a rule set that covers everything is still not reached.

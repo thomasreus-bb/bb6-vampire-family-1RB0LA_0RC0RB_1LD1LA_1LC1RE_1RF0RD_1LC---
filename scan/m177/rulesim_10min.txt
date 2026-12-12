@@ -1,0 +1,69 @@
+machine 1RB0RA_1LC1RA_0LD1LD_0LE0LC_1LA0LF_---1LC; rules are proved symbolically before they are used
+step 59 (action 59): new rule #1, level 1, chain, loop of 2 actions: ... 1^(l0+2) A> 0 (10)^(r1+3) ...  ->  1^(l0 + 4) A> 0 (10)^(r1 + 2)   steps 2   [chain, per application: l0 +2, r1 -1]
+step 72 (action 72): new rule #2, level 1, chain, loop of 2 actions: ... 1^(l0+3) <D (10)^(r0+2) ...  ->  1^(l0 + 1) <D (10)^(r0 + 3)   steps 2   [chain, per application: l0 -2, r0 +1]
+step 743 (action 470): new rule #3, level 1, chain, loop of 1 actions: ... 0^(l0+2) A> 1^(r0+3) ...  ->  0^(l0 + 3) A> 1^(r0 + 2)   steps 1   [chain, per application: l0 +1, r0 -1]
+step 1,149 (action 811): new macro rule #4, level 1, single, = 10 single machine steps: ... 1^(l3+7) (10) 0 1 <D (10)^(r0+4) ...  ->  1^(l3 + 1) <D (10)^(2) 1 (10) 0^(3) (10)^(r0 + 4)   steps 10
+step 1,265 (action 860): new macro rule #5, level 1, single, = 22 single machine steps: | 1 <D (10)^(r0+3) ...  ->  1^(5) (10) 1^(2) A> 0 (10)^(r0 + 2)   steps 22
+step 1,441 (action 960): new rule #6, level 2, chain, loop of 62 actions: | 1^(2l0+9) <C (10)^(r0+14) 1 (10) 0 1^(r4+3) ...  ->  1^(2*l0 + 15) <C (10)^(r0 + 13) 1 (10) 0 1^(r4 + 5)   steps 8*l0 + 4*r0 + 116   [chain, per application: l0 +3, r0 -1, r4 +2]
+step 1,551 (action 1,009): new macro rule #7, level 1, single, = 6 single machine steps: ... 1^(l2+7) (10) 1 <D (10)^(r0+7) ...  ->  1^(l2 + 4) <D (10)^(2) 0^(2) (10)^(r0 + 7)   steps 6
+step 2,031 (action 1,179): new macro rule #8, level 2, single, = rules 2+7: | 1^(l2+15) (10) 1^(2l0+13) <D (10)^(r0+2) 1 ...  ->  1^(l2 + 12) <D (10)^(2) 0^(2) (10)^(l0 + r0 + 8) 1   steps 2*l0 + 18
+step 25,151 (action 2,170): new macro rule #9, level 2, single, = rules 7+2: | 1^(2l2+7) (10) 1 <D (10)^(r0+7) 1 ...  ->  1^(2) <D (10)^(l2 + 3) 0^(2) (10)^(r0 + 7) 1   steps 2*l2 + 8
+step 27,965 (action 2,338): new macro rule #10, level 3, single, = rules 2+9: | 1^(2l2+15) (10) 1^(2l0+13) <D (10)^(r0+2) 1 (10) ...  ->  1^(2) <D (10)^(l2 + 7) 0^(2) (10)^(l0 + r0 + 8) 1 (10)   steps 2*l0 + 2*l2 + 28
+step 39,521 (action 3,737): new rule #11, level 2, chain, loop of 62 actions: ... 0^(l1+15) 1^(2l0+9) <C (10)^(r0+7) 1 (10) 0 1^(r4+3) ...  ->  0^(l1 + 9) 1^(2*l0 + 15) <C (10)^(r0 + 6) 1 (10) 0 1^(r4 + 5)   steps 8*l0 + 4*r0 + 88   [chain, per application: l0 +3, l1 -6, r0 -1, r4 +2]
+step 290,242 (action 4,570): new macro rule #12, level 1, single, = 5 single machine steps: ... 1^(l0+7) <C (10)^(r0+7) ...  ->  1^(l0 + 2) <D (10)^(2) 1 (10)^(r0 + 7)   steps 5
+step 299,944 (action 4,726): new macro rule #13, level 2, single, = rules 12+2: | 1^(2l0+15) <C (10)^(r0+10) 1 ...  ->  1^(2) <D (10)^(l0 + 6) 1 (10)^(r0 + 10) 1   steps 2*l0 + 13
+step 335,019 (action 5,404): new rule #14, level 2, chain, loop of 66 actions: ... 1^(l3+5) (10) 0 1^(2l0+15) <C (10)^(r0+15) 1 (10) 0 1^(r4+11) ...  ->  1^(l3 + 3) (10) 0 1^(2*l0 + 17) <C (10)^(r0 + 14) 1 (10) 0 1^(r4 + 13)   steps 8*l0 + 4*r0 + 140   [chain, per application: l0 +1, l3 -2, r0 -1, r4 +2]
+step 339,728 (action 5,525): new macro rule #15, level 1, single, = 5 single machine steps: ... 1^(l0+7) <C (10)^(r0+6) ...  ->  1^(l0 + 2) <D (10)^(2) 1 (10)^(r0 + 6)   steps 5
+step 344,765 (action 6,691): new macro rule #16, level 2, single, = rules 2+7+2: ... (10) 1^(2l2+15) (10) 1^(2l0+15) <D (10)^(r0+2) 1 ...  ->  (10) 1^(2) <D (10)^(l2 + 7) 0^(2) (10)^(l0 + r0 + 9) 1   steps 2*l0 + 2*l2 + 30
+step 346,596 (action 6,955): new macro rule #17, level 2, single, = rules 15+2: ... 0 1^(2l0+15) <C (10)^(r0+11) 1 ...  ->  0 1^(2) <D (10)^(l0 + 6) 1 (10)^(r0 + 11) 1   steps 2*l0 + 13
+step 28,012,795 (action 16,487): new macro rule #18, level 2, single, = rules 2+4: ... 0 1^(l3+7) (10) 0 1^(2l0+5) <D (10)^(r0+2) 1 ...  ->  0 1^(l3 + 1) <D (10)^(2) 1 (10) 0^(3) (10)^(l0 + r0 + 4) 1   steps 2*l0 + 14
+step 249,350,591 (action 20,306): new macro rule #19, level 2, single, = rules 4+2: ... 0 1^(2l3+11) (10) 0 1 <D (10)^(r0+15) 1 ...  ->  0 1 <D (10)^(l3 + 4) 1 (10) 0^(3) (10)^(r0 + 15) 1   steps 2*l3 + 14
+step 249,389,051 (action 22,874): new macro rule #20, level 2, single, = rules 2+4+2: ... 0 1^(2l3+10) (10) 0 1^(2l0+5) <D (10)^(r0+2) 1 ...  ->  0 1^(2) <D (10)^(l3 + 3) 1 (10) 0^(3) (10)^(l0 + r0 + 4) 1   steps 2*l0 + 2*l3 + 16
+step 20,101,292,761 (action 64,840): new macro rule #21, level 2, single, = rules 4+2+4: ... 0 1^(l6+10) (10) 0 1^(2l3+11) (10) 0 1 <D (10)^(r0+14) 1 ...  ->  0 1^(l6 + 4) <D (10)^(2) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(r0 + 14) 1   steps 2*l3 + 24
+step 178,071,595,623 (action 86,041): new macro rule #22, level 3, single, = rules 2+21: ... (10) 0 1^(l6+10) (10) 0 1^(2l3+11) (10) 0 1^(2l0+31) <D (10)^(r0+2) 1 (10) ...  ->  (10) 0 1^(l6 + 4) <D (10)^(2) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(l0 + r0 + 17) 1 (10)   steps 2*l0 + 2*l3 + 54
+step 1,599,235,115,249 (action 104,299): new macro rule #23, level 3, single, = rules 21+2: ... (10) 0 1^(2l6+10) (10) 0 1^(2l3+11) (10) 0 1 <D (10)^(r0+15) 1 (10) ...  ->  (10) 0 1^(2) <D (10)^(l6 + 3) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(r0 + 15) 1 (10)   steps 2*l3 + 2*l6 + 26
+step 1,601,369,895,925 (action 146,262): new macro rule #24, level 3, single, = rules 2+21+2: ... (10) 0 1^(2l6+10) (10) 0 1^(2l3+11) (10) 0 1^(2l0+25) <D (10)^(r0+2) 1 (10) ...  ->  (10) 0 1^(2) <D (10)^(l6 + 3) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(l0 + r0 + 14) 1 (10)   steps 2*l0 + 2*l3 + 2*l6 + 50
+step 14,385,483,840,847 (action 173,103): new macro rule #25, level 4, single, = rules 2+23: ... 1^(l9+31) (10) 0 1^(2l6+10) (10) 0 1^(2l3+11) (10) 0 1^(2l0+31) <D (10)^(r0+2) 1 (10) 0 ...  ->  1^(l9 + 31) (10) 0 1^(2) <D (10)^(l6 + 3) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(l0 + r0 + 17) 1 (10) 0   steps 2*l0 + 2*l3 + 2*l6 + 56
+step 1,256,768,031,913,543 (action 403,826): new macro rule #26, level 2, single, = rules 2+5: | 1^(2l0+3) <D (10)^(r0+2) 1 ...  ->  1^(5) (10) 1^(2) A> 0 (10)^(l0 + r0 + 2) 1   steps 2*l0 + 24
+step 101,751,157,322,723,089 (action 907,814): new macro rule #27, level 2, single, = rules 5+1: | 1 <D (10)^(r0+7) 1 ...  ->  1^(5) (10) 1^(2*r0 + 10) A> 0 (10)^(2) 1   steps 2*r0 + 30
+progress: 60 s, step 844,939,096,188,853,841 (~1e17), 964,722 actions (889,251 single machine steps), 27 rules, tape runs 10024
+progress: 120 s, step 4,645,249,089,378,177,912 (~1e18), 2,997,076 actions (2,763,478 single machine steps), 27 rules, tape runs 31536
+step 34,781,189,801,716,700,018 (action 2,998,948): new macro rule #28, level 3, single, = rules 6+13: | 1^(2l0+9) <C (10)^(r0+15) 1 (10) 0 1^(r4+3) (10)^(r5+2) ...  ->  1^(2) <D (10)^(l0 + 3*r0 + 9) 1 (10)^(13) 1 (10) 0 1^(2*r0 + r4 + 7) (10)^(r5 + 2)   steps 8*l0*r0 + 14*r0^2 + 18*l0 + 164*r0 + 279
+progress: 180 s, step 2,777,100,965,360,479,722,599 (~1e21), 5,127,419 actions (4,727,816 single machine steps), 28 rules, tape runs 53986
+progress: 240 s, step 2,956,530,473,566,307,129,764 (~1e21), 7,224,920 actions (6,662,048 single machine steps), 28 rules, tape runs 76146
+step 3,026,254,764,199,743,232,195 (action 8,783,941): new macro rule #29, level 3, single, = rules 2+27: | 1^(2l0+15) <D (10)^(r0+2) 1 (10) ...  ->  1^(5) (10) 1^(2*l0 + 2*r0 + 14) A> 0 (10)^(2) 1 (10)   steps 4*l0 + 2*r0 + 48
+progress: 300 s, step 25,975,505,264,307,654,566,163 (~1e22), 9,199,970 actions (8,483,272 single machine steps), 29 rules, tape runs 96998
+progress: 360 s, step 232,722,716,515,788,254,852,864 (~1e23), 11,291,018 actions (10,411,442 single machine steps), 29 rules, tape runs 119042
+progress: 420 s, step 2,093,442,389,380,218,933,233,516 (~1e24), 13,559,466 actions (12,503,133 single machine steps), 29 rules, tape runs 142925
+progress: 480 s, step 2,098,589,143,914,209,379,845,835 (~1e24), 15,802,805 actions (14,571,755 single machine steps), 29 rules, tape runs 166604
+progress: 540 s, step 18,860,714,586,457,908,820,230,145 (~1e25), 18,084,831 actions (16,676,069 single machine steps), 29 rules, tape runs 190688
+stopped at step 18,861,364,804,322,718,888,462,174 after 20,387,300 actions (18,799,125 single machine steps), 600.0 s; 29 rules
+  #1   level 1 chain  used   703,102x (154,802,856,510,646 applications): ... 1^(l0+2) A> 0 (10)^(r1+3) ...  ->  1^(l0 + 4) A> 0 (10)^(r1 + 2)   steps 2   [chain, per application: l0 +2, r1 -1]
+  #2   level 1 chain  used   686,053x (114,754,074,198,827 applications): ... 1^(l0+3) <D (10)^(r0+2) ...  ->  1^(l0 + 1) <D (10)^(r0 + 3)   steps 2   [chain, per application: l0 -2, r0 +1]
+  #3   level 1 chain  used    32,323x (4,153,122,660,649 applications): ... 0^(l0+2) A> 1^(r0+3) ...  ->  0^(l0 + 3) A> 1^(r0 + 2)   steps 1   [chain, per application: l0 +1, r0 -1]
+  #4   level 1 single used    11,898x (11,898 applications): ... 1^(l3+7) (10) 0 1 <D (10)^(r0+4) ...  ->  1^(l3 + 1) <D (10)^(2) 1 (10) 0^(3) (10)^(r0 + 4)   steps 10
+  #5   level 1 single used        15x (15 applications): | 1 <D (10)^(r0+3) ...  ->  1^(5) (10) 1^(2) A> 0 (10)^(r0 + 2)   steps 22
+  #6   level 2 chain  used        23x (1,602,339,698,919 applications): | 1^(2l0+9) <C (10)^(r0+14) 1 (10) 0 1^(r4+3) ...  ->  1^(2*l0 + 15) <C (10)^(r0 + 13) 1 (10) 0 1^(r4 + 5)   steps 8*l0 + 4*r0 + 116   [chain, per application: l0 +3, r0 -1, r4 +2]
+  #7   level 1 single used    50,818x (50,818 applications): ... 1^(l2+7) (10) 1 <D (10)^(r0+7) ...  ->  1^(l2 + 4) <D (10)^(2) 0^(2) (10)^(r0 + 7)   steps 6
+  #8   level 2 single used         0x (0 applications): | 1^(l2+15) (10) 1^(2l0+13) <D (10)^(r0+2) 1 ...  ->  1^(l2 + 12) <D (10)^(2) 0^(2) (10)^(l0 + r0 + 8) 1   steps 2*l0 + 18
+  #9   level 2 single used       114x (114 applications): | 1^(2l2+7) (10) 1 <D (10)^(r0+7) 1 ...  ->  1^(2) <D (10)^(l2 + 3) 0^(2) (10)^(r0 + 7) 1   steps 2*l2 + 8
+  #10  level 3 single used         0x (0 applications): | 1^(2l2+15) (10) 1^(2l0+13) <D (10)^(r0+2) 1 (10) ...  ->  1^(2) <D (10)^(l2 + 7) 0^(2) (10)^(l0 + r0 + 8) 1 (10)   steps 2*l0 + 2*l2 + 28
+  #11  level 2 chain  used    22,889x (458,937,932,997 applications): ... 0^(l1+15) 1^(2l0+9) <C (10)^(r0+7) 1 (10) 0 1^(r4+3) ...  ->  0^(l1 + 9) 1^(2*l0 + 15) <C (10)^(r0 + 6) 1 (10) 0 1^(r4 + 5)   steps 8*l0 + 4*r0 + 88   [chain, per application: l0 +3, l1 -6, r0 -1, r4 +2]
+  #12  level 1 single used         9x (9 applications): ... 1^(l0+7) <C (10)^(r0+7) ...  ->  1^(l0 + 2) <D (10)^(2) 1 (10)^(r0 + 7)   steps 5
+  #13  level 2 single used        84x (84 applications): | 1^(2l0+15) <C (10)^(r0+10) 1 ...  ->  1^(2) <D (10)^(l0 + 6) 1 (10)^(r0 + 10) 1   steps 2*l0 + 13
+  #14  level 2 chain  used     3,699x (21,324,087,230 applications): ... 1^(l3+5) (10) 0 1^(2l0+15) <C (10)^(r0+15) 1 (10) 0 1^(r4+11) ...  ->  1^(l3 + 3) (10) 0 1^(2*l0 + 17) <C (10)^(r0 + 14) 1 (10) 0 1^(r4 + 13)   steps 8*l0 + 4*r0 + 140   [chain, per application: l0 +1, l3 -2, r0 -1, r4 +2]
+  #15  level 1 single used    55,408x (55,408 applications): ... 1^(l0+7) <C (10)^(r0+6) ...  ->  1^(l0 + 2) <D (10)^(2) 1 (10)^(r0 + 6)   steps 5
+  #16  level 2 single used         0x (0 applications): ... (10) 1^(2l2+15) (10) 1^(2l0+15) <D (10)^(r0+2) 1 ...  ->  (10) 1^(2) <D (10)^(l2 + 7) 0^(2) (10)^(l0 + r0 + 9) 1   steps 2*l0 + 2*l2 + 30
+  #17  level 2 single used    19,023x (19,023 applications): ... 0 1^(2l0+15) <C (10)^(r0+11) 1 ...  ->  0 1^(2) <D (10)^(l0 + 6) 1 (10)^(r0 + 11) 1   steps 2*l0 + 13
+  #18  level 2 single used         0x (0 applications): ... 0 1^(l3+7) (10) 0 1^(2l0+5) <D (10)^(r0+2) 1 ...  ->  0 1^(l3 + 1) <D (10)^(2) 1 (10) 0^(3) (10)^(l0 + r0 + 4) 1   steps 2*l0 + 14
+  #19  level 2 single used         2x (2 applications): ... 0 1^(2l3+11) (10) 0 1 <D (10)^(r0+15) 1 ...  ->  0 1 <D (10)^(l3 + 4) 1 (10) 0^(3) (10)^(r0 + 15) 1   steps 2*l3 + 14
+  #20  level 2 single used         0x (0 applications): ... 0 1^(2l3+10) (10) 0 1^(2l0+5) <D (10)^(r0+2) 1 ...  ->  0 1^(2) <D (10)^(l3 + 3) 1 (10) 0^(3) (10)^(l0 + r0 + 4) 1   steps 2*l0 + 2*l3 + 16
+  #21  level 2 single used     1,082x (1,082 applications): ... 0 1^(l6+10) (10) 0 1^(2l3+11) (10) 0 1 <D (10)^(r0+14) 1 ...  ->  0 1^(l6 + 4) <D (10)^(2) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(r0 + 14) 1   steps 2*l3 + 24
+  #22  level 3 single used         0x (0 applications): ... (10) 0 1^(l6+10) (10) 0 1^(2l3+11) (10) 0 1^(2l0+31) <D (10)^(r0+2) 1 (10) ...  ->  (10) 0 1^(l6 + 4) <D (10)^(2) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(l0 + r0 + 17) 1 (10)   steps 2*l0 + 2*l3 + 54
+  #23  level 3 single used     1,625x (1,625 applications): ... (10) 0 1^(2l6+10) (10) 0 1^(2l3+11) (10) 0 1 <D (10)^(r0+15) 1 (10) ...  ->  (10) 0 1^(2) <D (10)^(l6 + 3) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(r0 + 15) 1 (10)   steps 2*l3 + 2*l6 + 26
+  #24  level 3 single used         0x (0 applications): ... (10) 0 1^(2l6+10) (10) 0 1^(2l3+11) (10) 0 1^(2l0+25) <D (10)^(r0+2) 1 (10) ...  ->  (10) 0 1^(2) <D (10)^(l6 + 3) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(l0 + r0 + 14) 1 (10)   steps 2*l0 + 2*l3 + 2*l6 + 50
+  #25  level 4 single used         0x (0 applications): ... 1^(l9+31) (10) 0 1^(2l6+10) (10) 0 1^(2l3+11) (10) 0 1^(2l0+31) <D (10)^(r0+2) 1 (10) 0 ...  ->  1^(l9 + 31) (10) 0 1^(2) <D (10)^(l6 + 3) 1 (10) 0^(3) (10)^(l3 + 4) 1 (10) 0^(3) (10)^(l0 + r0 + 17) 1 (10) 0   steps 2*l0 + 2*l3 + 2*l6 + 56
+  #26  level 2 single used         0x (0 applications): | 1^(2l0+3) <D (10)^(r0+2) 1 ...  ->  1^(5) (10) 1^(2) A> 0 (10)^(l0 + r0 + 2) 1   steps 2*l0 + 24
+  #27  level 2 single used         8x (8 applications): | 1 <D (10)^(r0+7) 1 ...  ->  1^(5) (10) 1^(2*r0 + 10) A> 0 (10)^(2) 1   steps 2*r0 + 30
+  #28  level 3 single used         0x (0 applications): | 1^(2l0+9) <C (10)^(r0+15) 1 (10) 0 1^(r4+3) (10)^(r5+2) ...  ->  1^(2) <D (10)^(l0 + 3*r0 + 9) 1 (10)^(13) 1 (10) 0 1^(2*r0 + r4 + 7) (10)^(r5 + 2)   steps 8*l0*r0 + 14*r0^2 + 18*l0 + 164*r0 + 279
+  #29  level 3 single used         0x (0 applications): | 1^(2l0+15) <D (10)^(r0+2) 1 (10) ...  ->  1^(5) (10) 1^(2*l0 + 2*r0 + 14) A> 0 (10)^(2) 1 (10)   steps 4*l0 + 2*r0 + 48
