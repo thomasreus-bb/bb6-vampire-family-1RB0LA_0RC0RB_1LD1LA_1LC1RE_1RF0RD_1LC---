@@ -294,3 +294,18 @@ count 14y² + 24y, x = 3y + 1 and w' = w + 2y exactly, and the lengths of the f2
   (`reach_mainphases.txt`; observed to 3·10^41 steps, not proved), and from there to 3·10^10 there is no
   exception at all; the main phases also follow y' = 3y + 4 exactly from there (3886 → 11662 → 34990 → 104974
   → 314926). (The explorer's exception from main phase 17 to 18 lies far beyond, around 10^19 steps.)
+
+## Transitions between phases (`trdump.c`, `blocksym.py`, `transitions.py`, 13 Dec 2026)
+
+Step 1 of the plan: prove every transition from the end of a phase (a unit that cannot make another cycle:
+y = 0 or gap ≤ 7) to the start of the next phase. `trdump.c` writes the configuration at the end of each
+phase after step 29,227,657 (3,839 transitions up to 3·10^10) as blocks around the head; `blocksym.py` is a
+symbolic simulator on block tapes (a block w^n is crossed at once when one copy of w is crossed in the same
+state; counts are variables, minimums and parities refined until every decision is forced); it runs each
+configuration with all counts as variables until the step count (evaluated on the real values) reaches the
+next phase start. `transitions.py` groups the proved rules (untouched far parts cut off).
+Result (`transitions_out.txt`): **all 3,839 transitions proved, 25 different rules**, linear step counts
+(no hidden phases inside). The most frequent one (3,640×) is the head passing a frozen unit. Several rules
+form families that differ only in the number of walls `0^2 1^(2v+c)` swept over: a return can go up
+several levels at once (a cascade), turning each wall back into a new unit; such a family is infinite but
+regular (one more wall per level) and must be proved by induction over the number of walls.
