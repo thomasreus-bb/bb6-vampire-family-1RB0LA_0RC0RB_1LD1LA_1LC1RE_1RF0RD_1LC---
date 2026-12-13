@@ -322,3 +322,11 @@ The rest are cascades over several walls. Many of them still contain fixed numbe
 some end counts could not be written in terms of the start counts (`?l...`). So the piece list is not yet a
 finite set of general rules; the cascades need a second abstraction (a rule for one wall with general
 counts, and an induction over the number of walls).
+
+Second pass: the piece boundaries found by `segments.py` (`python3 segments.py trans_dumps kpairs_3e10.txt`)
+are dumped again as fresh configurations (`trdump 60 < kpairs_3e10.txt`) and every piece is proved on its own
+with general counts (`transitions.py`). Result in `kseg_rules_out.txt`: **all 12,251 pieces proved, 43 local
+rules, every one with general counts and a linear step count**, no fixed numbers any more. Coverage: all
+transitions between phases from step 29,227,657 up to 3*10^10. Still missing for a proof: that every
+configuration that can occur is covered by one of these rules (closure / invariant), and that this list stays
+complete for larger counts and deeper cascades (rules with 2 or 3 walls appear; deeper ones may exist later).

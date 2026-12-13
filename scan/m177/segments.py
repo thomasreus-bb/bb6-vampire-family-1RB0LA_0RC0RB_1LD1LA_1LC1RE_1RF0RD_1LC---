@@ -7,6 +7,7 @@ import sys, collections, importlib.util, time
 spec = importlib.util.spec_from_file_location('bs', __file__.replace('segments.py', 'blocksym.py'))
 bs = importlib.util.module_from_spec(spec); spec.loader.exec_module(bs)
 Lin = bs.Lin
+CUTSTEPS = []
 
 def is_K(cfg):
     L = cfg.L.b
@@ -82,6 +83,7 @@ def pieces(line):
         else: bs.single_step(cfg)
         if is_K(cfg) and cfg.steps.ev(env) < T: cuts.append(snap(cfg))
     cuts.append(snap(cfg))
+    CUTSTEPS.append([step + c[6].ev(env) for c in cuts])
     return [piece_sig(a, b) for a, b in zip(cuts, cuts[1:])], None
 
 if __name__ == '__main__':
@@ -93,6 +95,10 @@ if __name__ == '__main__':
         if f: fails[f] += 1; continue
         npieces[len(ps)] += 1
         for s in ps: groups[s].append(int(line.split()[1]))
+    if len(sys.argv) > 2:
+        with open(sys.argv[2], 'w') as f:
+            for cs in CUTSTEPS:
+                for a, b in zip(cs, cs[1:]): f.write(f'{a} {b}\n')
     print(f'{len(lines)} transitions, failed {dict(fails)}; pieces per transition {dict(sorted(npieces.items()))}; {len(groups)} different pieces, {time.time() - t0:.0f} s')
     for s, st in sorted(groups.items(), key=lambda kv: -len(kv[1])):
         print(f'{len(st):6d}x first at {min(st):,}: {s}')
