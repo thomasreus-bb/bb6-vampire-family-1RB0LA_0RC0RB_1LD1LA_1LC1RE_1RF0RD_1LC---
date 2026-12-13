@@ -269,3 +269,21 @@ now in a finite gap instead of the blank tape; the recursion is whether this end
 
 `f1f2_check.c` / `f1f2_check_out.txt`: plain simulation to 3·10^9 steps; all 8 f1 phases confirm the step
 count 14y² + 24y, x = 3y + 1 and w' = w + 2y exactly, and the lengths of the f2 phases.
+
+### Phase tree over the whole run (`phasetree.c`, 13 Dec 2026)
+
+`phasetree.c` lists every phase of a unit in a gap (cycle starts: state A, head on the 0 left of a unit
+`(10)^x 00 (10)^y 110 0 1^w 0`, gap `0^g` to the left), `phasetree_stats.py` checks the rules
+(`phases_3e10.txt`, `phasetree_stats_out.txt`; plain simulation to 3·10^10 steps, 130 s):
+- 11 main phases (f1), 108 phases in gaps with at least one cycle (3,845 further events are the head passing
+  a frozen unit without a cycle).
+- **Corrected phase lemma:** a cycle needs at least 6 + 2 zeros; the number of cycles is
+  **k = min(y, ⌊(g − 2)/6⌋)** (all 108 phases). So a used-up gap leaves **r ∈ {2, 4, 6}** zeros
+  (16×, 12×, 22×), not always 4.
+- Types: resumed unit → turn 21, new unit → turn 37, new unit → gap used up 50.
+- **16-cell rule:** between two phases in the same gap (turn, everything below, return) the gap shrinks by
+  exactly 16 cells in 86 of 90 cases (20 and 10 cells twice each, early, around step 3.4·10^5).
+- **New unit after a return:** x = 1 always (except 2 early cases), w = 2 (mostly), 3 (8×) or 1 (2×); but
+  y = x_old + 3 only in 8 of 90 cases; often x_old + 2 (16×) or x_old − 1 (9×), sometimes much less
+  (x_old − 2886): below the turn a unit grows against the returned wall and eats part of it (the phase
+  against a wall of 1s, two 1s per cycle). The new y therefore depends on the recursion below.

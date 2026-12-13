@@ -1,0 +1,8 @@
+11 main phases (f1), 108 phases in gaps with at least one cycle, 3845 events without a cycle
+types (start, end): {('new', 'gap used up'): 50, ('new', 'turn'): 37, ('resumed', 'turn'): 21}
+rest of the gap when it is used up: {4: 12, 2: 16, 6: 22}
+check k = min(y0, (g0-2)//6): Counter({True: 108})
+successive phases in one gap: (end of the first, cells of the gap used in between, next unit as (x, y - x_old, w)):
+   16 ('turn', 16, (1, 2, 2))  example (step, gap, x_old | step, gap, x, y, w): (3109493, 192, 9, 3110339, 176, 1, 11, 2)
+   9 ('turn', 16, (1, -1, 2))  example (step, gap, x_old | step, gap, x, y, w): (249350747, 1506, 46, 249356557, 1490, 1, 45, 2)
+   8 ('turn', 16, (1, 3, 2))  example (step, gap, x_old | step, gap, x, y, w): (39361, 44, 22, 40971, 28, 1, 25, 2)
