@@ -309,3 +309,16 @@ Result (`transitions_out.txt`): **all 3,839 transitions proved, 25 different rul
 form families that differ only in the number of walls `0^2 1^(2v+c)` swept over: a return can go up
 several levels at once (a cascade), turning each wall back into a new unit; such a family is infinite but
 regular (one more wall per level) and must be proved by induction over the number of walls.
+
+### Transitions split at the wall checkpoints (segments.py)
+
+`segments.py` takes the 3,839 proved transitions (`transitions_out.txt`) and splits each one again at every
+checkpoint K: the head is in state D, moving left, and directly left of it lies `0^a` (a >= 2) followed by a
+block of 1s (the head arrives at a wall). Each piece is written as a local rule: only the blocks that are
+touched during the piece are shown; `u0, u1, ...` are the start counts. Result in `segments_out.txt`:
+81 different pieces, 0 failures. The three most frequent pieces cover almost everything (about 3,650 times each):
+the start `A> (01)^u 0^3`, the step down over a wall `1^u 0^2 <D -> 1^(u-1) 0^2 A>`, and the pass over a frozen unit.
+The rest are cascades over several walls. Many of them still contain fixed numbers (for example `1^14 0^7`), and
+some end counts could not be written in terms of the start counts (`?l...`). So the piece list is not yet a
+finite set of general rules; the cascades need a second abstraction (a rule for one wall with general
+counts, and an induction over the number of walls).

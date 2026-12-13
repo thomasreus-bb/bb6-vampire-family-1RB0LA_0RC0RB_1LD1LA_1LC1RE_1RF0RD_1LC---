@@ -33,9 +33,11 @@ def simp(c): return c.c if isinstance(c, Lin) and c.isconst() else c
 def ev(c, env): return c if isinstance(c, int) else c.ev(env)
 
 class Side:
-    __slots__ = ('b', 'end')
-    def __init__(self, blocks, end): self.b = list(blocks); self.end = end
-    def copy(self): return Side(self.b, self.end)
+    __slots__ = ('b', 'end', 'minlen')
+    def __init__(self, blocks, end): self.b = list(blocks); self.end = end; self.minlen = len(self.b)
+    def copy(self):
+        s = Side(self.b, self.end); s.minlen = self.minlen; return s
+    def touch(self): self.minlen = min(self.minlen, len(self.b))
 
 def norm_word(w, n):
     if len(set(w)) == 1 and len(w) > 1: return w[0], simp(L_(n).scale(len(w)))
@@ -66,7 +68,7 @@ def pop_cell(side):
     w, n = side.b[0]
     c = w[0]
     m = dec(n)
-    side.b.pop(0)
+    side.b.pop(0); side.touch()
     if not (isinstance(m, int) and m == 0): side.b.insert(0, (w, m))
     if len(w) > 1: side.b.insert(0, (w[1:], 1))
     return c
@@ -122,7 +124,7 @@ def try_cross(cfg):
             half = Lin(nl.c // 2, {u: x // 2 for u, x in nl.a.items()})
             rest = nl.c % 2
             if half.isconst() and half.c == 0: continue
-            src.b.pop(0)
+            src.b.pop(0); src.touch()
             if rest: src.b.insert(0, (w, 1))
             written, t = r
             push_front(dst, written[::-1], simp(half))
@@ -130,9 +132,9 @@ def try_cross(cfg):
             return True
         written, t = r
         # remove from src
-        if kind == 0: src.b.pop(0)
+        if kind == 0: src.b.pop(0); src.touch()
         else:
-            src.b.pop(0); src.b.pop(0); src.b.insert(0, (tailc, 1))
+            src.b.pop(0); src.b.pop(0); src.touch(); src.b.insert(0, (tailc, 1))
         # the written copies go to the opposite side; one copy written left-to-right in outward order,
         # pushed cell by cell -> reversed on the opposite side
         push_front(dst, written[::-1], n)
