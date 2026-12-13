@@ -287,3 +287,10 @@ count 14y² + 24y, x = 3y + 1 and w' = w + 2y exactly, and the lengths of the f2
   y = x_old + 3 only in 8 of 90 cases; often x_old + 2 (16×) or x_old − 1 (9×), sometimes much less
   (x_old − 2886): below the turn a unit grows against the returned wall and eats part of it (the phase
   against a wall of 1s, two 1s per cycle). The new y therefore depends on the recursion below.
+- **Where the exceptions are:** all exceptions to the 16-cell rule and to the form (1, ·, 2 or 3) up to
+  3·10^10 steps come in two identical pairs, at steps 344,777 / 351,913 and 28,013,473 / 28,020,609, in the gap
+  starting at cell −449 / −443, with units in the old small structure near the right end (cells −359 … −68).
+  After the start of main phase 7 (step **29,227,657**, y = 3,886) the head never goes right of cell −449 again
+  (`reach_mainphases.txt`; observed to 3·10^41 steps, not proved), and from there to 3·10^10 there is no
+  exception at all; the main phases also follow y' = 3y + 4 exactly from there (3886 → 11662 → 34990 → 104974
+  → 314926). (The explorer's exception from main phase 17 to 18 lies far beyond, around 10^19 steps.)
