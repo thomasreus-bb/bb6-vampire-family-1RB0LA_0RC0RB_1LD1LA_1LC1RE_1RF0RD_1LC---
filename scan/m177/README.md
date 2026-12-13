@@ -235,3 +235,37 @@ forgets how many words there are cannot exclude this. Two early violations (the 
 is not yet the tail T) also show that the tail must be described with its history.
 Next step would be a description that couples the two sides (e.g. one word on the left per frozen level
 on the right), i.e. a counter-like (non-regular) invariant, which is beyond this kind of finite automaton.
+
+## Recursive view: phases f1 and f2 (13 Dec 2026)
+
+The run alternates between two phases (Thomas Reus' idea): f1, the growth of the main unit at the left end,
+and f2, everything else (turn, trips to the deeper levels, return), the recursive part.
+
+Forms at the phase boundaries (`0^∞` = blank to the left, the head reads the 0 left of the unit, R = rest):
+- start of f1: S(y, w, R) = `0^∞ A>0 10 00 (10)^y 110 0 1^w 0 R`, y ≥ 1;
+- end of f1 = start of f2: E(x, w, R) = `0^∞ A>0 (10)^x 00 110 0 1^w 0 R`.
+
+**Lemma f1.** For all y ≥ 1, w ≥ 0 and any R: S(y, w, R) → E(3y+1, w+2y, R) in exactly 14y² + 24y steps,
+without halting, R unchanged.
+Proof: the cycle rule `0^6 A>0 (10)^x 00 (10)^(z+1) 110 0 1^w 0 → A>0 (10)^(x+3) 00 (10)^z 110 0 1^(w+2) 0` in
+8x + 4z + 30 steps (Lean `phase_gap` in the explorer's repo; found and proved symbolically by `rulesim.py` as a
+chain rule) applies y times, the blank tape supplying the six cells each time; after j cycles the unit is
+(1+3j, y−j, w+2j); steps Σ_{j<y} (8(1+3j) + 4(y−j−1) + 30) = 14y² + 24y. The head stays inside the unit and
+the blank cells to its left, so R is unchanged; the cycle never uses the missing transition F0. ∎
+
+**Hypothesis H (f2).** From every configuration E(x, w, R) that occurs, the machine reaches some
+S(y', w', R') with y' ≥ 1 after finitely many steps, without halting.
+
+**Theorem.** If H holds, the machine never halts.
+Proof: the first 173 steps are checked directly and end in S(4, 2, R₀). Induction: S_k → E_k (lemma) →
+S_{k+1} (H); every segment is finite and halt-free, every f1 segment takes ≥ 14y² > 0 steps, so the segments
+cover every step number. ∎
+
+So everything rests on H, and only on termination of f2 in the form S without halting (the value of y' is not
+needed). Observed: y' = x + 3 = 3y + 4 (except 13 → 14 at the start, and main phase 17 → 18 according to the
+explorer), w ∈ {2, 3}, f2 takes 8–15 % of the preceding f1. f2 starts with E(3y+1, w+2y, R), then the turn
+(rule T): the block 1^(w+2y) becomes the gap in which the unit of the next level runs its own f1-like phase,
+now in a finite gap instead of the blank tape; the recursion is whether this ends on every level.
+
+`f1f2_check.c` / `f1f2_check_out.txt`: plain simulation to 3·10^9 steps; all 8 f1 phases confirm the step
+count 14y² + 24y, x = 3y + 1 and w' = w + 2y exactly, and the lengths of the f2 phases.

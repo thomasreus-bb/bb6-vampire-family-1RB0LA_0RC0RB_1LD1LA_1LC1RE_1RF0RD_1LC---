@@ -1,0 +1,25 @@
+S at step 173: y=4 w=2
+E at step 493: x=13 w=10 | f1 took 320 steps, formula 14y^2+24y=320, x=3y+1? yes, w=w0+2y? yes
+  f2 lasted 732 steps
+S at step 1225: y=14 w=2
+E at step 4305: x=43 w=30 | f1 took 3080 steps, formula 14y^2+24y=3080, x=3y+1? yes, w=w0+2y? yes
+  f2 lasted 1320 steps
+S at step 5625: y=46 w=2
+E at step 36353: x=139 w=94 | f1 took 30728 steps, formula 14y^2+24y=30728, x=3y+1? yes, w=w0+2y? yes
+  f2 lasted 6364 steps
+S at step 42717: y=142 w=2
+E at step 328421: x=427 w=286 | f1 took 285704 steps, formula 14y^2+24y=285704, x=3y+1? yes, w=w0+2y? yes
+  f2 lasted 43752 steps
+S at step 372173: y=430 w=3
+E at step 2971093: x=1291 w=863 | f1 took 2598920 steps, formula 14y^2+24y=2598920, x=3y+1? yes, w=w0+2y? yes
+  f2 lasted 283364 steps
+S at step 3254457: y=1294 w=2
+E at step 26727617: x=3883 w=2590 | f1 took 23473160 steps, formula 14y^2+24y=23473160, x=3y+1? yes, w=w0+2y? yes
+  f2 lasted 2500040 steps
+S at step 29227657: y=3886 w=3
+E at step 240734865: x=11659 w=7775 | f1 took 211507208 steps, formula 14y^2+24y=211507208, x=3y+1? yes, w=w0+2y? yes
+  f2 lasted 21177820 steps
+S at step 261912685: y=11662 w=2
+E at step 2166223989: x=34987 w=23326 | f1 took 1904311304 steps, formula 14y^2+24y=1904311304, x=3y+1? yes, w=w0+2y? yes
+  f2 lasted 179227764 steps
+S at step 2345451753: y=34990 w=3
