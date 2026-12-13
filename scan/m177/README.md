@@ -330,3 +330,10 @@ rules, every one with general counts and a linear step count**, no fixed numbers
 transitions between phases from step 29,227,657 up to 3*10^10. Still missing for a proof: that every
 configuration that can occur is covered by one of these rules (closure / invariant), and that this list stays
 complete for larger counts and deeper cascades (rules with 2 or 3 walls appear; deeper ones may exist later).
+
+Extension to 4*10^11: `phasetree 400000000000` (`phases_4e11.txt`, about 28 min) covers the complete f2 phase of
+main phase y = 104,974 and the start of main phase y = 314,926 = 3*104,974+4 at step 190,501,526,173. Its 810 new
+transitions (`pairs`: phase end -> next phase start, from step 175,492,866,401 on) were all proved with
+`blocksym.py`, split at the wall checkpoints (2,923 pieces, `kpairs_3e10_4e11.txt`) and proved again piece by piece.
+Together: **15,174 pieces proved, still exactly the same 43 local rules** (`kseg_rules_out.txt`); no new rule and no
+deeper cascade (at most 20 pieces per transition, as before).
