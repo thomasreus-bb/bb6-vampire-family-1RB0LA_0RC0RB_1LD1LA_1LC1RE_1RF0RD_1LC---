@@ -260,6 +260,65 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 129 | `1RB---_0LC0RB_1RA1LD`<br>`1LE1LF_1LB0LF_0RC0LA` | #450: start A, structure, **nonhalting: open PR [#154](https://github.com/ccz181078/busycoq/pull/154)**<br>#555: start D, mirrored, structure, **nonhalting: open PR [#152](https://github.com/ccz181078/busycoq/pull/152)** | Shift-overflow counter |
 | 130 | `1RB0RC_1LC0RE_0LD0LB`<br>`1RA1LE_1LB1RF_---0RD` | #506: start A, lottery<br>#547: start D, lottery | Shift-overflow counter |
 
+## F05-Gruppe (family F05, 14 Dec 2026)
+
+**Family F05** (name from fractal-geometry-explorer, busy-beaver-explorer): 40 holdouts that share one five-state
+core and differ only in D1, F0 and the start state (state names of no. 186). All 40 are candidates here and are
+marked red ("for later analysis"). The core is a **nested block counter in base 5**: in the frame of no. [184](#184)
+the tape is a list of blocks `(10)^b` separated by single 1s; a clean visit to [b1, ..., bk] makes five visits to the
+rest and gives (b1−5, b2−18, b3−90, ..., bk + 12·5^(k−2)) (proved in Lean for every depth). A halt is only possible
+through state F; all F-events seen read 0 (Lean `fevent_reads_zero` for the one kind of entry seen); exact
+block-list runs show no halt to 10^200 steps. **Open:** an invariant on the reachable block lists (conserved residues
+and drifts per depth are the natural candidate). Siblings with other F0 values that are not holdouts are proved in
+busycoq (`Indv7.v`, decider `hlin`). Full analysis: chapter [186](#186), folder [`m186/`](m186/).
+
+| No. | TM | position in the 515 list | bbchallenge id |
+|---|---|---|---|
+| [119](#119) | `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RC---` | 29 | 9129 |
+| [121](#121) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1RA---` | 43 | 12989 |
+| [123](#123) | `1RB---_0LC0LB_1RF0LD_1RE0RB_1LB0RC_0RD1RA` | 66 | 21561 |
+| [126](#126) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LC---` | 82 | 25702 |
+| [127](#127) | `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1LD---` | 85 | 25839 |
+| [128](#128) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RB---` | 89 | 26817 |
+| [131](#131) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RC---` | 46 | 13768 |
+| [133](#133) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RD---` | 57 | 18495 |
+| [135](#135) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LC---` | 60 | 19849 |
+| [139](#139) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0RA---` | 145 | 45197 |
+| [143](#143) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LA---` | 182 | 58579 |
+| [145](#145) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LA---` | 185 | 59221 |
+| [146](#146) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RE---` | 188 | 59893 |
+| [147](#147) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LC---` | 197 | 65180 |
+| [149](#149) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1LB---` | 209 | 67596 |
+| [150](#150) | `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LD---` | 210 | 67635 |
+| [151](#151) | `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RE---` | 221 | 69987 |
+| [153](#153) | `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0RE---` | 233 | 72107 |
+| [155](#155) | `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RB---` | 252 | 79009 |
+| [159](#159) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0LE---` | 281 | 93836 |
+| [160](#160) | `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0RA---` | 282 | 94115 |
+| [161](#161) | `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RB---` | 283 | 95020 |
+| [162](#162) | `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LE---` | 286 | 95740 |
+| [163](#163) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_1RE---` | 287 | 95904 |
+| [165](#165) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RC---` | 292 | 97237 |
+| [166](#166) | `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_1RA---` | 293 | 97302 |
+| [167](#167) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_0LB---` | 305 | 99697 |
+| [169](#169) | `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_1LB---` | 343 | 114051 |
+| [170](#170) | `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0LA---` | 345 | 114464 |
+| [171](#171) | `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1RE---` | 347 | 115768 |
+| [173](#173) | `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LD---` | 397 | 132708 |
+| [174](#174) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0RE---` | 401 | 134083 |
+| [175](#175) | `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_0RE---` | 407 | 136458 |
+| [178](#178) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_1LB---` | 461 | 156951 |
+| [180](#180) | `1RB0LC_0RC0RB_1LD0RE_0LE1LF_1LA0LB_0LB---` | 470 | 159639 |
+| [181](#181) | `1RB0LC_0RC1RF_1RD0RE_1LE0RA_0LA0LE_1LD---` | 482 | 164766 |
+| [183](#183) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA1RF_0LD---` | 491 | 168729 |
+| [184](#184) | `1RB0LC_0RC0RB_1LD0RE_0LE0LF_1LA0LB_0RA---` | 495 | 170624 |
+| [185](#185) | `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0RA0RF_1RD---` | 496 | 172498 |
+| [186](#186) | `1RB0LC_0RC0RF_1RD0RE_1LE0RA_0LA0LE_0LD---` | 498 | 173562 |
+
+**Next to the group:** [176](#176) `1RB0RC_1LC0RD_0LD0LC_1RE0LA_0LE1RF_0RA---` (position 429, id 144992): not a member (one table entry
+differs from the core) but the same mechanism, a base-5 counter of drifting walls; F is entered in every sweep.
+Two mergers close together can halt on random wall tapes; open, the same drift question as the family.
+
 ## Families of similar machines (22 Nov 2026)
 
 Machines among the candidates whose tables differ in only one or two transitions (after renaming the states, mirroring allowed, any start state), or whose analyses show the same kind of rules. Machines with exactly the same table (same machine, other start) are in the previous section. Search: `groups607/families_cand.py` (all pairs of candidates).
