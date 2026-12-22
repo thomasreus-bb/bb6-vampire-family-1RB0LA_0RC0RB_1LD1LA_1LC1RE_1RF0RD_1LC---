@@ -697,7 +697,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t185"></a>[185](#185) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#582 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t186"></a>[186](#186) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#586 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t187"></a>[187](#187) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LE_0RC---`<br>`1RD0LA_1RE0RB`<br>`0LA0LF_0LD1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#590 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
-| <a id="t188"></a>[188](#188) | – | `1RB1RF_1LC1LF`<br>`---1LD_1LE0RA`<br>`1RE1LB_1RD0LD` | – | for later analysis; added because its diagram is recursive like no. [177](#177) (22 Dec 2026) | – | **#101 Looks like a lottery**: Short lists of counters, with the main rules known. Reduction to a two-stack map proved in Lean (DeepMind); HALT needs an exact coincidence, not seen up to 1e307 cells. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t188"></a>[188](#188) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1RF_1LC1LF`<br>`---1LD_1LE0RA`<br>`1RE1LB_1RD0LD` | – | for later analysis; added because its diagram is recursive like no. [177](#177) (22 Dec 2026) | – | **#101 Looks like a lottery**: Short lists of counters, with the main rules known. Reduction to a two-stack map proved in Lean (DeepMind); HALT needs an exact coincidence, not seen up to 1e307 cells. |
 
 <a id="1"></a>
 ## 🟩 [1](#t1). `1RB0RF_1LC---_1RD0LC_0RE0RD_1LF1LC_1LE1RA` (class A)
@@ -5453,7 +5453,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="188"></a>
-## [188](#t188). `1RB1RF_1LC1LF_---1LD_1LE0RA_1RE1LB_1RD0LD` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [188](#t188). `1RB1RF_1LC1LF_---1LD_1LE0RA_1RE1LB_1RD0LD` (for later analysis)
 
 <details><summary>show / hide</summary>
 
