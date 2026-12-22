@@ -1,0 +1,4 @@
+haltn.py, n = 1 .. 6000, one visit of the left end each (run stopped after three of the eight cases)
+E0 1^n 0                    HALT for n = 3, 28, 117, 477, 1994, 4674
+L1 1^n 0                    HALT for n = 62, 165
+E0 1^n 2 1^34 5 1^42 0      HALT for n = 64, 192, 989, 4309

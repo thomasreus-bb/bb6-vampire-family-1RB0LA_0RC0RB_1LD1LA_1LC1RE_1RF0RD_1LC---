@@ -697,6 +697,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t185"></a>[185](#185) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#582 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t186"></a>[186](#186) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#586 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t187"></a>[187](#187) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LE_0RC---`<br>`1RD0LA_1RE0RB`<br>`0LA0LF_0LD1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#590 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| <a id="t188"></a>[188](#188) | – | `1RB1RF_1LC1LF`<br>`---1LD_1LE0RA`<br>`1RE1LB_1RD0LD` | – | for later analysis; added because its diagram is recursive like no. [177](#177) (22 Dec 2026) | – | **#101 Looks like a lottery**: Short lists of counters, with the main rules known. Reduction to a two-stack map proved in Lean (DeepMind); HALT needs an exact coincidence, not seen up to 1e307 cells. |
 
 <a id="1"></a>
 ## 🟩 [1](#t1). `1RB0RF_1LC---_1RD0LC_0RE0RD_1LF1LC_1LE1RA` (class A)
@@ -5448,5 +5449,29 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - diagram: 193,464 steps, tape width 1002 cells
 
 <img src="diagrams/1RB1LE_0RC---_1RD0LA_1RE0RB_0LA0LF_0LD1LF.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="188"></a>
+## [188](#t188). `1RB1RF_1LC1LF_---1LD_1LE0RA_1RE1LB_1RD0LD` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- **Analysis (22 Dec 2026), scripts and summary in [`m188/`](m188/).**
+  - *External work:* [google-deepmind/cryptids](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/OdometerReduction/M_1RB1RF_1LC1LF_HHH1LD_1LE0RA_1RE1LB_1RD0LD.lean): reduction to a map on two stacks of numbers (number s = block `1^(s+1) 0`), proved in Lean. The only halting case is `EL(4k, [], d, R)`: the left stack is a single number divisible by 4. In busycoq (`Eqv_v3.v`, TM213) it is equivalent to `1RB1RF_1LC1LF_---1LD_1LE0RA_1LF1LB_1RD0LD`. DeepMind's frontier file puts id 41716 into the same class.
+  - *Shape:* almost all numbers are 1 (tape `(110)^n`); long runs are separated by single numbers, mostly 2 and 5. The right part is frozen for long times, as in no. [177](#177).
+  - *Accelerated run:* no halt up to a tape length of 1.7·10^307 cells; the left stack was used up 1,418 times.
+  - *HALT condition (statistics on 37,970 random visits, not a proof):* a halt needs an exact coincidence. When the left run `1^n 0` has come down to n = 1 or 2, the right run that is being consumed must end at the same moment. Then about half of the visits halt (388 of 797); without the coincidence none did (0 of 36,919). In the real run it did not occur at 435 critical moments.
+  - *Verdict (heuristic):* probviously non-halting; the hazard per visit is about 1/n or less and n grows geometrically.
+  - *Compared with no. 177:* the proof there needs only inequalities, because every remainder is harmless. Here the remainder 0 is dangerous, so that proof does not carry over directly.
+- Holdout list of 515: position 86, bbchallenge id 25899; Holdout Guide #101 ("Looks like a lottery", class "Quadratic Mess").
+- Same transition table: no other machine of the list of 515.
+- diagram: 458,381 steps, tape width 1001 cells
+
+<img src="diagrams/1RB1RF_1LC1LF_---1LD_1LE0RA_1RE1LB_1RD0LD.png" alt="space-time diagram" height="350">
+
+- longer run and zoom into the pause between two large bells:
+
+<img src="m188/overview188.png" alt="overview and zoom" height="350">
 
 </details>

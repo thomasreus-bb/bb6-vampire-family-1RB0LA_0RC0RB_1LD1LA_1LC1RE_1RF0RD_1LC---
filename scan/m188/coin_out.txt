@@ -1,0 +1,22 @@
+{'ok': 37582, 'HALT': 388}
+left 0 1 0 | right digit X behind 0 1^b: 0 | {'HALT': 177, 'ok': 189}
+left 0 1^2 0 | right digit X behind 0 1^b: 0 | {'HALT': 174, 'ok': 176}
+left 0 1^2 0 | right digit X behind 0 1^b: right end | {'ok': 19, 'HALT': 20}
+left 0 1 0 | right digit X behind 0 1^b: right end | {'HALT': 17, 'ok': 24}
+left 0 1^2 0 | right digit X behind 0 1^b: 5 | {'ok': 8565}
+left 0 1 0 | right digit X behind 0 1^b: 2 | {'ok': 8700}
+left 0 1 0 | right digit X behind 0 1^b: 5 | {'ok': 8179}
+left 0 1^2 0 | right digit X behind 0 1^b: 2 | {'ok': 8724}
+left 0 1^2 0 | right digit X behind 0 1^b: 6 | {'ok': 331}
+left 0 1 0 | right digit X behind 0 1^b: 4 | {'ok': 26}
+left none | right digit X behind 0 1^b: None | {'ok': 1254}
+left 0 1^2 0 | right digit X behind 0 1^b: 3 | {'ok': 347}
+left 0 1 0 | right digit X behind 0 1^b: 3 | {'ok': 345}
+left 0 1 0 | right digit X behind 0 1^b: 6 | {'ok': 314}
+left 0 1^2 0 | right digit X behind 0 1^b: 4 | {'ok': 40}
+left 0 1^2 0 | right digit X behind 0 1^b: 9 | {'ok': 178}
+left 0 1 0 | right digit X behind 0 1^b: 9 | {'ok': 163}
+left 0 1 0 | right digit X behind 0 1^b: 7 | {'ok': 3}
+left 0 1^2 0 | right digit X behind 0 1^b: 7 | {'ok': 3}
+left 0 1^2 0 | right digit X behind 0 1^b: 10 | {'ok': 1}
+left 0 1 0 | right digit X behind 0 1^b: 10 | {'ok': 1}
