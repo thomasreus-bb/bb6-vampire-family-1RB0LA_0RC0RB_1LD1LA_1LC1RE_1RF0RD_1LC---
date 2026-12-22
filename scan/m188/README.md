@@ -10,7 +10,7 @@ the outer edge stops and a series of smaller bells runs inside before the next l
   A number s stands for the block `1^(s+1) 0`. States: `EL(a, L, d, R)` and `E0(L, R)`; start `EL(1, [], 1, [])` after 5 steps.
   **The only halting case is `EL(4k, [], d, R)`**, i.e. the left stack is a single number divisible by 4. Whether it is reached is open.
   Their frontier file puts id 41716 (`1RB0LD_1RC1RE_1LA0RA_1LE1LC_1RF1RC_---1RA`) into the same class.
-* **busycoq** `Eqv_v3.v`, module TM213: equivalent to no. 189, `1RB1RF_1LC1LF_---1LD_1LE0RA_1LF1LB_1RD0LD` (own check on the first 400,000 steps: `cmp189.py`).
+* **busycoq** `Eqv_v3.v`, module TM213: equivalent to `1RB1RF_1LC1LF_---1LD_1LE0RA_1LF1LB_1RD0LD`.
 * **Holdout Guide (3 Nov 2026)** #101: "Looks like a lottery", class "Quadratic Mess": "Slightly changed tapes do halt, so a proof has
   to use what the real run keeps." No halt to 1.4e79 steps.
 
