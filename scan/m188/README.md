@@ -30,8 +30,8 @@ So forms and transitions (steps 1 and 2 of the plan for no. 177) are already pro
 5. **HALT condition** (`coin.py`, statistics on 37,970 random visits, not a proof). Before an arrival the left word is `1^n 0`; n falls by 2
    per round. Look at the critical moment when it has come down to `EL(0, [1, 0], ..)` or `EL(0, [1, 1, 0], ..)`, and at the
    number X on the right behind `0 1^b`:
-   * X != 0 (X = 2 or 5 mostly): **no halt in 36,919 visits**;
-   * X = 0 (the right run that is being consumed ends at exactly this moment), or the right end is reached there: **HALT in 388 of 797 visits, about 1/2**.
+   * X != 0 (X = 2 or 5 mostly): **no halt in 35,920 visits**;
+   * X = 0 (the right run that is being consumed ends at exactly this moment), or the right end is reached there: **HALT in 388 of 796 visits, about 1/2**.
      The left word is then a new long word `1^k` or `1^k 2 0`; a second descent follows, and it ends in HALT for even k.
    All 388 halts were of this kind. (1,254 visits had no such moment; none of them halted.)
 6. **Real run:** 435 critical moments (`realcoin.py`, tape up to 1e98 cells): X = 5 (226), 2 (208), 4 (1), **never 0**.
