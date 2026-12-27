@@ -1,0 +1,10 @@
+TRIPLE bell 0 defect 2 of 4 gaps 36 37 to the right end 6 left 52 words 111111111111 111111111111 1111001111
+TRIPLE bell 24 defect 2 of 4 gaps 1 29 to the right end 3 left 309 words 1111 111111111111 111100
+TRIPLE bell 24 defect 2 of 4 gaps 1 28 to the right end 3 left 307 words 1111 111100 11111111
+TRIPLE bell 26 defect 1 of 4 gaps 40 9 to the right end 289 left 233 words 111100111100 111111111111 1111001111
+TRIPLE bell 26 defect 1 of 4 gaps 40 8 to the right end 289 left 234 words 11110000111100 111100111100 111111111111
+TRIPLE bell 32 defect 2 of 6 gaps 38 14 to the right end 475 left 231 words 111111111111 11111111 111100111100
+TRIPLE bell 32 defect 2 of 6 gaps 1 1 to the right end 471 left 94 words 1111 11110000111100 111111111111
+TRIPLE bell 44 defect 3 of 6 gaps 24 39 to the right end 272 left 221 words 1111 111100 111111111111
+TRIPLE bell 46 defect 4 of 7 gaps 40 4 to the right end 259 left 2067 words 111111111111 111100 11110000111100
+TRIPLE bell 46 defect 4 of 7 gaps 24 1 to the right end 257 left 2014 words 111100111100 1111 1111001111

@@ -3926,7 +3926,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="118"></a>
-## [118](#t118). `1RB0LD_1RC0RF_1LA1RF_0LA0RE_1LD---_0RA0RD` (for later analysis)
+## [118](#t118). `1RB0LD_1RC0RF_1LA1RF_0LA0RE_1LD---_0RA0RD`
 
 <details><summary>show / hide</summary>
 
@@ -3936,6 +3936,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
   - [no. 129](#129): same table, other start: this machine is no. 129 mirrored, started in state B.
   - [no. 140](#140): same table, other start: this machine is no. 140 mirrored, started in state C.
   - [no. 144](#144): same table, other start: this machine is no. 144, started in state C.
+- **Analysis (27 Dec 2026), details in [`m140/README.md`](m140/README.md).** Status: open, very probably non-halting.
+  - Nos. 118, 129, 140 (and [144](#144)) are one table with different start states: a base-3 counter with many digits whose sizes shrink. When a digit is empty, its neighbours merge; new and much larger digits are born all the time.
+  - External work: [busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer), `holdouts/` folder of this TM: exact counter model, **no halt in the first 10^2500 steps, proved in Lean (compiled code, 27 Dec 2026)**. DeepMind cryptids: reduction proved, halting open.
+  - A halt needs several neighbouring digits (about four in own tests) that are nearly empty at the same time. In the collapses computed ahead the smallest neighbour is 105,040, the critical size is below 10.
+  - **Halting chance** below about 1e-9 for all time (heuristic, falling). **A simulator running for weeks makes no sense**, unlike for the vampires, where the chance per Bell is constant ([comparison](m148/README.md#comparison-with-the-vampires)).
 - diagram: 172,282 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LD_1RC0RF_1LA1RF_0LA0RE_1LD---_0RA0RD.png" alt="space-time diagram" height="350">
@@ -4347,7 +4352,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="129"></a>
-## [129](#t129). `1RB1LD_1LC0RE_1LA0LD_0LB0LE_0RB0LF_1RE---` (for later analysis)
+## [129](#t129). `1RB1LD_1LC0RE_1LA0LD_0LB0LE_0RB0LF_1RE---`
 
 <details><summary>show / hide</summary>
 
@@ -4357,6 +4362,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
   - [no. 118](#118): same table, other start: this machine is no. 118 mirrored, started in state C.
   - [no. 140](#140): same table, other start: this machine is no. 140, started in state E.
   - [no. 144](#144): same table, other start: this machine is no. 144 mirrored, started in state B.
+- **Analysis (27 Dec 2026), details in [`m140/README.md`](m140/README.md).** Status: open, very probably non-halting.
+  - Nos. 118, 129, 140 (and [144](#144)) are one table with different start states: a base-3 counter with many digits whose sizes shrink. When a digit is empty, its neighbours merge; new and much larger digits are born all the time.
+  - External work: [busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer), `holdouts/` folder of this TM: exact counter model, **no halt in the first 10^2500 steps, proved in Lean (compiled code, 27 Dec 2026)**. DeepMind cryptids: reduction proved, halting open.
+  - A halt needs several neighbouring digits (about four in own tests) that are nearly empty at the same time. In the collapses computed ahead the smallest neighbour is 2,620,972, the critical size is below 10.
+  - **Halting chance** below about 1e-9 for all time (heuristic, falling). **A simulator running for weeks makes no sense**, unlike for the vampires, where the chance per Bell is constant ([comparison](m148/README.md#comparison-with-the-vampires)).
 - diagram: 186,759 steps, tape width 1002 cells
 
 <img src="diagrams/1RB1LD_1LC0RE_1LA0LD_0LB0LE_0RB0LF_1RE---.png" alt="space-time diagram" height="350">
@@ -4543,7 +4553,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="140"></a>
-## [140](#t140). `1RB---_0RC0LA_1LD0RB_1LE0LF_1RC1LF_0LC0LB` (for later analysis)
+## [140](#t140). `1RB---_0RC0LA_1LD0RB_1LE0LF_1RC1LF_0LC0LB`
 
 <details><summary>show / hide</summary>
 
@@ -4552,6 +4562,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 118](#118): same table, other start: no. 118 is this machine mirrored, started in state C.
   - [no. 129](#129): same table, other start: no. 129 is this machine, started in state E.
+- **Analysis (27 Dec 2026), details in [`m140/README.md`](m140/README.md).** Status: open, very probably non-halting.
+  - Nos. 118, 129, 140 (and [144](#144)) are one table with different start states: a base-3 counter with many digits whose sizes shrink. When a digit is empty, its neighbours merge; new and much larger digits are born all the time.
+  - External work: [busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer), `holdouts/` folder of this TM: exact counter model, **no halt in the first 10^2500 steps, proved in Lean (compiled code, 27 Dec 2026)**. DeepMind cryptids: reduction proved, halting open.
+  - A halt needs several neighbouring digits (about four in own tests) that are nearly empty at the same time. In the collapses computed ahead the smallest neighbour is 31,140,816, the critical size is below 10.
+  - **Halting chance** below about 1e-9 for all time (heuristic, falling). **A simulator running for weeks makes no sense**, unlike for the vampires, where the chance per Bell is constant ([comparison](m148/README.md#comparison-with-the-vampires)).
 - diagram: 162,970 steps, tape width 1002 cells
 
 <img src="diagrams/1RB---_0RC0LA_1LD0RB_1LE0LF_1RC1LF_0LC0LB.png" alt="space-time diagram" height="350">
@@ -4689,7 +4704,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="148"></a>
-## [148](#t148). `1RB0LB_1RC1LD_1LD0RD_1LE0RC_1LF---_0LA1RF` (for later analysis)
+## [148](#t148). `1RB0LB_1RC1LD_1LD0RD_1LE0RC_1LF---_0LA1RF`
 
 <details><summary>show / hide</summary>
 
@@ -4697,6 +4712,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 5 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 116](#116): same table, other start: no. 116 is this machine mirrored, started in state C.
+- **Analysis (27 Dec 2026), details in [`m148/README.md`](m148/README.md).** Status: open, probably non-halting.
+  - Same table as no. [116](#116), other start. Own run with the simulator of no. 116: **Bell 2295, 9.87e196 steps, tape width 3.44e98, no HALT**.
+  - A halt needs three defects close together. In this run that last happened at Bell 46 (checked up to Bell 950). Artificial start tapes with small distances do halt (1 to 2 %, confirmed on the plain machine); the chance falls roughly like (distance)^-0.75.
+  - The distances at the right end shrink at constant rates per Bell, so the next collisions can be computed: the smallest neighbouring distance is then about 25,500 blocks; about 6 or less would be needed.
+  - **Halting chance** for all later time of the order of 1e-5 or less (rough heuristic, falling). **A simulator running for weeks makes no sense** ([comparison with the vampires](m148/README.md#comparison-with-the-vampires)).
 - diagram: 1,201,652 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LB_1RC1LD_1LD0RD_1LE0RC_1LF---_0LA1RF.png" alt="space-time diagram" height="350">
