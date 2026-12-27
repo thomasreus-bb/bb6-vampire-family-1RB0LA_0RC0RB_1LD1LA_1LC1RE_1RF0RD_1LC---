@@ -626,7 +626,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <a id="t114"></a>[114](#114) | – | `1RB1RF_1LC1LB`<br>`1RD1LD_1RE0RA`<br>`---0LB_0LF0RC` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026) | – | **#1 Reported by others**: Others have worked on it or discussed it. |
 | 🟩 <a id="t115"></a>[115](#115) | 🟩<br>– | 🟩<br>`1RB1LE_0RC1RC`<br>`0RD0RB_1RE0RF`<br>`1LA0LE_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 1 similar machine (see chapter) | – | **Nonhalting proof in Rocq: merged in busycoq 18 Dec 2026 ([PR #158](https://github.com/ccz181078/busycoq/pull/158), ddwalias, shared proof for nos. 115 and 177: [`verify/FT7Pair.v`](https://github.com/ccz181078/busycoq/blob/BB6/verify/FT7Pair.v))**; **#7 Some structure seen**: Recursive copy structure. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t116"></a>[116](#116) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LB_1RC0LA`<br>`1RD---_0RE1LD`<br>`1LF0RF_1LA1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 1 similar machine (see chapter) | – | **#13 Little known**: Skelet 1-like Class 1 |
-| <a id="t117"></a>[117](#117) | – | `1RB0LE_1RC1RF`<br>`1RD0RA_1LE0RC`<br>`1LC0LD_0RD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 14 similar machines (see chapter) | – | **#17 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t117"></a>[117](#117) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LE_1RC1RF`<br>`1RD0RA_1LE0RC`<br>`1LC0LD_0RD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 14 similar machines (see chapter) | – | **#17 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t118"></a>[118](#118) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LD_1RC0RF`<br>`1LA1RF_0LA0RE`<br>`1LD---_0RA0RD` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#21 Little known**: Skelet 1-like Class 1 |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t119"></a>[119](#119) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RC---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 41 similar machines (see chapter) | – | **#32 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | 🟩 <a id="t120"></a>[120](#120) | 🟩<br>– | 🟩<br>`1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RB` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **Nonhalting proof in Rocq: merged in busycoq 12 Dec 2026 (adapted from [PR #150](https://github.com/ccz181078/busycoq/pull/150) of 10 Dec, shared proof [`verify/Sk1Class1_M5_Binary.v`](https://github.com/ccz181078/busycoq/blob/BB6/verify/Sk1Class1_M5_Binary.v))**; **#47 Little known**: Skelet 1-like Class 1 |
@@ -639,18 +639,18 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t127"></a>[127](#127) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#100 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t128"></a>[128](#128) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RB---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 39 similar machines (see chapter) | – | **#105 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t129"></a>[129](#129) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LD_1LC0RE`<br>`1LA0LD_0LB0LE`<br>`0RB0LF_1RE---` | – | for later analysis; selected from the overview of holdouts without counters (30 Nov 2026); 3 similar machines (see chapter) | – | **#106 Little known**: Skelet 1-like Class 1 |
-| <a id="t130"></a>[130](#130) | – | `1RB0LE_1RC0LB`<br>`1RD1RF_1RE0RB`<br>`1LA0RD_0RE---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#11 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t130"></a>[130](#130) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LE_1RC0LB`<br>`1RD1RF_1RE0RB`<br>`1LA0RD_0RE---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#11 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t131"></a>[131](#131) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RC---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#52 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t132"></a>[132](#132) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RD1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#54 Some structure seen**: Two arrays of balanced-ternary codes. Automaton-style proofs have failed on it so far. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t132"></a>[132](#132) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RD1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#54 Some structure seen**: Two arrays of balanced-ternary codes. Automaton-style proofs have failed on it so far. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t133"></a>[133](#133) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RD---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#68 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | 🟩 <a id="t134"></a>[134](#134) | 🟩<br>– | 🟩<br>`1RB1LD_1RC1RE`<br>`1LA0RA_1RC0LB`<br>`0LA1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **Nonhalting proof in Rocq: merged in busycoq 12 Dec 2026 (adapted from [PR #146](https://github.com/ccz181078/busycoq/pull/146) of 9 Dec, shared proof [`verify/Sk1Class1_M5_Binary.v`](https://github.com/ccz181078/busycoq/blob/BB6/verify/Sk1Class1_M5_Binary.v))**; **#69 Little known**: Skelet 1-like Class 1 |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t135"></a>[135](#135) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LC---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#71 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t136"></a>[136](#136) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RB1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#145 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t136"></a>[136](#136) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1RB1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#145 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | 🟩 <a id="t137"></a>[137](#137) | 🟩<br>– | 🟩<br>`1RB1RE_1LC0RC`<br>`1RA1LD_1RB0LA`<br>`0LC1RF_---1RD` | – | for later analysis; added as a machine similar to no. [120](#120), [125](#125) (30 Nov 2026) | – | **Nonhalting proof in Rocq: merged in busycoq 12 Dec 2026 (adapted from [PR #148](https://github.com/ccz181078/busycoq/pull/148) of 9 Dec, shared proof [`verify/Sk1Class1_M5_Binary.v`](https://github.com/ccz181078/busycoq/blob/BB6/verify/Sk1Class1_M5_Binary.v))**; **#166 Little known**: Skelet 1-like Class 1 |
-| <a id="t138"></a>[138](#138) | – | `1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1LC1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#168 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t138"></a>[138](#138) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_1RC0RA`<br>`1LA0LD_1LE0RB`<br>`1LC1LF_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#168 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t139"></a>[139](#139) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#170 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t140"></a>[140](#140) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB---_0RC0LA`<br>`1LD0RB_1LE0LF`<br>`1RC1LF_0LC0LB` | – | for later analysis; added as a machine similar to no. [118](#118), [129](#129) (30 Nov 2026) | – | **#182 Little known**: Skelet 1-like Class 1 |
-| <a id="t141"></a>[141](#141) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1RD1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#200 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t141"></a>[141](#141) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1RD1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#200 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <a id="t142"></a>[142](#142) | – | `1RB0LD_0LB1RC`<br>`0RD---_1RE0RF`<br>`1LF0RA_0LA0LF` | – | for later analysis; added as a machine similar to no. [119](#119), [123](#123) (30 Nov 2026) | – | **#201 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t143"></a>[143](#143) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#213 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <a id="t144"></a>[144](#144) | – | `1RB0RF_1LC1RF`<br>`1RA0LD_0LC0RE`<br>`1LD---_0RC0RD` | – | for later analysis; added as a machine similar to no. [118](#118), [129](#129) (30 Nov 2026) | – | **#214 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
@@ -661,19 +661,19 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t149"></a>[149](#149) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1LB---` | – | for later analysis; added as a machine similar to no. [121](#121), [127](#127), [119](#119), [126](#126), [128](#128), [123](#123) (30 Nov 2026) | – | **#248 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t150"></a>[150](#150) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#249 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t151"></a>[151](#151) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#263 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t152"></a>[152](#152) | – | `1RB0LC_1LA1RF`<br>`1LD0LE_1RE0RA`<br>`1LC0RD_0RE---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#272 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t152"></a>[152](#152) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_1LA1RF`<br>`1LD0LE_1RE0RA`<br>`1LC0RD_0RE---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#272 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t153"></a>[153](#153) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#276 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
-| <a id="t154"></a>[154](#154) | – | `1RB1RF_1RC0RE`<br>`1LD0RB_1RE0LC`<br>`1RA0LE_0RC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#287 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t154"></a>[154](#154) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1RF_1RC0RE`<br>`1LD0RB_1RE0LC`<br>`1RA0LE_0RC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#287 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t155"></a>[155](#155) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#298 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t156"></a>[156](#156) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1LC1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#310 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t157"></a>[157](#157) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1RA1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#313 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
-| <a id="t158"></a>[158](#158) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1RA1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#332 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t156"></a>[156](#156) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1LC1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#310 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t157"></a>[157](#157) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1RA1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#313 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t158"></a>[158](#158) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1RA1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#332 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t159"></a>[159](#159) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0LE---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#333 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t160"></a>[160](#160) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RA---` | – | for later analysis; added as a machine similar to no. [126](#126), [119](#119), [121](#121), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#334 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t161"></a>[161](#161) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#335 Looks like a lottery**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t162"></a>[162](#162) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LE---` | – | for later analysis; added as a machine similar to no. [128](#128), [119](#119), [121](#121), [126](#126), [127](#127), [123](#123) (30 Nov 2026) | – | **#338 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t163"></a>[163](#163) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#340 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
-| <a id="t164"></a>[164](#164) | – | `1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1LB1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#342 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t164"></a>[164](#164) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0LD`<br>`1RA0LB_1LE0RA`<br>`1LB1LF_0LC---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#342 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t165"></a>[165](#165) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RC---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#346 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t166"></a>[166](#166) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#347 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t167"></a>[167](#167) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_0LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#359 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
@@ -681,17 +681,17 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t169"></a>[169](#169) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#403 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t170"></a>[170](#170) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LA---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#406 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t171"></a>[171](#171) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#408 Reported by others**: Others have worked on it or discussed it. |
-| <a id="t172"></a>[172](#172) | – | `1RB0LE_1LC0RA`<br>`1LD0RC_1LE1LF`<br>`1LA0LC_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#423 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t172"></a>[172](#172) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LE_1LC0RA`<br>`1LD0RC_1LE1LF`<br>`1LA0LC_0LA---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#423 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t173"></a>[173](#173) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#468 Looks like a lottery**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t174"></a>[174](#174) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#474 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t175"></a>[175](#175) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0RE---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#480 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t176"></a>[176](#176) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0LE1RF_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [123](#123) (30 Nov 2026) | – | **#505 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | 🟩 <a id="t177"></a>[177](#177) | 🟩<br>– | 🟩<br>`1RB0RA_1LC1RA`<br>`0LD1LD_0LE0LC`<br>`1LA0LF_---1LC` | – | for later analysis; added as a machine similar to no. [115](#115) (30 Nov 2026) | – | **Nonhalting proof in Rocq: merged in busycoq 18 Dec 2026 ([PR #158](https://github.com/ccz181078/busycoq/pull/158), ddwalias, shared proof for nos. 115 and 177: [`verify/FT7Pair.v`](https://github.com/ccz181078/busycoq/blob/BB6/verify/FT7Pair.v))**; **#535 Little known**: Chaotic Fractal Type 1 |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t178"></a>[178](#178) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_1LB---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [123](#123), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#541 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t179"></a>[179](#179) | – | `1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1LD1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#545 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t179"></a>[179](#179) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RD_1LC0RA`<br>`1LA0LB_1RE0LC`<br>`1LD1RF_0RB---` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#545 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t180"></a>[180](#180) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE1LF`<br>`1LA0LB_0LB---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#550 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t181"></a>[181](#181) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC1RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_1LD---` | – | for later analysis; added as a machine similar to no. [121](#121), [123](#123), [127](#127), [119](#119), [126](#126), [128](#128) (30 Nov 2026) | – | **#563 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
-| <a id="t182"></a>[182](#182) | – | `1RB1LC_1LA0RE`<br>`0LD---_1RE0LF`<br>`1RF0RD_1LD0LB` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#570 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t182"></a>[182](#182) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LC_1LA0RE`<br>`0LD---_1RE0LF`<br>`1RF0RD_1LD0LB` | – | for later analysis; added as a machine similar to no. [117](#117) (30 Nov 2026) | – | **#570 Some structure seen**: Two arrays of balanced-ternary codes that must avoid bad values. Relaxed versions of the rules do halt, so a proof has to use the exact rules. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t183"></a>[183](#183) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA1RF_0LD---` | – | for later analysis; added as a machine similar to no. [123](#123), [119](#119), [121](#121), [126](#126), [127](#127), [128](#128) (30 Nov 2026) | – | **#575 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t184"></a>[184](#184) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RB`<br>`1LD0RE_0LE0LF`<br>`1LA0LB_0RA---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#580 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t185"></a>[185](#185) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RC_1LC0RD`<br>`0LD0LC_1RE0LA`<br>`0RA0RF_1RD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#582 Looks like a lottery**: Like Skelet #1. busycoq's macro step carries over to it (checked two ways). The front of the tape stays a growing base-5 counter. |
@@ -3898,7 +3898,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="117"></a>
-## [117](#t117). `1RB0LE_1RC1RF_1RD0RA_1LE0RC_1LC0LD_0RD---`
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [117](#t117). `1RB0LE_1RC1RF_1RD0RA_1LE0RC_1LC0LD_0RD---`
 
 <details><summary>show / hide</summary>
 
@@ -4380,7 +4380,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="130"></a>
-## [130](#t130). `1RB0LE_1RC0LB_1RD1RF_1RE0RB_1LA0RD_0RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [130](#t130). `1RB0LE_1RC0LB_1RD1RF_1RE0RB_1LA0RD_0RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4388,6 +4388,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 3 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 2 transitions different (state names of this machine): A0 `1RB` here, `1LD` there, B1 `0LB` here, `0LA` there; apart from that, no. 117 is this machine, started in state B.
+- **Note (27 Dec 2026).** Same table as no. [154](#154), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 301,616 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LE_1RC0LB_1RD1RF_1RE0RB_1LA0RD_0RE---.png" alt="space-time diagram" height="350">
@@ -4416,7 +4417,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="132"></a>
-## [132](#t132). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RD1LF_0LA---`
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [132](#t132). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RD1LF_0LA---`
 
 <details><summary>show / hide</summary>
 
@@ -4496,7 +4497,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="136"></a>
-## [136](#t136). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RB1LF_0LA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [136](#t136). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RB1LF_0LA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4504,6 +4505,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 59 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RB` here, `1LC` there; apart from that, no. 117 is this machine mirrored, started in state D.
+- **Note (27 Dec 2026).** Same table as no. [156](#156), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 191,001 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RB1LF_0LA---.png" alt="space-time diagram" height="350">
@@ -4529,7 +4531,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="138"></a>
-## [138](#t138). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1LC1LF_0LA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [138](#t138). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1LC1LF_0LA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4537,6 +4539,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 6 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): same table, other start: no. 117 is this machine mirrored, started in state D.
+- **Note (27 Dec 2026).** Same table as no. [117](#117), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 180,960 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LC_1RC0RA_1LA0LD_1LE0RB_1LC1LF_0LA---.png" alt="space-time diagram" height="350">
@@ -4586,7 +4589,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="141"></a>
-## [141](#t141). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RD1LF_0LC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [141](#t141). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RD1LF_0LC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4594,6 +4597,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RD` here, `1LB` there; apart from that, no. 117 is this machine mirrored, started in state D.
+- **Note (27 Dec 2026).** Same table as no. [132](#132), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 233,226 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RD1LF_0LC---.png" alt="space-time diagram" height="350">
@@ -4799,7 +4803,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="152"></a>
-## [152](#t152). `1RB0LC_1LA1RF_1LD0LE_1RE0RA_1LC0RD_0RE---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [152](#t152). `1RB0LC_1LA1RF_1LD0LE_1RE0RA_1LC0RD_0RE---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4807,6 +4811,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): B0 `1LA` here, `1RD` there; apart from that, no. 117 is this machine, started in state A.
+- **Note (27 Dec 2026).** Same table as no. [132](#132), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 274,980 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LC_1LA1RF_1LD0LE_1RE0RA_1LC0RD_0RE---.png" alt="space-time diagram" height="350">
@@ -4834,7 +4839,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="154"></a>
-## [154](#t154). `1RB1RF_1RC0RE_1LD0RB_1RE0LC_1RA0LE_0RC---`
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [154](#t154). `1RB1RF_1RC0RE_1LD0RB_1RE0LC_1RA0LE_0RC---`
 
 <details><summary>show / hide</summary>
 
@@ -4876,7 +4881,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="156"></a>
-## [156](#t156). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LC1RF_0RB---`
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [156](#t156). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LC1RF_0RB---`
 
 <details><summary>show / hide</summary>
 
@@ -4897,7 +4902,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="157"></a>
-## [157](#t157). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RA1LF_0LC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [157](#t157). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RA1LF_0LC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4905,6 +4910,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 59 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RA` here, `1LB` there; apart from that, no. 117 is this machine mirrored, started in state D.
+- **Note (27 Dec 2026).** Same table as no. [156](#156), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 146,939 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0RC_1LC0LD_1RA0LB_1LE0RA_1RA1LF_0LC---.png" alt="space-time diagram" height="350">
@@ -4912,7 +4918,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="158"></a>
-## [158](#t158). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1RA1RF_0RB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [158](#t158). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1RA1RF_0RB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -4920,6 +4926,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 6 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): same table, other start: no. 117 is this machine, started in state D.
+- **Note (27 Dec 2026).** Same table as no. [117](#117), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 165,504 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0RD_1LC0RA_1LA0LB_1RE0LC_1RA1RF_0RB---.png" alt="space-time diagram" height="350">
@@ -5032,7 +5039,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="164"></a>
-## [164](#t164). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1LB1LF_0LC---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [164](#t164). `1RB0RC_1LC0LD_1RA0LB_1LE0RA_1LB1LF_0LC---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -5040,6 +5047,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 6 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): same table, other start: no. 117 is this machine mirrored, started in state D.
+- **Note (27 Dec 2026).** Same table as no. [117](#117), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 151,003 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0RC_1LC0LD_1RA0LB_1LE0RA_1LB1LF_0LC---.png" alt="space-time diagram" height="350">
@@ -5189,7 +5197,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="172"></a>
-## [172](#t172). `1RB0LE_1LC0RA_1LD0RC_1LE1LF_1LA0LC_0LA---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [172](#t172). `1RB0LE_1LC0RA_1LD0RC_1LE1LF_1LA0LC_0LA---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -5197,6 +5205,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 3 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 2 transitions different (state names of this machine): B0 `1LC` here, `1RE` there, C1 `0RC` here, `0RB` there; apart from that, no. 117 is this machine mirrored, started in state C.
+- **Note (27 Dec 2026).** Same table as no. [154](#154), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 266,262 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LE_1LC0RA_1LD0RC_1LE1LF_1LA0LC_0LA---.png" alt="space-time diagram" height="350">
@@ -5329,7 +5338,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="179"></a>
-## [179](#t179). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LD1RF_0RB---` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [179](#t179). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LD1RF_0RB---` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -5337,6 +5346,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1LD` here, `1RA` there; apart from that, no. 117 is this machine, started in state D.
+- **Note (27 Dec 2026).** Same table as no. [132](#132), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 224,526 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LD1RF_0RB---.png" alt="space-time diagram" height="350">
@@ -5385,7 +5395,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="182"></a>
-## [182](#t182). `1RB1LC_1LA0RE_0LD---_1RE0LF_1RF0RD_1LD0LB` (for later analysis)
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [182](#t182). `1RB1LC_1LA0RE_0LD---_1RE0LF_1RF0RD_1LD0LB` (for later analysis)
 
 <details><summary>show / hide</summary>
 
@@ -5393,6 +5403,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): A0 `1RB` here, `1LF` there; apart from that, no. 117 is this machine mirrored, started in state B.
+- **Note (27 Dec 2026).** Same table as no. [132](#132), other start state. That table was analysed there and in [`m117/README.md`](m117/README.md): open, very probably non-halting, a long simulation makes no sense. This machine was not analysed separately.
 - diagram: 284,958 steps, tape width 1002 cells
 
 <img src="diagrams/1RB1LC_1LA0RE_0LD---_1RE0LF_1RF0RD_1LD0LB.png" alt="space-time diagram" height="350">
