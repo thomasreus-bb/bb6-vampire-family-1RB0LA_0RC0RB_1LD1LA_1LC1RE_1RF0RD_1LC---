@@ -4144,7 +4144,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="124"></a>
-## [124](#t124). `1RB1RA_1RC0RE_0RD1LE_0LE---_1LF0LC_0RA1LC` (for later analysis)
+## [124](#t124). `1RB1RA_1RC0RE_0RD1LE_0LE---_1LF0LC_0RA1LC`
 
 <details><summary>show / hide</summary>
 
@@ -4152,6 +4152,17 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - diagram: 621,500 steps, tape width 1002 cells
 
 <img src="diagrams/1RB1RA_1RC0RE_0RD1LE_0LE---_1LF0LC_0RA1LC.png" alt="space-time diagram" height="350">
+
+**Analysis, 27 Dec 2026** (scripts and details: [`m124/README.md`](m124/README.md)). Status: open; probably non-halting, no proof.
+
+- External work: [DeepMind stack reduction](https://github.com/google-deepmind/cryptids/blob/b4d84c3/BusyBeaver/BB6/Accelerations/StackReduction/M_1RB1RA_1RC0RE_0RD1LE_0LEHHH_1LF0LC_0RA1LC.lean) (Lean); busy-beaver-explorer, `holdouts/` folder of this TM (parked on 25 Dec 2026 as "Collatz-like").
+- Structure: the tape is a list of runs, and a few "fronts" move through it and double the runs. A front lets one arrival in four pass. HALT iff a trip reads `0 0 x` (x >= 1) in the number word; before that the word must contain `2 2` (external Lean proof).
+- Own accelerated run: **no HALT up to 4.2e37 trips, about 1e75 steps** (estimated); `2 2` never occurs.
+- In tests with random words, `2 2` needs at least four fronts close together. In the blank run the smallest distance between three or four neighbouring fronts grows almost like the number of trips.
+- Limit: from changed start words three fronts do come close in about 2 % of the decades (four never, in 912 decades). So a very small constant chance of HALT per decade is not excluded.
+- Missing for a proof: a law for the distances between the fronts.
+
+<img src="m124/fronts124.png" alt="smallest distances between fronts" height="330">
 
 </details>
 
