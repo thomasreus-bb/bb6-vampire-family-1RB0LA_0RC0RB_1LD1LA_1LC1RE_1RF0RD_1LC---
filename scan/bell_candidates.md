@@ -3850,6 +3850,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 
 <details><summary>show / hide</summary>
 
+- neuer discord channel Dez.2026: https://discord.com/channels/960643023006490684/1572606075109253130
 - DeepMind (repository status 28 Nov 2026): [`M_1RB1RF_1LC1LB_1RD1LD_1RE0RA_HHH0LB_0LF0RC.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RF_1LC1LB_1RD1LD_1RE0RA_HHH0LB_0LF0RC.lean) — closed pattern set with Collatz reduction (`IsClosedPatternSet`, `HasCollatzReduction`) and a compact **`IsCryptid`** certificate (6 patterns).
 - Holdout list of 515: position 1, bbchallenge id 279; Holdout Guide #1 ("Reported by others", class "Chaotic Bell Class 2").
 - diagram: 277,399 steps, tape width 1002 cells
