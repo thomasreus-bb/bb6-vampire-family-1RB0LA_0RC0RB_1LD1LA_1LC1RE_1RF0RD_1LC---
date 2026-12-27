@@ -23,7 +23,7 @@ Analysis of 27 Dec 2026. Status: **open, probably non-halting**. Same table as n
    | runs | 30,573 | 35,488 | 49,678 | 69,985 | 55,079 | 27,276 | 32,152 |
    | halts | 1.6 % | 1.7 % | 1.0 % | 0.64 % | 0.46 % | 0.14 % | 0.05 % |
 
-   From S = 20 on the chance falls roughly like S^-0.75. 33 of these halts were replayed on the plain machine, all confirmed. Some come late:
+   From S = 20 on the chance falls roughly like S^-0.75. 33 halts from the same kind of test with log-uniform distances (`ens148.c`) were replayed on the plain machine, all confirmed. Some come late:
    several small starts run into one common orbit that halts after about 8.08e8 steps (Bell 29).
 5. **The right end is a slow counter.** There the distances between defects stay small for a long time, so this is the critical place.
    They shrink at constant rates per Bell, each 7/2 times the one before (1.5, 3.7, 15, 51, 181, 635, ... blocks per Bell).
