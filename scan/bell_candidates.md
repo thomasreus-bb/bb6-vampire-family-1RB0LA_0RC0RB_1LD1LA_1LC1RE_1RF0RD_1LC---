@@ -3846,13 +3846,18 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="114"></a>
-## [114](#t114). `1RB1RF_1LC1LB_1RD1LD_1RE0RA_---0LB_0LF0RC` (for later analysis)
+## [114](#t114). `1RB1RF_1LC1LB_1RD1LD_1RE0RA_---0LB_0LF0RC`
 
 <details><summary>show / hide</summary>
 
 - neuer discord channel Dez.2026: https://discord.com/channels/960643023006490684/1572606075109253130
 - DeepMind (repository status 28 Nov 2026): [`M_1RB1RF_1LC1LB_1RD1LD_1RE0RA_HHH0LB_0LF0RC.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/FixedArityReduction/M_1RB1RF_1LC1LB_1RD1LD_1RE0RA_HHH0LB_0LF0RC.lean) — closed pattern set with Collatz reduction (`IsClosedPatternSet`, `HasCollatzReduction`) and a compact **`IsCryptid`** certificate (6 patterns).
 - Holdout list of 515: position 1, bbchallenge id 279; Holdout Guide #1 ("Reported by others", class "Chaotic Bell Class 2").
+- **Analysis (27 Dec 2026), scripts and details in [`m114/`](m114/).**
+  - *External work:* busy-beaver-explorer, [folder](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/tree/main/holdouts/1RB1RF_1LC1LB_1RD1LD_1RE0RA_---0LB_0LF0RC): halts if and only if an explicit map on 13 kinds of events stops (Lean `halts_iff`). A counter counts down; when it is used up, the machine halts or builds a much larger counter. The present counter started at 131,245,843,096. No halt before it is used up and none in 10^65,293,406 steps (Lean). For random numbers a countdown ends in a halt with chance exactly 1/9 (Lean).
+  - *Own checks:* the event map agrees with the plain machine (blank run and 400 random configurations, 10 halting); halting share of 80,000 random countdowns 0.112 to 0.114.
+  - *New:* **the end of the present countdown can be computed.** Between certain rounds the two numbers of the map reduce to one, and only the digits that still matter are kept. Own program, checked against the round-by-round walk; estimated time about one day on 2 cores with 8 GB. Not run to the end yet.
+  - *What this can bring:* with chance 1/9 a halt after about 10^(1.3·10^11) steps; with chance 8/9 a new counter with about 2·10^11 binary digits, whose end can never be computed. The machine probably halts sooner or later (heuristic).
 - diagram: 277,399 steps, tape width 1002 cells
 
 <img src="diagrams/1RB1RF_1LC1LB_1RD1LD_1RE0RA_---0LB_0LF0RC.png" alt="space-time diagram" height="350">
@@ -4605,7 +4610,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="142"></a>
-## [142](#t142). `1RB0LD_0LB1RC_0RD---_1RE0RF_1LF0RA_0LA0LF` (for later analysis)
+## [142](#t142). `1RB0LD_0LB1RC_0RD---_1RE0RF_1LF0RA_0LA0LF`
 
 <details><summary>show / hide</summary>
 
@@ -4614,6 +4619,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 119](#119): 2 transitions different (state names of this machine): B0 `0LB` here, `0RD` there, B1 `1RC` here, `0RC` there; apart from that, no. 119 is this machine, started in state A.
   - [no. 123](#123): 2 transitions different (state names of this machine): B0 `0LB` here, `0RD` there, C0 `0RD` here, `1RF` there; apart from that, no. 123 is this machine, started in state C.
+- **Analysis (27 Dec 2026), scripts and details in [`m142/`](m142/).**
+  - In substance the same question as no. [153](#153) (family F05, chapter [186](#186)): the table of no. 153, started in state C, follows this run in the mirror (Lean, busy-beaver-explorer, [folder](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/tree/main/holdouts/1RB0LD_0LB1RC_0RD---_1RE0RF_1LF0RA_0LA0LF)). It halts exactly when state A reads `0 1 1`.
+  - *External runs:* no halt in 10^2000 steps (Lean); estimated chance of a halt below 2·10^-8 (heuristic).
+  - *Own checks:* 3·10^10 steps: A reads `0 1` three times, always followed by 0; no. 153 from state C has the same three events, mirrored. Random tapes halt the more rarely, the larger the gaps (198 of 2,000 with gaps up to 3, 1 of 2,000 with gaps up to 300).
+  - A simulation of weeks makes no sense.
 - diagram: 182,005 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LD_0LB1RC_0RD---_1RE0RF_1LF0RA_0LA0LF.png" alt="space-time diagram" height="350">

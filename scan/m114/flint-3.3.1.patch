@@ -1,0 +1,260 @@
+--- x/src/machine_vectors.h	2025-06-16 11:38:15.000000000 +0200
++++ x/src/machine_vectors.h	2026-12-27 22:39:49.054682484 +0100
+@@ -53,7 +53,7 @@
+ typedef double vec1d;
+ typedef __m128d vec2d;
+ typedef __m256d vec4d;
+-typedef struct {__m256d e1, e2;} vec8d;
++typedef __m512d vec8d;
+ 
+ 
+ 
+@@ -560,77 +560,42 @@
+ }
+ 
+ 
+-/* vec8d -- AVX2 ***********************************************************/
+-
+-FLINT_FORCE_INLINE double vec8d_get_index(vec8d a, int i) {
+-    return i < 4 ? vec4d_get_index(a.e1, i) : vec4d_get_index(a.e2, i - 4);
+-}
+-
+-FLINT_FORCE_INLINE vec8d vec8d_set_d(double a) {
+-    vec4d z1 = vec4d_set_d(a);
+-    vec8d z = {z1, z1};
+-    return z;
+-}
+-
+-FLINT_FORCE_INLINE vec8d vec8d_set_d8(double a0, double a1, double a2, double a3, double a4, double a5, double a6, double a7) {
+-    vec4d z1 = vec4d_set_d4(a0, a1, a2, a3);
+-    vec4d z2 = vec4d_set_d4(a4, a5, a6, a7);
+-    vec8d z = {z1, z2};
+-    return z;
+-}
+-
+-FLINT_FORCE_INLINE vec8d vec8d_load(const double* a) {
+-    vec8d z = {vec4d_load(a+0), vec4d_load(a+4)};
+-    return z;
+-}
+-
+-FLINT_FORCE_INLINE vec8d vec8d_load_aligned(const double* a) {
+-    vec8d z = {vec4d_load_aligned(a+0), vec4d_load_aligned(a+4)};
+-    return z;
+-}
+-
+-FLINT_FORCE_INLINE vec8d vec8d_load_unaligned(const double* a) {
+-    vec8d z = {vec4d_load_unaligned(a+0), vec4d_load_unaligned(a+4)};
+-    return z;
+-}
+-
+-FLINT_FORCE_INLINE void vec8d_store(double* z, vec8d a) {
+-    vec4d_store(z+0, a.e1);
+-    vec4d_store(z+4, a.e2);
+-}
+-
+-FLINT_FORCE_INLINE void vec8d_store_aligned(double* z, vec8d a) {
+-    vec4d_store_aligned(z+0, a.e1);
+-    vec4d_store_aligned(z+4, a.e2);
+-}
+-
+-FLINT_FORCE_INLINE void vec8d_store_unaligned(double* z, vec8d a) {
+-    vec4d_store_unaligned(z+0, a.e1);
+-    vec4d_store_unaligned(z+4, a.e2);
+-}
+-
+-FLINT_FORCE_INLINE int vec8d_same(vec8d a, vec8d b) {
+-    return vec4d_same(a.e1, b.e1) && vec4d_same(a.e2, b.e2);
+-}
+-
+-FLINT_FORCE_INLINE vec8d vec8n_convert_limited_vec8d(vec8n a) {
+-    vec8d z = {vec4n_convert_limited_vec4d(a.e1), vec4n_convert_limited_vec4d(a.e2)};
+-    return z;
+-}
+-
+-/* !!! the outputs are also permuted !!! */
++/* vec8d -- AVX512 (local change) */
++#define V8LO(a) _mm512_castpd512_pd256(a)
++#define V8HI(a) _mm512_extractf64x4_pd(a,1)
++FLINT_FORCE_INLINE vec8d V8JOIN(vec4d a, vec4d b){return _mm512_insertf64x4(_mm512_castpd256_pd512(a),b,1);}
++FLINT_FORCE_INLINE double vec8d_get_index(vec8d a, int i) { return a[i]; }
++FLINT_FORCE_INLINE vec8d vec8d_set_d(double a) { return _mm512_set1_pd(a); }
++FLINT_FORCE_INLINE vec8d vec8d_set_d8(double a0, double a1, double a2, double a3, double a4, double a5, double a6, double a7) { return _mm512_set_pd(a7,a6,a5,a4,a3,a2,a1,a0); }
++FLINT_FORCE_INLINE vec8d vec8d_load(const double* a) { return _mm512_loadu_pd(a); }
++FLINT_FORCE_INLINE vec8d vec8d_load_aligned(const double* a) { return _mm512_loadu_pd(a); }
++FLINT_FORCE_INLINE vec8d vec8d_load_unaligned(const double* a) { return _mm512_loadu_pd(a); }
++FLINT_FORCE_INLINE void vec8d_store(double* z, vec8d a) { _mm512_storeu_pd(z,a); }
++FLINT_FORCE_INLINE void vec8d_store_aligned(double* z, vec8d a) { _mm512_storeu_pd(z,a); }
++FLINT_FORCE_INLINE void vec8d_store_unaligned(double* z, vec8d a) { _mm512_storeu_pd(z,a); }
++FLINT_FORCE_INLINE int vec8d_same(vec8d a, vec8d b) { return _mm512_cmp_pd_mask(a,b,_CMP_EQ_OQ)==0xff; }
++FLINT_FORCE_INLINE vec8d vec8n_convert_limited_vec8d(vec8n a) { return V8JOIN(vec4n_convert_limited_vec4d(a.e1), vec4n_convert_limited_vec4d(a.e2)); }
+ FLINT_FORCE_INLINE vec8d _vec8i32_convert_vec8d(__m256i a)
+ {
+     __m256i mask = _mm256_set1_epi32(0x43300000);
+     __m256i ak0 = _mm256_unpacklo_epi32(a, mask);
+     __m256i ak1 = _mm256_unpackhi_epi32(a, mask);
+     __m256d t = _mm256_set1_pd(0x1.0p52);
+-    vec8d z;
+-    z.e1 = _mm256_sub_pd(_mm256_castsi256_pd(ak0), t);
+-    z.e2 = _mm256_sub_pd(_mm256_castsi256_pd(ak1), t);
+-    return z;
++    return V8JOIN(_mm256_sub_pd(_mm256_castsi256_pd(ak0), t), _mm256_sub_pd(_mm256_castsi256_pd(ak1), t));
+ }
+-
++FLINT_FORCE_INLINE vec8d vec8d_zero(void){return _mm512_setzero_pd();}
++FLINT_FORCE_INLINE vec8d vec8d_neg(vec8d a){return -a;}
++FLINT_FORCE_INLINE vec8d vec8d_round(vec8d a){return _mm512_roundscale_pd(a,_MM_FROUND_TO_NEAREST_INT|_MM_FROUND_NO_EXC);}
++FLINT_FORCE_INLINE vec8d vec8d_add(vec8d a,vec8d b){return _mm512_add_pd(a,b);}
++FLINT_FORCE_INLINE vec8d vec8d_sub(vec8d a,vec8d b){return _mm512_sub_pd(a,b);}
++FLINT_FORCE_INLINE vec8d vec8d_min(vec8d a,vec8d b){return _mm512_min_pd(a,b);}
++FLINT_FORCE_INLINE vec8d vec8d_max(vec8d a,vec8d b){return _mm512_max_pd(a,b);}
++FLINT_FORCE_INLINE vec8d vec8d_mul(vec8d a,vec8d b){return _mm512_mul_pd(a,b);}
++FLINT_FORCE_INLINE vec8d vec8d_div(vec8d a,vec8d b){return _mm512_div_pd(a,b);}
++FLINT_FORCE_INLINE vec8d vec8d_fmadd(vec8d a,vec8d b,vec8d c){return _mm512_fmadd_pd(a,b,c);}
++FLINT_FORCE_INLINE vec8d vec8d_fmsub(vec8d a,vec8d b,vec8d c){return _mm512_fmsub_pd(a,b,c);}
++FLINT_FORCE_INLINE vec8d vec8d_fnmadd(vec8d a,vec8d b,vec8d c){return _mm512_fnmadd_pd(a,b,c);}
++FLINT_FORCE_INLINE vec8d vec8d_fnmsub(vec8d a,vec8d b,vec8d c){return _mm512_fnmsub_pd(a,b,c);}
+ 
+ /* reduce_pm1no_to_0n(a, n): return a mod n in [0,n) assuming a in (-n,n) */
+ #define DEFINE_IT(V) \
+@@ -648,6 +613,7 @@
+ }
+ DEFINE_IT(vec1d)
+ DEFINE_IT(vec4d)
++DEFINE_IT(vec8d)
+ #undef DEFINE_IT
+ 
+ /* reduce_to_pm1n(a, n, ninv): return a mod n in (-n,n) */
+@@ -657,6 +623,7 @@
+ }
+ DEFINE_IT(vec1d)
+ DEFINE_IT(vec4d)
++DEFINE_IT(vec8d)
+ #undef DEFINE_IT
+ 
+ 
+@@ -704,6 +671,7 @@
+ 
+ DEFINE_IT(vec1d)
+ DEFINE_IT(vec4d)
++DEFINE_IT(vec8d)
+ #undef DEFINE_IT
+ 
+ 
+@@ -749,30 +717,12 @@
+     return z; \
+ }
+ 
+-EXTEND_VEC_DEF0(vec4d, vec8d, _zero)
+-EXTEND_VEC_DEF1(vec4d, vec8d, _neg)
+-EXTEND_VEC_DEF1(vec4d, vec8d, _round)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _add)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _sub)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _min)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _max)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _mul)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _div)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _reduce_pm1n_to_pmhn)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _reduce_pm1no_to_0n)
+-EXTEND_VEC_DEF2(vec4d, vec8d, _reduce_2n_to_n)
+-EXTEND_VEC_DEF3(vec4d, vec8d, _reduce_to_pm1n)
+-EXTEND_VEC_DEF3(vec4d, vec8d, _reduce_to_pm1no)
+-EXTEND_VEC_DEF3(vec4d, vec8d, _reduce_to_0n)
+-EXTEND_VEC_DEF3(vec4d, vec8d, _fmadd)
+-EXTEND_VEC_DEF3(vec4d, vec8d, _fmsub)
+-EXTEND_VEC_DEF3(vec4d, vec8d, _fnmadd)
+-EXTEND_VEC_DEF3(vec4d, vec8d, _fnmsub)
+-EXTEND_VEC_DEF3(vec4d, vec8d, _blendv)
++FLINT_FORCE_INLINE vec8d vec8d_reduce_pm1n_to_pmhn(vec8d a,vec8d b){return V8JOIN(vec4d_reduce_pm1n_to_pmhn(V8LO(a),V8LO(b)),vec4d_reduce_pm1n_to_pmhn(V8HI(a),V8HI(b)));}
++FLINT_FORCE_INLINE vec8d vec8d_reduce_pm1no_to_0n(vec8d a,vec8d b){return V8JOIN(vec4d_reduce_pm1no_to_0n(V8LO(a),V8LO(b)),vec4d_reduce_pm1no_to_0n(V8HI(a),V8HI(b)));}
++FLINT_FORCE_INLINE vec8d vec8d_reduce_2n_to_n(vec8d a,vec8d b){return V8JOIN(vec4d_reduce_2n_to_n(V8LO(a),V8LO(b)),vec4d_reduce_2n_to_n(V8HI(a),V8HI(b)));}
++FLINT_FORCE_INLINE vec8d vec8d_reduce_to_0n(vec8d a,vec8d n,vec8d ninv){return vec8d_reduce_pm1no_to_0n(vec8d_reduce_to_pm1no(a,n,ninv),n);}
+ EXTEND_VEC_DEF3(vec4n, vec8n, _addmod)
+ EXTEND_VEC_DEF3(vec4n, vec8n, _addmod_limited)
+-EXTEND_VEC_DEF4(vec4d, vec8d, _mulmod)
+-EXTEND_VEC_DEF4(vec4d, vec8d, _nmulmod)
+ 
+ #undef EXTEND_VEC_DEF4
+ #undef EXTEND_VEC_DEF3
+--- x/src/fft_small/mpn_mul.c	2025-06-16 11:38:15.000000000 +0200
++++ x/src/fft_small/mpn_mul.c	2026-12-27 23:09:58.796687427 +0100
+@@ -303,14 +303,14 @@
+             X = vec8d_reduce_to_pm1n(X, p, pinv);
+ 
+             /* _vec8i32_convert_vec8d make the Xs slightly out of order */
+-            zI[ir+0*BLK_SZ/8] = X.e1[0];
+-            zI[ir+1*BLK_SZ/8] = X.e1[1];
+-            zI[ir+4*BLK_SZ/8] = X.e1[2];
+-            zI[ir+5*BLK_SZ/8] = X.e1[3];
+-            zI[ir+2*BLK_SZ/8] = X.e2[0];
+-            zI[ir+3*BLK_SZ/8] = X.e2[1];
+-            zI[ir+6*BLK_SZ/8] = X.e2[2];
+-            zI[ir+7*BLK_SZ/8] = X.e2[3];
++            zI[ir+0*BLK_SZ/8] = X[0];
++            zI[ir+1*BLK_SZ/8] = X[1];
++            zI[ir+4*BLK_SZ/8] = X[2];
++            zI[ir+5*BLK_SZ/8] = X[3];
++            zI[ir+2*BLK_SZ/8] = X[4];
++            zI[ir+3*BLK_SZ/8] = X[5];
++            zI[ir+6*BLK_SZ/8] = X[6];
++            zI[ir+7*BLK_SZ/8] = X[7];
+         }
+     }
+ }
+@@ -1741,3 +1741,57 @@
+     flint_free(worker_struct_buffer);
+     flint_give_back_threads(P.handles, P.nhandles);
+ }
++
++extern int printf(const char*,...);extern void*malloc(size_t);
++void dbgprof(ulong an,ulong bn){profile_entry P; static mpn_ctx_struct*R=NULL; if(!R){R=malloc(sizeof*R);mpn_ctx_init(R,UWORD(0x0003f00000000001));} mpn_ctx_best_profile(R,&P,an,bn); ulong zt=n_round_up(n_cdiv(64*an,P.bits)+n_cdiv(64*bn,P.bits)-1,BLK_SZ); printf("an %lu bn %lu np %lu bits %lu depth %lu fill %.3f  buf %.2f GB\n",an,bn,P.np,P.bits,n_clog2(zt),zt/(double)n_pow2(n_clog2(zt)),2*P.np*8.0*n_pow2(n_clog2(zt))/1e9);}
++#include <stdio.h>
++#include <stdlib.h>
++/* ---- local additions: shared twiddles, one helper thread, multiplication by a fixed number ---- */
++#include <stdio.h>
++#include <sys/mman.h>
++#include <pthread.h>
++static mpn_ctx_struct SH; static int SHok=0;
++int sh_np=8; void sh_init(ulong depth){ mpn_ctx_init(&SH,UWORD(0x0003f00000000001)); for(int l=0;l<8;l++) sd_fft_ctx_fit_depth(SH.ffts+l,l<sh_np?depth:(depth>23?23:depth)); SH.buffer=NULL;SH.buffer_alloc=0;SHok=1; }
++/* two contexts (main, helper) with own buffers and the same tables */
++static mpn_ctx_struct CX[2]; static int CXok[2];
++void sh_mul(int who,ulong*z,const ulong*a,ulong an,const ulong*b,ulong bn){ if(!CXok[who]){CX[who]=SH;CXok[who]=1;} if(an<bn){const ulong*t=a;a=b;b=t;ulong n=an;an=bn;bn=n;} mpn_ctx_mpn_mul(CX+who,z,a,an,b,bn); }
++void sh_free(int who){ if(CXok[who]){flint_aligned_free(CX[who].buffer);CX[who].buffer=NULL;CX[who].buffer_alloc=0;} }
++/* two threads (0,1); an idle one takes jobs of the other */
++typedef struct {int idle,st; void(*f)(void*); void*a;} slot; static slot W[2]; pthread_mutex_t wm=PTHREAD_MUTEX_INITIALIZER; pthread_cond_t wc=PTHREAD_COND_INITIALIZER; double w_idle[2];
++int w_post(int me,void(*f)(void*),void*a){ slot*o=W+1-me; int r=0; pthread_mutex_lock(&wm); if(o->idle&&o->st==0){o->f=f;o->a=a;o->st=1;r=1;pthread_cond_broadcast(&wc);} pthread_mutex_unlock(&wm); return r; }
++void w_join(int me){ slot*o=W+1-me; pthread_mutex_lock(&wm); while(o->st!=2)pthread_cond_wait(&wc,&wm); o->st=0; pthread_mutex_unlock(&wm); }
++void w_idle_until(int me,int(*pred)(void*),void*a){ slot*o=W+me; pthread_mutex_lock(&wm); o->idle=1; for(;;){ if(o->st==1){pthread_mutex_unlock(&wm);o->f(o->a);pthread_mutex_lock(&wm);o->st=2;pthread_cond_broadcast(&wc);continue;} if(pred(a))break; pthread_cond_wait(&wc,&wm);} o->idle=0; pthread_mutex_unlock(&wm); }
++static int fx_me=1;
++typedef struct { ulong np,bits,an,wn,atrunc,ztrunc,depth,stride; to_ffts_func f; double*A,*B; } mulfix_struct;
++typedef struct {mulfix_struct*X;double*d;const ulong*a;ulong an,trunc;int half;ulong*z;ulong zn,zl,ee;ulong ov[8];} fxjob;
++static void fx_modj(void*v){ fxjob*J=v; mulfix_struct*X=J->X; ulong bits=X->bits,an=J->an,trunc=J->trunc,easy=n_min(trunc,(64*an-33)/bits),hard=n_min(trunc,(64*an+bits-1)/bits),r=(bits%8==0)?4:(bits%4==0)?8:16; easy&=-r;
++  ulong mid=n_round_up(easy/2,r); if(mid>easy)mid=easy;
++  const vec4d*tp=SH.vec_two_pow_tab[n_cdiv(X->np,VEC_SZ)-1];
++  if(J->half==0) X->f(SH.ffts,J->d,X->stride,J->a,an,trunc,tp,0,mid,trunc,trunc); else X->f(SH.ffts,J->d,X->stride,J->a,an,trunc,tp,mid,easy,easy,hard); }
++static void fx_fwd(void*v){ fxjob*J=v; mulfix_struct*X=J->X; for(ulong l=J->half;l<X->np;l+=2) sd_fft_trunc(SH.ffts+l,J->d+l*X->stride,X->depth,J->trunc,X->ztrunc); }
++static void fx_all(void*v){ fxjob*J=v; mulfix_struct*X=J->X; ulong np=X->np,m; for(ulong l=J->half;l<np;l+=2){ sd_fft_ctx_struct*Q=SH.ffts+l; double*B=J->d+l*X->stride; ulong cop=*crt_data_co_prime_red(SH.crts+np-1,l);
++   sd_fft_trunc(Q,B,X->depth,J->trunc,X->ztrunc); NMOD_RED2(m,cop>>(FLINT_BITS-X->depth),cop<<X->depth,Q->mod); m=nmod_inv(m,Q->mod);
++   double*A=X->A+l*X->stride; ulong nb=X->ztrunc/BLK_SZ; for(ulong i=0;i<nb;i++) sd_fft_ctx_point_mul(Q,B+i*BLK_SZ,A+i*BLK_SZ,m,LG_BLK_SZ);
++   sd_ifft_trunc(Q,B,X->depth,X->ztrunc); } }
++static from_ffts_func fx_tab[5]={_mpn_from_ffts_4,_mpn_from_ffts_5,_mpn_from_ffts_6,_mpn_from_ffts_7,_mpn_from_ffts_8};
++static void fx_crt(void*v){ fxjob*J=v; mulfix_struct*X=J->X; ulong mid=n_round_up(J->ee/2,BLK_SZ); if(mid>J->ee)mid=J->ee;
++  if(J->half==0) fx_tab[X->np-4](J->z,J->zn,J->zl,SH.ffts,X->B,X->stride,SH.crts,X->bits,0,mid,J->ov); else fx_tab[X->np-4](J->z,J->zn,J->zl,SH.ffts,X->B,X->stride,SH.crts,X->bits,mid,J->ee,NULL); }
++static void both(void(*f)(void*),fxjob*J){ J[1]=J[0]; J[0].half=0;J[1].half=1; int h=w_post(fx_me,f,J+1); f(J); if(h)w_join(fx_me); else f(J+1); }
++static double*sA,*sB;static ulong sn=0; void mulfix_free(void){flint_aligned_free(sA);flint_aligned_free(sB);sA=sB=NULL;sn=0;}
++int mulfix_init(mulfix_struct*X,const ulong*a,ulong an,ulong wn,ulong np)
++{   X->f=NULL; for(ulong i=0;i<SH.profiles_size;i++) if(SH.profiles[i].np==np && n_min(an,wn)<=SH.profiles[i].bn_bound){X->f=SH.profiles[i].to_ffts;X->bits=SH.profiles[i].bits;}
++    if(!X->f) return 0;
++    X->np=np;X->an=an;X->wn=wn; ulong al=n_cdiv(64*an,X->bits),bl=n_cdiv(64*wn,X->bits);
++    X->atrunc=n_round_up(al,BLK_SZ);X->ztrunc=n_round_up(al+bl-1,BLK_SZ); X->depth=n_max(LG_BLK_SZ,n_clog2(X->ztrunc)); if(np>sh_np||X->depth>SH.ffts[0].w2tab_depth) return 0;
++    X->stride=n_round_up(sd_fft_ctx_data_size(X->depth),128);
++    {ulong nn=n_round_up(8*np*X->stride,4096); if(nn>sn){flint_aligned_free(sA);flint_aligned_free(sB);sA=flint_aligned_alloc(1<<21,n_round_up(nn,1<<21));sB=flint_aligned_alloc(1<<21,n_round_up(nn,1<<21));madvise(sA,nn,14);madvise(sB,nn,14);sn=nn;} X->A=sA;X->B=sB;}
++    fxjob J[2]={{X,X->A,a,an,X->atrunc}}; both(fx_modj,J); both(fx_fwd,J); return 1; }
++ulong mulfix_capacity(ulong np,ulong wn,ulong depth){ ulong b=0; for(ulong i=0;i<SH.profiles_size;i++) if(SH.profiles[i].np==np && wn<=SH.profiles[i].bn_bound) b=SH.profiles[i].bits; return b*((UWORD(1)<<depth)-1024)/64; }
++/* z[an+bn] = a*b, bn <= wn; z may be the buffer of b */
++void mulfix_mul(mulfix_struct*X,ulong*z,const ulong*b,ulong bn)
++{   ulong al=n_cdiv(64*X->an,X->bits),bl=n_cdiv(64*bn,X->bits),n=SH.crts[X->np-1].coeff_len;
++    fxjob J[2]={{X,X->B,b,bn,n_round_up(bl,BLK_SZ)}}; both(fx_modj,J); both(fx_all,J);
++    J[0].z=z;J[0].zn=X->an+bn;J[0].zl=al+bl-1; ulong ee=(J[0].zn>=n+1?J[0].zn-(n+1):UWORD(0))*64/X->bits; J[0].ee=ee&-BLK_SZ; both(fx_crt,J);
++    ulong mid=n_round_up(J[0].ee/2,BLK_SZ); if(mid>J[0].ee)mid=J[0].ee; ulong st=mid*X->bits/64;
++    flint_mpn_add_inplace_c(z+st,J[0].zn-st,J[0].ov,n,0); }
++
