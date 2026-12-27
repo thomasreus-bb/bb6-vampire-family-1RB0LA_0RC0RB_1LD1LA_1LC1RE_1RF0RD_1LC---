@@ -958,7 +958,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 </details>
 
 <a id="11"></a>
-## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [11](#t11). `1RB1LB_1RC---_1LD1LF_1LE0LD_0LA1RF_1LC0RE` (class B)
+## 🟩 [11](#t11). `1RB1LB_1RC---_1LD1LF_1LE0LD_0LA1RF_1LC0RE` (class B)
 
 <details><summary>show / hide</summary>
 
