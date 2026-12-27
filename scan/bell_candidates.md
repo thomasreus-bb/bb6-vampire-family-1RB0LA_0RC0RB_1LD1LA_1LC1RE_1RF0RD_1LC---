@@ -3898,7 +3898,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="117"></a>
-## [117](#t117). `1RB0LE_1RC1RF_1RD0RA_1LE0RC_1LC0LD_0RD---` (for later analysis)
+## [117](#t117). `1RB0LE_1RC1RF_1RD0RA_1LE0RC_1LC0LD_0RD---`
 
 <details><summary>show / hide</summary>
 
@@ -3919,6 +3919,12 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
   - [no. 130](#130): 2 transitions different (state names of no. 130): A0 `1LD` here, `1RB` there, B1 `0LA` here, `0LB` there; apart from that, this machine is no. 130, started in state B.
   - [no. 154](#154): 2 transitions different (state names of no. 154): D0 `1LB` here, `1RE` there, E1 `0LD` here, `0LE` there; apart from that, this machine is no. 154, started in state E.
   - [no. 172](#172): 2 transitions different (state names of no. 172): B0 `1RE` here, `1LC` there, C1 `0RB` here, `0RC` there; apart from that, this machine is no. 172 mirrored, started in state C.
+- **Analysis (27 Dec 2026), details in [`m117/README.md`](m117/README.md).** Status: open, very probably non-halting.
+  - The 15 machines of the group around no. 117 are only four tables; same table as this one: nos. 117, 138, 158, 164.
+  - Structure: a list of runs in which cursors walk and multiply the runs by 3. A halt needs several cursors at the same place at exactly the right round.
+  - No HALT: own run with a new simulator to 4.28e151 rounds (about 1e303 steps); external run ([busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer), computed, not proved) to more than 10^3888 rounds.
+  - Artificial lists with small numbers and three cursor words halt in 1 to 2 of 1,000 cases; the chance falls when the numbers grow.
+  - **Halting chance** about 1e-8 or less (heuristic, falling). **A simulator running for weeks makes no sense.**
 - diagram: 177,168 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LE_1RC1RF_1RD0RA_1LE0RC_1LC0LD_0RD---.png" alt="space-time diagram" height="350">
@@ -4410,7 +4416,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="132"></a>
-## [132](#t132). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RD1LF_0LA---` (for later analysis)
+## [132](#t132). `1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RD1LF_0LA---`
 
 <details><summary>show / hide</summary>
 
@@ -4418,6 +4424,12 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 24 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1RD` here, `1LC` there; apart from that, no. 117 is this machine mirrored, started in state D.
+- **Analysis (27 Dec 2026), details in [`m117/README.md`](m117/README.md).** Status: open, very probably non-halting.
+  - The 15 machines of the group around no. 117 are only four tables; same table as this one: nos. 132, 141, 152, 179, 182.
+  - Structure: a list of runs in which cursors walk and multiply the runs by 3. A halt needs several cursors at the same place at exactly the right round.
+  - No HALT: own run with a new simulator to 1.61e151 rounds (about 1e302 steps); external run ([busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer), computed, not proved) to more than 10^3935 rounds.
+  - Artificial lists with small numbers and three cursor words halt in 1 to 2 of 1,000 cases; the chance falls when the numbers grow.
+  - **Halting chance** about 1e-8 or less (heuristic, falling). **A simulator running for weeks makes no sense.**
 - diagram: 272,489 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LC_1RC0RA_1LA0LD_1LE0RB_1RD1LF_0LA---.png" alt="space-time diagram" height="350">
@@ -4822,7 +4834,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="154"></a>
-## [154](#t154). `1RB1RF_1RC0RE_1LD0RB_1RE0LC_1RA0LE_0RC---` (for later analysis)
+## [154](#t154). `1RB1RF_1RC0RE_1LD0RB_1RE0LC_1RA0LE_0RC---`
 
 <details><summary>show / hide</summary>
 
@@ -4830,6 +4842,12 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 3 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 2 transitions different (state names of this machine): D0 `1RE` here, `1LB` there, E1 `0LE` here, `0LD` there; apart from that, no. 117 is this machine, started in state E.
+- **Analysis (27 Dec 2026), details in [`m117/README.md`](m117/README.md).** Status: open, very probably non-halting.
+  - The 15 machines of the group around no. 117 are only four tables; same table as this one: nos. 130, 154, 172.
+  - Structure: a list of runs in which cursors walk and multiply the runs by 4. A halt needs several cursors at the same place at exactly the right round.
+  - No HALT: own run with a new simulator to 4.79e287 rounds (about 1e575 steps); external run ([busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer), computed, not proved) to 10^7500 steps.
+  - Artificial lists with small numbers and three cursor words halt in 1 to 2 of 1,000 cases; the chance falls when the numbers grow.
+  - **Halting chance** practically 0 (external estimate below 1e-2490) (heuristic, falling). **A simulator running for weeks makes no sense.**
 - diagram: 228,807 steps, tape width 1002 cells
 
 <img src="diagrams/1RB1RF_1RC0RE_1LD0RB_1RE0LC_1RA0LE_0RC---.png" alt="space-time diagram" height="350">
@@ -4858,7 +4876,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 </details>
 
 <a id="156"></a>
-## [156](#t156). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LC1RF_0RB---` (for later analysis)
+## [156](#t156). `1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LC1RF_0RB---`
 
 <details><summary>show / hide</summary>
 
@@ -4866,6 +4884,12 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 59 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 117](#117): 1 transition different (state names of this machine): E0 `1LC` here, `1RA` there; apart from that, no. 117 is this machine, started in state D.
+- **Analysis (27 Dec 2026), details in [`m117/README.md`](m117/README.md).** Status: open, very probably non-halting.
+  - The 15 machines of the group around no. 117 are only four tables; same table as this one: nos. 136, 156, 157.
+  - Structure: a list of runs in which cursors walk and multiply the runs by 3. A halt needs several cursors at the same place at exactly the right round.
+  - No HALT: own run with a new simulator to 9.46e166 rounds (about 1e334 steps); external run ([busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer), computed, not proved) to more than 10^3830 rounds.
+  - Artificial lists with small numbers and three cursor words halt in 1 to 2 of 1,000 cases; the chance falls when the numbers grow.
+  - **Halting chance** about 1e-8 or less (heuristic, falling). **A simulator running for weeks makes no sense.**
 - diagram: 159,579 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0RD_1LC0RA_1LA0LB_1RE0LC_1LC1RF_0RB---.png" alt="space-time diagram" height="350">
