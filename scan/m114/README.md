@@ -1,7 +1,14 @@
 # No. 114: `1RB1RF_1LC1LB_1RD1LD_1RE0RA_---0LB_0LF0RC` (bbchallenge id 279)
 
-Analysis of 27 Dec 2026. Open. **Very probably halts, but almost certainly only after numbers that nobody can compute; the next decision
-(chance 1/9 for a halt) can be computed.**
+Analysis of 27 to 29 Dec 2026. Open. **The countdown that started at 131,245,843,096 has been computed to its end: no halt.** A new counter
+with about 2.1e11 binary digits has started; its end cannot be reached by computing. The machine probably halts sooner or later (heuristic).
+
+## Result (29 Dec 2026)
+
+- The counter is used up after 262,492,070,047 rounds. The machine does not halt there; 12 events later it starts a new countdown from a number with about 2.1e11 binary digits (`result.txt`).
+- So there is no halt in the first 10^(6.3e10) steps (computed, not a formal proof; the numbers themselves are that long, the real number of steps is about the square, 10^(1.3e11)).
+- Run: 472 blocks, 28 Dec 16:43 to 29 Dec 09:02, 16 h 19 min on 2 cores with 8 GB; largest number 18.3 GB (`run_log.txt`). Every large product and every file was checked modulo 2^61 - 1, no error.
+- The last part (from counter 4,739,779,883 on) was computed a second time with other block and FFT sizes: same last state, same end. The earlier part was computed once.
 
 ## What is known elsewhere
 
@@ -41,20 +48,17 @@ Checks of the program:
 - counter 30,000,000, 60,009,258 rounds: two different block sizes and FFT sizes give the same last state;
 - ten counters from 100,000 to 112,000: the same end as the round-by-round walk; 13 other small counters run through the whole chain: 2 of them halt.
 
-Time measured on this computer (2 cores, 8 GB): about 85 to 100 s per block, 448 blocks, plus the products with the long number (1.45 ns per bit), together
-**about one day** (estimate, not run). The first two blocks of the real countdown are done (1.17e9 rounds, no result yet).
-
 ## What a long simulation can bring
 
-- The end of the present countdown: chance 1/9 for a halt (after about 10^(1.3e11) steps). That would settle the machine.
-- With chance 8/9 a new counter appears that has itself about 2e11 binary digits. Its end can never be reached by computing.
+- Before the run: chance 1/9 for a halt at the end of the present countdown, 8/9 for a new counter. The second case happened.
+- Now: nothing more. The new counter needs about 2^(2.1e11) rounds.
 - Only the end counts; nothing can be learned from a part of the countdown.
 - If every later countdown again has chance 1/9, the machine halts sooner or later (heuristic).
 
 ## Files
 
 `build.sh` (FLINT 3.3.1 with `flint-3.3.1.patch`: AVX-512 vectors, multiplication by a fixed number with a stored transform, two threads), `drv.c`, `eng2.h`, `blk.h`
-(engine), `walk.py`, `ren.py` (table, one-number form with checks), `cmpw.py`, `pure.py` (comparisons), `evmap.py`, `raw.c`, `chk.py`, `fin.py`, `finish.py`.
+(engine), `run_log.txt`, `result.txt`, `endev.py` (the run and its last events), `walk.py`, `ren.py` (table, one-number form with checks), `cmpw.py`, `pure.py` (comparisons), `evmap.py`, `raw.c`, `chk.py`, `fin.py`, `finish.py`.
 `evmap.py` reads the explorer's `EvState.lean` (path in the variable `EVSTATE`).
 
     ./build.sh build && cd build && mkdir run

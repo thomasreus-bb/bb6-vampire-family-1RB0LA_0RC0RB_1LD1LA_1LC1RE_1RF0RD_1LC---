@@ -1,0 +1,8 @@
+Result of the run of 28/29 Dec 2026 (drv.c, then finish.py / fin.py / endev.py)
+
+counter used up after 262,492,070,047 rounds (counter 3 left), form k4, 693,494 low binary digits of n and p known
+n mod 2^64 = 14505333873298376281, p mod 2^64 = 16476038973503963947
+the event map then takes 12 more events: k4 k5 k0 k6 k7 k3 k4 k5 k0 k1 k1 k2 k3 -> k3 (n, 0, a, b) with a new counter a of about 2.1e11 binary digits. NO HALT.
+
+second computation of the last part, from the checkpoint of block 432 (counter 4,739,779,883) with other block and FFT sizes
+(BL 1.1e7, depth 24, 7 primes): same round, same form, same n and p mod 2^64, same end.
