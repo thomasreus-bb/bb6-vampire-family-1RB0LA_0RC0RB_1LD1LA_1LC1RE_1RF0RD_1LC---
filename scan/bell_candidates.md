@@ -3064,7 +3064,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 - **Same table as nos. [79](#79), [92](#92), other start state (13 Nov 2026).** No. 78 is no. 79 started in state E; no. 92 (mirrored) started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
-- **HALTS according to open proofs (29 Dec 2026): busycoq PRs [#171](https://github.com/ccz181078/busycoq/pull/171) (fractal-geometry-explorer) and [#172](https://github.com/ccz181078/busycoq/pull/172) (Alex Gu).** Not merged yet. The assessment "probably nonhalting" of 27 Nov 2026 below was wrong: its tests were far too short to see a halt.
+- **HALTS according to open proofs (29 Dec 2026): busycoq PRs [#171](https://github.com/ccz181078/busycoq/pull/171) and [#172](https://github.com/ccz181078/busycoq/pull/172) (Alex Gu).** Not merged yet. The assessment "probably nonhalting" of 27 Nov 2026 below was wrong: its tests were far too short to see a halt.
 - BB6 sheet: row 1088, Bell-like
 - **Structure and perturbation tests (27 Nov 2026), tools in `scan/m78/` (shared with nos. [79](#79), [92](#92)):**
   - Mirrored TM, rare records on the left. The tape is a sea of `10 100` blocks with sparse defects. Every left record leaves a marker (`1000`) at the old right end, so the marker positions are the earlier tape lengths. The first ~25 tokens alternate between two fixed forms.
@@ -3084,7 +3084,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 - **Same table as nos. [78](#78), [92](#92), other start state (13 Nov 2026).** No. 79 is no. 78 started in state B; no. 92 (mirrored) started in state D. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
-- **HALTS according to open proofs (29 Dec 2026): busycoq PR [#174](https://github.com/ccz181078/busycoq/pull/174) (fractal-geometry-explorer); two long computations of the proof (about 16 hours) are not in the repository.** Not merged yet. The assessment "probably nonhalting" of 27 Nov 2026 below was wrong: its tests were far too short to see a halt.
+- **HALTS according to open proofs (29 Dec 2026): busycoq PR [#174](https://github.com/ccz181078/busycoq/pull/174); two long computations of the proof (about 16 hours) are not in the repository.** Not merged yet. The assessment "probably nonhalting" of 27 Nov 2026 below was wrong: its tests were far too short to see a halt.
 - BB6 sheet: row 1089, Bell-like
 - **27 Nov 2026:** same macro dynamics as no. [78](#78) (same prefix forms and marker sea, other marker positions; the rare records are on the right). See chapter [78](#78) and `scan/m78/`. **Probably nonhalting**, no basis for HALT > 90 %.
 - diagram: 571,776 steps, tape width 1001 cells
@@ -3362,7 +3362,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 
 - **Same table as nos. [78](#78), [79](#79), other start state (13 Nov 2026).** No. 92 is no. 78 (mirrored) started in state D; no. 79 (mirrored) started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
-- **HALTS according to open proofs (29 Dec 2026): busycoq PRs [#171](https://github.com/ccz181078/busycoq/pull/171) (fractal-geometry-explorer) and [#173](https://github.com/ccz181078/busycoq/pull/173) (Alex Gu).** Not merged yet. The assessment "probably nonhalting" of 27 Nov 2026 below was wrong: its tests were far too short to see a halt.
+- **HALTS according to open proofs (29 Dec 2026): busycoq PRs [#171](https://github.com/ccz181078/busycoq/pull/171) and [#173](https://github.com/ccz181078/busycoq/pull/173) (Alex Gu).** Not merged yet. The assessment "probably nonhalting" of 27 Nov 2026 below was wrong: its tests were far too short to see a halt.
 - BB6 sheet: row 1113, Bell-like
 - **27 Nov 2026:** same macro dynamics as no. [78](#78) (same prefix forms and marker sea, other marker positions, one extra `1010` defect). See chapter [78](#78) and `scan/m78/`. **Probably nonhalting**, no basis for HALT > 90 %.
 - diagram: 615,561 steps, tape width 1001 cells
