@@ -3101,6 +3101,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 - DeepMind (repository status 28 Nov 2026): [`M_1RB1RA_1LC0RB_1LE0LD_0LB1LD_0RA0LF_HHH0RE.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB1RA_1LC0RB_1LE0LD_0LB1LD_0RA0LF_HHH0RE.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid.
 - **Same table as nos. [91](#91), [108](#108), other start state (13 Nov 2026).** No. 80 is no. 91 (mirrored) started in state D; no. 108 (mirrored) started in state C. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
+- **Search for a halting level (29 Dec 2026):** the runs of nos. 80, 91 and 108 are sequences of levels, and one rare kind of level halts (Lean, [busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/blob/main/holdouts/1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_---0LB/LEVELS.md)); about 40 million levels of each machine were followed there without a halt, the chance is about 6·10^-9 per level (model). Own program with little memory that can be stopped and continued: [`m80/`](m80/).
 - BB6 sheet: row 1090, Bell-like
 - diagram: 313,854 steps, tape width 1001 cells
 
@@ -3349,6 +3350,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 - DeepMind (repository status 28 Nov 2026): [`M_1RB0LA_1RC0RE_0LD0RF_1LA1LD_0RA1RE_HHH0LC.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0LA_1RC0RE_0LD0RF_1LA1LD_0RA1RE_HHH0LC.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid.
 - **Same table as nos. [80](#80), [108](#108), other start state (13 Nov 2026).** No. 91 is no. 80 (mirrored) started in state B; no. 108 started in state D. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
+- **Search for a halting level (29 Dec 2026):** the runs of nos. 80, 91 and 108 are sequences of levels, and one rare kind of level halts (Lean, [busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/blob/main/holdouts/1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_---0LB/LEVELS.md)); about 40 million levels of each machine were followed there without a halt, the chance is about 6·10^-9 per level (model). Own program with little memory that can be stopped and continued: [`m80/`](m80/).
 - BB6 sheet: row 1110, Bell-like
 - diagram: 389,932 steps, tape width 1001 cells
 
@@ -3749,6 +3751,7 @@ Checks:
 - DeepMind (repository status 28 Nov 2026): [`M_1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_HHH0LB.lean`](https://github.com/google-deepmind/cryptids/blob/main/BusyBeaver/BB6/Accelerations/SegmentedReduction/M_1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_HHH0LB.lean) — closed tape description with at most 3 segments (`IsClosedSegmentedSystem`, `IsSegmentedCryptid`); listed as potential cryptid.
 - **Same table as nos. [80](#80), [91](#91), other start state (13 Nov 2026).** No. 108 is no. 80 (mirrored) started in state C; no. 91 started in state B. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
+- **Search for a halting level (29 Dec 2026):** the runs of nos. 80, 91 and 108 are sequences of levels, and one rare kind of level halts (Lean, [busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/blob/main/holdouts/1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_---0LB/LEVELS.md)); about 40 million levels of each machine were followed there without a halt, the chance is about 6·10^-9 per level (model). Own program with little memory that can be stopped and continued: [`m80/`](m80/).
 - BB6 sheet: row 1137, Bell-like
 - diagram: 311,138 steps, tape width 1001 cells
 
