@@ -4102,6 +4102,11 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 168](#168): same table, other start: this machine is no. 168, started in state E.
   - [no. 187](#187): same table, other start: this machine is no. 187, started in state C.
+- **Past the first even width (29 Dec 2026, own computation):** the regular pattern of this machine breaks when a first block ends at a digit of even width (26), after about 2^31,179 visits of the left end (busy-beaver-explorer; confirmed here with own programs). What comes after it:
+  - The dangerous moment follows near visit 2^31,190. All possible forms of the newest blocks were run through it (16,833 cases): **no halt**, always the same result, one irregular block near the right end and everything else regular.
+  - The old blocks known exactly from the direct run go on without a second moment of this kind up to about 2^160,025 visits (80,000 blocks, about two binary digits per block).
+  - An irregular block halts the machine in tests only when it is next to the front (place 1: 106 of 3,000; place 2: 7 of 4,000; places 3 to 5: 0 of 9,000). Here it stands behind something like 2^31,000 blocks, so that it gets to the front only after about 2^(2^31,000) visits (estimate).
+  - Computed, not proved; the machine stays open, but the next possible halt is out of reach of any run. Programs and assumptions: [`m122/`](m122/).
 - diagram: 177,118 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0LD_1RC0RF_0LD0LE_1RF1LC_0LB1LE_0RA---.png" alt="space-time diagram" height="350">
@@ -5143,6 +5148,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 29 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 122](#122): same table, other start: no. 122 is this machine, started in state E.
+- Sister machine [no. 122](#122) (same table, other start; 29 Dec 2026): its run was followed past the first break of the regular pattern, no halt there; programs in [`m122/`](m122/). The method applies here, the numbers do not.
 - diagram: 189,771 steps, tape width 1002 cells
 
 <img src="diagrams/1RB0RD_0LC0LF_1RD1LB_0RE---_1RA0LC_0LA1LF.png" alt="space-time diagram" height="350">
@@ -5529,6 +5535,7 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - Same transition table: group 29 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
 - **Similar machines** (transition tables compared after renaming the states, mirroring allowed, any start state; at most 2 transitions different):
   - [no. 122](#122): same table, other start: no. 122 is this machine, started in state C.
+- Sister machine [no. 122](#122) (same table, other start; 29 Dec 2026): its run was followed past the first break of the regular pattern, no halt there; programs in [`m122/`](m122/). The method applies here, the numbers do not.
 - diagram: 193,464 steps, tape width 1002 cells
 
 <img src="diagrams/1RB1LE_0RC---_1RD0LA_1RE0RB_0LA0LF_0LD1LF.png" alt="space-time diagram" height="350">
