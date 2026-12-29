@@ -588,8 +588,8 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t75"></a>[75](#75) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1RD_1RC1LD`<br>`0LA1RA_1LE0RC`<br>`---1LF_0LA0LB` | – | for later analysis | 1082; Bell-like | **#67 Rules known, no proof**: One table, two starts. Law proved in Rocq: a 4/3 map whose branches depend on n mod 6. Collatz-like, with a large margin so far. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t76"></a>[76](#76) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LF_1LC0RD`<br>`---1LD_1RB1RE`<br>`1LA0LB_0LA0LE` | – | for later analysis | 1086; Bell-like | **#129 Rules known, no proof** (being worked on): Exact macro machine proved in Rocq for all sizes. A halt needs one rare event that real runs avoid. No invariant yet. |
 | 🟩 <a id="t77"></a>[77](#77) | 🟩<br>– | 🟩<br>`1RB0LF_1LC0LA`<br>`1RA0RD_---1RE`<br>`1LA1RC_0LB0RC` | – | **never halts**: open [PR 69](https://github.com/ccz181078/busycoq/pull/69) (Zohu, 16 Nov 2026) proves that it never halts | 1087; Bell-like | **#140 Some structure seen**: Labelled Bell-like, but no clear Bell events up to 3e8 steps. No rule found at 1e9. |
-| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t78"></a>[78](#78) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LF_1RC1LD`<br>`1LB1LE_1LE0LD`<br>`0LA0RE_1RD---` | – | for later analysis | 1088; Bell-like | **#150 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
-| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t79"></a>[79](#79) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LC_1LA1LD`<br>`1LD0LC_0LE0RD`<br>`1RA1LF_1RC---` | – | for later analysis | 1089; Bell-like | **#160 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| 🟩 <a id="t78"></a>[78](#78) | 🟩<br>– | 🟩<br>`1RB1LF_1RC1LD`<br>`1LB1LE_1LE0LD`<br>`0LA0RE_1RD---` | – | for later analysis | 1088; Bell-like | **#150 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| 🟩 <a id="t79"></a>[79](#79) | 🟩<br>– | 🟩<br>`1RB1LC_1LA1LD`<br>`1LD0LC_0LE0RD`<br>`1RA1LF_1RC---` | – | for later analysis | 1089; Bell-like | **#160 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t80"></a>[80](#80) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1RA_1LC0RB`<br>`1LE0LD_0LB1LD`<br>`0RA0LF_---0RE` | – | for later analysis | 1090; Bell-like | **#174 Some structure seen**: A Bell with an escalating refill: a counter that counts down and refills at growing levels. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t81"></a>[81](#81) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LD_0RC1RA`<br>`1RD1RE_1LA0LE`<br>`0RA0RF_1RC---` | – | for later analysis | 1091; Bell-like | **#175 Rules known, no proof**: One table, four starts. Exact macro law proved in Rocq. Real runs stay small, but the residues behave like Collatz digits, so a proof has to allow every sequence. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t82"></a>[82](#82) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RE_0LC1LE`<br>`0RD1LD_1RA1LF`<br>`1LC0RA_0LB---` | – | for later analysis | 1092; Bell-like | **#197 Looks like a lottery**: Labelled Bell-like, but no clear Bell events up to 3e8 steps. No rule found at 1e9. |
@@ -602,7 +602,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t89"></a>[89](#89) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB---_1RC1RE`<br>`1LD0LE_1RF0LC`<br>`0RD0RA_0RB1RD` | – | for later analysis | 1104; Bell-like | **#297 Rules known, no proof**: One table, four starts. Exact macro law proved in Rocq. Real runs stay small, but the residues behave like Collatz digits, so a proof has to allow every sequence. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t90"></a>[90](#90) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LB_1LC1LA`<br>`1RD0LB_1RA1RE`<br>`1RF0RD_---1RD` | – | for later analysis | 1108; Bell-like | **#321 Looks like a lottery**: Labelled Bell-like, but no clear Bell events up to 3e8 steps. No rule found at 1e9. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t91"></a>[91](#91) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LA_1RC0RE`<br>`0LD0RF_1LA1LD`<br>`0RA1RE_---0LC` | – | for later analysis | 1110; Bell-like | **#326 Some structure seen**: A Bell with an escalating refill: a counter that counts down and refills at growing levels. |
-| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t92"></a>[92](#92) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0RA_0RC0LB`<br>`1LD1RF_1LE1RA`<br>`1RD1RB_1LA---` | – | for later analysis | 1113; Bell-like | **#349 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
+| 🟩 <a id="t92"></a>[92](#92) | 🟩<br>– | 🟩<br>`1RB0RA_0RC0LB`<br>`1LD1RF_1LE1RA`<br>`1RD1RB_1LA---` | – | for later analysis | 1113; Bell-like | **#349 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t93"></a>[93](#93) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_1RC1RE`<br>`1LA0LD_0RB0RA`<br>`1RB1RF_1RD---` | – | for later analysis | 1114; Bell-like | **#377 Reported by others**: Others have worked on it or discussed it. |
 | 🟩 <a id="t94"></a>[94](#94) | 🟩<br>– | 🟩<br>`1RB0RA_1LC0LE`<br>`1RA1LD_0LB1LF`<br>`1LD0RC_1LB---` | – | for later analysis | 1116; Bell-like | **Nonhalting proof in Rocq merged in busycoq (9 Dec 2026, [commit e4a955c](https://github.com/ccz181078/busycoq/commit/e4a955c20b65a1ed478e83a402babcbeb6bd662f), from PR [#130](https://github.com/ccz181078/busycoq/pull/130))**; **#398 Rules known, no proof** (being worked on): One table, two starts. Token rules proved in Rocq. Marks on a periodic background act as a base-3 odometer. Invariant open. |
 | 🟩 <a id="t95"></a>[95](#95) | 🟩<br>– | 🟩<br>`1RB0LE_1RC---`<br>`1RD1RE_1LA0RF`<br>`0RC0LA_0LC0RB` | – | **decided (never halts), 3 Nov 2026** ([Discord](https://discord.com/channels/960643023006490684/1239205785913790465/1567184717650862173)); Bell types A/B/C (list of counters), 102 Bells (≈10⁷⁹ steps) without HALT, see below | 1117; Bell-like | **#401 Proof in an open PR**: Open PR 44, by Claude (Heron), proves that it never halts. Not merged yet. |
@@ -3058,7 +3058,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="78"></a>
-## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [78](#t78). `1RB1LF_1RC1LD_1LB1LE_1LE0LD_0LA0RE_1RD---` (for later analysis)
+## 🟩 [78](#t78). `1RB1LF_1RC1LD_1LB1LE_1LE0LD_0LA0RE_1RD---`
 
 <details><summary>show / hide</summary>
 
@@ -3078,7 +3078,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="79"></a>
-## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [79](#t79). `1RB1LC_1LA1LD_1LD0LC_0LE0RD_1RA1LF_1RC---` (for later analysis)
+## 🟩 [79](#t79). `1RB1LC_1LA1LD_1LD0LC_0LE0RD_1RA1LF_1RC---`
 
 <details><summary>show / hide</summary>
 
@@ -3356,7 +3356,7 @@ A real HALT proof then remains possible in only two ways: someone finds the halt
 </details>
 
 <a id="92"></a>
-## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [92](#t92). `1RB0RA_0RC0LB_1LD1RF_1LE1RA_1RD1RB_1LA---` (for later analysis)
+## 🟩 [92](#t92). `1RB0RA_0RC0LB_1LD1RF_1LE1RA_1RD1RB_1LA---`
 
 <details><summary>show / hide</summary>
 
