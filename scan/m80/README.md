@@ -33,8 +33,14 @@ needed to continue, also on another computer (up to about 30 MB). If the program
 |---|---|---|---|---|
 | 108 | 50,000 | 14,393 | 119,709 | 700652667293461145 |
 | 108 | 60,000 | 17,257 | 143,672 | 1110767156191953050 |
+| 108 | 40,020,093 | 11,407,388 | 95,614,118 | 1601552426033584140 |
 | 80 | 20,000 | 5,708 | 47,745 | 2205270394466662210 |
 | 91 | 20,000 | 5,612 | 47,595 | 1612524573933104882 |
+
+## Runs
+
+* **No. 108, 30 Dec 2026 (Thomas Reus, notebook with i5-1135G7, 4 threads):** level 40,020,093 after 28.34 hours, 5.454·10^14 digits read, **no halt**. Counters and digits of b are
+  exactly those of the busy-beaver-explorer, so its first 40 million levels are confirmed by an independent program. The run goes on from there.
 
 ## Time
 

@@ -3764,6 +3764,7 @@ Checks:
 - **Same table as nos. [80](#80), [91](#91), other start state (13 Nov 2026).** No. 108 is no. 80 (mirrored) started in state C; no. 91 started in state B. No common configuration found (2·10⁸ steps, in both directions). Overview: *Related machines among the candidates* at the top.
 
 - **Search for a halting level (29 Dec 2026):** the runs of nos. 80, 91 and 108 are sequences of levels, and one rare kind of level halts (Lean, [busy-beaver-explorer](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/blob/main/holdouts/1RB0RE_0LC0RF_1LD1LC_1RA0LD_0RD1RE_---0LB/LEVELS.md)); about 40 million levels of each machine were followed there without a halt, the chance is about 6·10^-9 per level (model). Own program with little memory that can be stopped and continued: [`m80/`](m80/).
+  - *30 Dec 2026:* no. 108 recomputed with the own program up to level 40,020,093 (Thomas Reus, 28.34 hours on a notebook): **no halt**, 11,407,388 counters and 95,614,118 digits of b, exactly the numbers of the explorer. The run continues into new territory.
 - BB6 sheet: row 1137, Bell-like
 - diagram: 311,138 steps, tape width 1001 cells
 
