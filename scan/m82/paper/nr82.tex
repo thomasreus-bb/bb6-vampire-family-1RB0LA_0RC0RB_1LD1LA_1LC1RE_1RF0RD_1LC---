@@ -1,0 +1,358 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[ngerman]{babel}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{csquotes}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\captionsetup{font=small,labelfont=bf}
+\theoremstyle{definition}
+\newtheorem{satz}{Satz}
+\newtheorem{regel}{Regel}
+\theoremstyle{remark}
+\newtheorem*{bem}{Bemerkung}
+\newcommand{\w}[1]{\texttt{#1}}
+\newcommand{\st}[1]{\textsf{#1}}
+\newcommand{\hh}{-{}-{}-}
+
+\title{Die Turingmaschine Nr.~82\\[0.3em]
+\large\texttt{1RB0RE\_0LC1LE\_0RD1LD\_1RA1LF\_1LC0RA\_0LB\hh}\\[0.3em]
+\large Drei geschachtelte Zähler, ein Speicherwort und ein Halt in unerreichbarer Ferne}
+\author{Thomas Reus mit Claude (Anthropic)}
+\date{Stand: 30.~Dezember 2026 -- Arbeitsfassung}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Nr.~82 der Kandidatenliste (\texttt{bell\_candidates.md}, bbchallenge-Id 53125) ist einer der noch offenen BB(6)-Holdouts. Wir beschreiben ihr Verhalten auf vier Ebenen: einzelne Durchläufe des Kopfes, \emph{äußere Bells}, \emph{innere Bells} und ein kurzes \emph{Endwort}~$E$. Die äußeren Bells folgen (bis auf kleine Abweichungen am Ende jeder inneren Bell) der Abbildung $m\mapsto\lceil 3m/2\rceil$, die schon Mahler 1968 untersucht hat. Ein Makro-Simulator, der eine ganze innere Bell in einem Schritt rechnet, ist ohne Halt bis zur inneren Bell~22 gekommen, das sind 1{,}47~Milliarden äußere Bells. In einem Zufallsmodell hält die Maschine mit Wahrscheinlichkeit~1, aber frühestens in der inneren Bell~34 und typischerweise erst nach etwa 1000 inneren Bells. Im letzten Teil gehen wir der Frage nach, ob man für einen Halt-Beweis wirklich so viel Speicher braucht oder ob ein Trick, etwa eine Invariante, weiterhilft. Alles hier ist durch Rechnungen gestützt, aber \textbf{nichts davon ist formal bewiesen}.
+\end{abstract}
+
+\tableofcontents
+
+%======================================================================
+\section{Die Maschine}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{c|cc|cc}
+\toprule
+ & \multicolumn{2}{c|}{Original} & \multicolumn{2}{c}{gespiegelt (in diesem Text)}\\
+Zustand & liest 0 & liest 1 & liest 0 & liest 1\\
+\midrule
+A & \w{1RB} & \w{0RE} & \w{1LB} & \w{0LE}\\
+B & \w{0LC} & \w{1LE} & \w{0RC} & \w{1RE}\\
+C & \w{0RD} & \w{1LD} & \w{0LD} & \w{1RD}\\
+D & \w{1RA} & \w{1LF} & \w{1LA} & \w{1RF}\\
+E & \w{1LC} & \w{0RA} & \w{1RC} & \w{0LA}\\
+F & \w{0LB} & \w{\hh} (Halt) & \w{0RB} & \w{\hh} (Halt)\\
+\bottomrule
+\end{tabular}
+\caption{Die Übergangstabelle. Im Text verwenden wir die gespiegelte Maschine \w{1LB0LE\_0RC1RE\_0LD1RD\_1LA1RF\_1RC0LA\_0RB\hh}. Sie macht dasselbe spiegelbildlich, hält also genau dann, wenn das Original hält. So kann man die Bandwörter vom Kopf aus von links nach rechts lesen.}
+\label{tab:tm}
+\end{table}
+
+Die Maschine hält nur, wenn sie in Zustand~F eine~1 liest. Wir starten immer auf dem leeren Band in Zustand~A.
+
+%======================================================================
+\section{Raum-Zeit-Diagramme}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.82\textwidth]{st_small.png}
+\caption{Die ersten 3000 Schritte (gespiegelte Maschine). Schwarz sind Einsen, rote Punkte zeigen die Kopfposition. Der Kopf läuft immer wieder vom linken Rand nach rechts in das Band hinein und zurück; jeder solche \emph{Durchlauf} verlängert das Muster um zwei Zellen nach links.}
+\label{fig:small}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{st_big.png}
+\caption{Die ersten 3{,}5 Millionen Schritte, ein Bild pro 2500 Schritte. Jede \enquote{Kuppel} ist eine \emph{äußere Bell}: ein Block aus Kopien von \w{001} wächst durch viele Durchläufe in einen Nullblock hinein. Ist der Nullblock aufgebraucht, wird der ganze Block in einen neuen, etwa dreimal so langen Nullblock umgewandelt, und die nächste Kuppel beginnt am linken Rand. Am rechten Rand (Zelle~0) liegt der kurze innere Zähler.}
+\label{fig:big}
+\end{figure}
+
+%======================================================================
+\section{Das Band: vier Ebenen}
+
+Wir betrachten die Momente, in denen der Kopf am linken Rand des beschriebenen Bandes in Zustand~B auf einer leeren Zelle steht. Nach den ersten etwa 14\,000 Schritten hat das Band dann immer die Form
+\[
+\underbrace{\st{B}\!>}_{\text{Kopf}}\;\w{10}\;(\w{001})^n\;\w{0001}\;\w{0}^z\;I ,
+\]
+wobei $I$ mit einer \w{1} beginnt. $I$ ist der \emph{innere Zähler} samt Endwort. Rechts von $I$ ist das Band leer.
+
+\subsection{Ebene 0: ein Durchlauf}
+
+\begin{regel}[Durchlauf]\label{r:sweep}
+Ist $z\ge 4$, so führt ein Durchlauf (vom linken Rand bis zum Nullblock und zurück) zu
+\[\st{B}\!>\w{10}\,(\w{001})^{n}\,\w{0001}\,\w{0}^{z}\,I\;\longrightarrow\;\st{B}\!>\w{10}\,(\w{001})^{n+2}\,\w{0001}\,\w{0}^{z-4}\,I .\]
+\end{regel}
+
+Der Block wächst also um zwei Kopien, der Nullblock schrumpft um vier Zellen, das Band wird links um zwei Zellen länger. In der direkten Simulation der ersten $4\cdot10^7$ Schritte gilt das für alle 3500 Zeitpunkte dieser Art, mit einer einzigen Ausnahme ganz am Anfang.
+
+\subsection{Ebene 1: die äußere Bell}
+
+Ist der Nullblock bis auf einen Rest $z\in\{1,3\}$ aufgebraucht (ab $n=83$; vorher gibt es einige Ausnahmen), läuft der Kopf in den inneren Zähler $I$ hinein. Danach gilt:
+
+\begin{regel}[Neustart]\label{r:reset}
+\[\st{B}\!>\w{10}\,(\w{001})^{n}\,\w{0001}\,\w{0}^{z}\,I\;\longrightarrow\;\st{B}\!>\w{10}\,\w{001}\,\w{0001}\,\w{0}^{3n+2}\,I'\]
+mit $I'=I$ für $z=1$ und $I'=$ \enquote{$I$ um einen Schritt weitergezählt} für $z=3$.
+\end{regel}
+
+Der Block aus $n$ Kopien wird also in Nullen umgewandelt, und alles beginnt mit $n=1$ von vorn. Wir nennen die Zeit von einem Neustart bis zum nächsten eine \textbf{äußere Bell}.
+
+Daraus folgt die Rechenregel der äußeren Bells. Schreibe dazu die Blocklänge am Ende einer Bell als $n=2m-1$.
+
+\begin{satz}[äußere Bell]\label{s:outer}
+Folgen die Regeln~\ref{r:sweep} und~\ref{r:reset}, so gilt von einer äußeren Bell zur nächsten
+\[ m \;\longmapsto\; m' = \left\lceil \tfrac{3m}{2}\right\rceil =
+\begin{cases} 3m/2 & m \text{ gerade},\\ (3m+1)/2 & m \text{ ungerade},\end{cases}\]
+und der innere Zähler wird in dieser Bell genau dann weitergezählt, wenn $m$ \textbf{gerade} ist.
+\end{satz}
+
+\begin{proof}[Herleitung]
+Nach dem Neustart ist $z_0=3n+2=6m-1$. Jeder Durchlauf verbraucht 4~Nullen und fügt 2~Kopien hinzu. Bei $s=\lfloor (z_0-1)/4\rfloor$ Durchläufen bleibt $z_0-4s$ übrig. Für ungerades $m$ ist $s=(3m-1)/2$, der Rest ist~1 und $n'=1+2s=3m$, also $m'=(3m+1)/2$. Für gerades $m$ ist $s=(3m-2)/2$, der Rest ist~3 und $n'=3m-1$, also $m'=3m/2$. Nach Regel~\ref{r:reset} wird der innere Zähler genau beim Rest~3 berührt.
+\end{proof}
+
+Tabelle~\ref{tab:outer} zeigt die ersten regulären äußeren Bells aus der direkten Simulation. Eine äußere Bell mit Endblock $n$ endet nach ungefähr $8n^2$ Schritten seit dem Start.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{rrrrl}
+\toprule
+$n$ am Ende & $m$ & Schritt & neuer Nullblock $3n+2$ & innerer Zähler danach\\
+\midrule
+83 & 42 & 62\,277 & 251 & weitergezählt (vorher $m=28$ gerade)\\
+125 & 63 & 136\,387 & 377 & weitergezählt ($m=42$ gerade)\\
+189 & 95 & 302\,839 & 569 & unverändert\\
+285 & 143 & 676\,867 & 857 & unverändert\\
+429 & 215 & 1\,517\,839 & 1289 & unverändert\\
+645 & 323 & 3\,409\,147 & 1937 & unverändert\\
+969 & 485 & 7\,663\,279 & 2909 & unverändert\\
+1455 & 728 & 17\,233\,117 & 4367 & unverändert\\
+2183 & 1092 & 38\,742\,647 & 6551 & weitergezählt ($m=728$ gerade)\\
+\bottomrule
+\end{tabular}
+\caption{Ende der äußeren Bells in der direkten Simulation. In jeder Zeile ist $m=\lceil 3/2\cdot m_{\text{vorher}}\rceil$.}
+\label{tab:outer}
+\end{table}
+
+\subsection{Ebene 2: die innere Bell}
+
+Der innere Zähler $I$ besteht aus einem Block, der bei jedem Weiterzählen wächst, einem Nullblock der Länge~$b$, der dabei verbraucht wird, und dem Endwort~$E$. Ein Beispiel aus Tabelle~\ref{tab:outer}: Vor dem Weiterzählen bei $n=2183$ ist $I=\w{1\,001\,001\,01}\,\w{0}^8\,\w{1}$, danach $I=\w{1\,001\,001\,001\,01}\,\w{0}^7\,\w{1}$. Der Block hat eine Kopie mehr, der Nullblock eine Null weniger, und $E=\w{1}$ bleibt.
+
+Zu Beginn einer inneren Bell steht am Ende einer äußeren Bell (Nullblock $z$ aufgebraucht) hinter dem großen Block eines von zwei Wörtern:
+\[
+\text{Variante 0:}\quad \w{0001001}\;\w{0}^b\;E \qquad\qquad \text{Variante 1:}\quad \w{000100001}\;\w{0}^b\;E .
+\]
+\begin{itemize}[nosep]
+\item \textbf{$b$} ist die Länge des inneren Nullblocks, also der \enquote{Vorrat} der inneren Bell.
+\item \textbf{$E$} ist das kurze Endwort ganz am Rand, z.\,B.\ \w{1}, \w{101}, \w{10001}. Es beginnt und endet mit \w{1}.
+\item Die \textbf{Variante} (0 oder 1) entscheidet, wie schnell der Vorrat verbraucht wird.
+\end{itemize}
+
+\begin{regel}[innere Bell]\label{r:inner}
+Während einer inneren Bell wird der Zähler bei jeder äußeren Bell mit geradem $m$ weitergezählt (Satz~\ref{s:outer}). In Variante~0 kostet das jeweils eine Null von~$b$, in Variante~1 vier Nullen. Die innere Bell endet mit dem $K$-ten geraden~$m$, wobei
+\[ K\approx b \ \text{(Variante 0)},\qquad K\approx b/4 \ \text{(Variante 1)} .\]
+In den beiden letzten äußeren Bells weicht die Regel ab: erst $m\mapsto 3m/2+1$, dann $m\mapsto (3m-1)/2$, wenn $m$ ungerade ist (nächste Variante~0), bzw.\ $m\mapsto 3m/2-1$, wenn $m$ gerade ist (nächste Variante~1). Der neue Vorrat ist etwa $3b$ (nach Variante~0) bzw.\ $1{,}5b$ (nach Variante~1), das neue Endwort $E'$ folgt aus Tabelle~\ref{tab:E}.
+\end{regel}
+
+$K$, der neue Vorrat und $E'$ hängen nur von $b$, $E$ und der Variante ab, nicht von den übrigen Stellen von~$m$, und zwar linear in $b$ für festes $b \bmod 4$. Das haben wir geprüft, indem wir die Maschine selbst auf verkürzten Bändern laufen ließen, für je zwei Werte von $b$ und vier verschiedene Folgen gerader und ungerader~$m$. Die \textbf{nächste Variante} ist dagegen die Parität eines bestimmten $m$ am Ende der inneren Bell. Sie hängt also von der großen Zahl ab und wirkt wie ein Münzwurf.
+
+\subsection{Ebene 3: das Endwort \texorpdfstring{$E$}{E}}\label{sec:E}
+
+$E$ ändert sich nur am Ende einer inneren Bell. Variante~1 verlängert es meistens, Variante~0 verkürzt es. Ein einfacher Stapel ist es aber nicht: Manchmal ändert sich auch das hintere Ende, und bei Variante~1 hängt das Ergebnis von $b\bmod 4$ ab.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{l|l|llll}
+\toprule
+ & Variante 0 & \multicolumn{4}{c}{Variante 1, nach $b\bmod 4$}\\
+$E$ & (alle $b$) & $b\equiv 0$ & $b\equiv 1$ & $b\equiv 2$ & $b\equiv 3$\\
+\midrule
+\w{1} & \w{1} & \w{10010001} & \w{1} & \w{101} & \w{10001}\\
+\w{101} & \w{1} & \w{10001} & \w{101} & \w{1011} & \w{100101}\\
+\w{10001} & \w{101} & \w{10010000001} & \w{10001} & \w{101001} & \w{10010010001}\\
+\w{1011} & \w{101} & \w{10010010001} & \w{1011} & \w{10111} & \w{1000001}\\
+\w{101001} & \w{1} & \w{10001001} & \w{101001} & \w{1011001} & \w{10010101}\\
+\w{10111} & \w{10001} & \w{1001000000001} & \w{10111} & \w{101111} & \textbf{HALT}\\
+\w{101111} & \w{1} & \textbf{HALT} & \w{101111} & \w{1011111} & \textbf{HALT}\\
+\bottomrule
+\end{tabular}
+\caption{Neues Endwort $E'$ am Ende einer inneren Bell, gemessen an der Maschine (Ausschnitt). Bei $b\equiv1 \pmod 4$ bleibt $E$ in Variante~1 unverändert.}
+\label{tab:E}
+\end{table}
+
+\paragraph{Der Halt.} In allen unseren Rechnungen hält die Maschine am Ende einer inneren Bell mit Variante~1, wenn $E$ eine der Haltestellen der Tabelle erreicht, z.\,B.\ $E=\w{10111}$ mit $b\equiv 3$ oder $E=\w{101111}$ mit $b\equiv 0$ oder $3 \pmod 4$. Der Test mit einem weiteren Wort hinter $E$ ergab ebenfalls einen Halt; wahrscheinlich kommt es nur auf den Anfang von $E$ an. Lässt man die Varianten (und die Reste von $b$) frei, führt von $E=\w{1}$ ein Weg über sieben innere Bells zum Halt:
+\[\w{1}\to\w{10001}\to\w{101001}\to\w{10010101}\to\w{1001001011}\to\w{10111}\to\w{101111}\to\textbf{HALT},\]
+mit den Varianten $1,1,1,1,0,1,1$. Wie oft die Maschine selbst einen solchen Weg einschlägt, bestimmen die Paritäten von~$m$.
+
+%======================================================================
+\section{Der Makro-Simulator}
+
+Die Idee (Thomas Reus): Die äußeren Bells werden nicht einzeln gerechnet, sondern in großen Sprüngen zwischen den inneren Bells.
+
+\paragraph{Viele äußere Bells auf einmal.} Für $f(m)=\lceil 3m/2\rceil$ hängen die Paritäten der ersten $s$ Glieder von $m, f(m), f(f(m)),\ldots$ nur von $m \bmod 2^s$ ab (Satz~\ref{s:par}). Mit $m=2^s q+r$, $0\le r<2^s$, gilt daher
+\[ f^{s}(m)=3^s q + f^{s}(r), \]
+und die Zahl der geraden Glieder unterwegs ist dieselbe wie für~$r$. Das rechnet man rekursiv: $s$ Schritte als zwei Hälften von je $s/2$ Schritten, mit exakten großen Zahlen (Python mit \texttt{gmpy2}). So lassen sich Milliarden äußerer Bells in wenigen Multiplikationen erledigen.
+
+\paragraph{Eine innere Bell.} Gegeben $(m,b,E,\text{Variante})$:
+\begin{enumerate}[nosep]
+\item $K$, neues $b$ und neues $E$ aus der Regel für $(b \bmod 4, E, \text{Variante})$ holen. Die Regel wird beim ersten Bedarf an der Maschine selbst gemessen, mit zwei kleinen Werten von~$b$, und dann linear fortgesetzt.
+\item Mit den Sprüngen so lange rechnen, bis $K$ gerade $m$ vorgekommen sind.
+\item Die beiden Schlussschritte (Regel~\ref{r:inner}) ausführen; die Parität des letzten $m$ ist die neue Variante.
+\end{enumerate}
+
+\paragraph{Kontrolle.} Für die inneren Bells 1 bis 5 stimmen $n$, $b$ und $E$ mit einer Simulation überein, die jede äußere Bell einzeln auf der Maschine ausführt. Die Regeln selbst sind an der Maschine gemessen, aber nicht bewiesen.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{rrcrlr}
+\toprule
+$k$ & äußere Bells bis dahin & Var. & $b$ & $E$ & Binärstellen von $n$\\
+\midrule
+1 & 22 & 0 & 35 & \w{1} & \\
+2 & 85 & 0 & 107 & \w{1} & 57\\
+3 & 325 & 0 & 323 & \w{1} & 198\\
+4 & 994 & 1 & 971 & \w{1} & 589\\
+5 & 1\,503 & 1 & 1\,458 & \w{10001} & 887\\
+6 & 2\,226 & 0 & 2\,187 & \w{101001} & 1\,310\\
+7 & 6\,559 & 0 & 6\,569 & \w{1} & 3\,844\\
+8 & 19\,684 & 0 & 19\,709 & \w{1} & 11\,522\\
+9 & 59\,111 & 1 & 59\,129 & \w{1} & 34\,585\\
+10 & 88\,528 & 1 & 88\,695 & \w{1} & 51\,793\\
+11 & 132\,974 & 1 & 133\,044 & \w{10001} & 77\,792\\
+12 & 199\,707 & 0 & 199\,563 & \w{10010000001} & 116\,829\\
+13 & 598\,118 & 0 & 598\,692 & \w{1010001001} & 349\,884\\
+14 & 1\,795\,012 & 0 & 1\,796\,084 & \w{101} & 1\,050\,022\\
+15 & 5\,387\,781 & 1 & 5\,388\,257 & \w{1} & 3\,151\,657\\
+16 & 8\,078\,318 & 0 & 8\,082\,387 & \w{1} & 4\,725\,521\\
+17 & 24\,246\,602 & 0 & 24\,247\,163 & \w{1} & 14\,183\,360\\
+18 & 72\,747\,138 & 0 & 72\,741\,491 & \w{1} & 42\,554\,355\\
+19 & 218\,230\,187 & 1 & 218\,224\,475 & \w{1} & 127\,656\,483\\
+20 & 327\,320\,219 & 0 & 327\,336\,714 & \w{10001} & 191\,470\,061\\
+21 & 981\,996\,617 & 1 & 982\,010\,144 & \w{101} & 574\,431\,204\\
+22 & 1\,472\,975\,306 & 0 & 1\,473\,015\,216 & \w{10001} & 861\,635\,326\\
+\bottomrule
+\end{tabular}
+\caption{Der echte Lauf, eine Zeile pro innere Bell (Werte zu ihrem Beginn; gezählt ab $n=125$ bei Schritt 136\,387). Rechenzeit insgesamt etwa 11~Minuten, die letzte Bell allein 227~s. Kein Halt.}
+\label{tab:inner}
+\end{table}
+
+Zwei Beobachtungen aus der Tabelle:
+\begin{itemize}[nosep]
+\item Der Vorrat $b$ ist fast genau so groß wie die Zahl $d$ der bisherigen äußeren Bells. Daher dauert eine innere Bell etwa $2d$ (Variante~0) bzw.\ $d/2$ (Variante~1) äußere Bells; $d$ wächst je innere Bell um den Faktor~3 bzw.~1{,}5.
+\item $n\approx 1{,}5^{d}$, also hat $n$ etwa $0{,}585\,d$ Binärstellen. Die Zahl der Schritte bis zur inneren Bell~22 liegt bei etwa $10^{5\cdot 10^8}$.
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{growth.png}
+\caption{Speicherbedarf für die Zahl $n$ zu Beginn jeder inneren Bell, gestrichelt die typische Fortsetzung, schattiert die Spanne zwischen lauter Variante~1 ($\times1{,}5$) und lauter Variante~0 ($\times 3$).}
+\label{fig:growth}
+\end{figure}
+
+%======================================================================
+\section{Wie wahrscheinlich ist ein Halt?}
+
+\paragraph{Modell.} Wir behandeln jede neue Variante als fairen Münzwurf und rechnen $b$ und $E$ exakt mit den gemessenen Regeln weiter. Das ist ein Markov-Modell über $(b \bmod 4, E)$.
+
+\begin{itemize}[nosep]
+\item \textbf{Frühester Halt.} Vom Stand der inneren Bell~22 aus sind alle $2^{12}$ Variantenfolgen durchgerechnet: \textbf{vor der inneren Bell~34 ist kein Halt möglich}. In den Bells 34 und 35 zusammen liegt die Wahrscheinlichkeit bei etwa 0{,}2\,\%.
+\item \textbf{Langfristig.} In langen Modellläufen tritt etwa ein Halt pro 600 bis 1500 inneren Bells auf, grob also einer pro 1000. Weil es unendlich viele innere Bells gibt, hält die Maschine in diesem Modell mit Wahrscheinlichkeit~1: \enquote{probviously halting}.
+\item \textbf{Wann?} Nach rund 1000 inneren Bells ist $d\approx 10^{330}$ (Spanne $10^{200}$ bis $10^{490}$), und die Zahl der Schritte liegt in der Größenordnung $10^{10^{330}}$.
+\item \textbf{Ist das Modell gut?} Im echten Lauf hatten 8 der 22 inneren Bells Variante~1, also 36\,\%. Das ist mit 50\,\% verträglich (Abweichung etwa $1{,}3\,\sigma$), beweist aber nichts.
+\end{itemize}
+
+\paragraph{Korrektur einer früheren Einschätzung.} Am 27.~November hatten wir die Maschine nach 1500 Ereignissen als \enquote{deterministischen Zähler, hält wahrscheinlich nie} eingestuft. Diese Rechnung endete kurz vor der äußeren Bell~1503, bei der sich das Endwort $E$ zum ersten Mal ändert. Bis dahin sah alles regelmäßig aus.
+
+%======================================================================
+\section{Braucht man wirklich so viel Speicher?}
+
+\subsection{Was den Lauf bestimmt}
+
+Nach den Regeln~\ref{r:sweep}--\ref{r:inner} ist der ganze Lauf durch eine einzige Bitfolge festgelegt: die Varianten $v_1,v_2,v_3,\ldots$ der inneren Bells. $b$ ist dagegen eine vergleichsweise kleine Zahl (etwa $\log_2 d$ Binärstellen), und $E$ ist kurz. Jede Variante ist die Parität eines bestimmten Gliedes der Folge
+\[ m_0,\; m_1=\lceil 3m_0/2\rceil,\; m_2=\lceil 3m_1/2\rceil,\;\ldots \]
+mit leicht abweichenden Schritten am Ende jeder inneren Bell. Bis auf diese Abweichungen ist das die Bahn von Mahlers Abbildung (Abschnitt~\ref{sec:mahler}). Die Frage nach dem Speicher lautet also: \emph{Kann man die Parität von $m_d$ bestimmen, ohne $m_d$ hinzuschreiben?}
+
+\subsection{Der Paritätsvektor}
+
+\begin{satz}\label{s:par}
+Für $f(m)=\lceil 3m/2\rceil$ hängt der Paritätsvektor $(m \bmod 2,\ f(m) \bmod 2,\ \ldots,\ f^{t-1}(m) \bmod 2)$ nur von $m \bmod 2^t$ ab, und verschiedene Reste modulo $2^t$ haben verschiedene Paritätsvektoren.
+\end{satz}
+
+\begin{proof}[Beweisskizze]
+Es ist $f(m)=(3m+\varepsilon)/2$ mit $\varepsilon=m\bmod 2$. Gilt $m\equiv \tilde m \pmod{2^t}$, so haben beide dieselbe Parität, und $f(m)\equiv f(\tilde m)\pmod{2^{t-1}}$; Induktion. Umgekehrt: Stimmen die Paritätsvektoren überein, folgt aus $f(m)\equiv f(\tilde m) \pmod{2^{t-1}}$ (Induktion) und $\varepsilon=\tilde\varepsilon$, dass $3(m-\tilde m)\equiv 0\pmod{2^t}$, also $m\equiv\tilde m$. Für Collatz-Folgen ist das der bekannte Satz von Terras (1976); es ist dieselbe Beobachtung wie in der Arbeit an den Collatz-Folgen (\enquote{alle $n$ zwischen 0 und $2^m$ haben verschiedene Paritätsvektoren}). Für $t=8$ und $t=12$ auch nachgerechnet.
+\end{proof}
+
+\textbf{Folgerung.} Die Paritäten der nächsten $t$ äußeren Bells enthalten genau dieselbe Information wie $m \bmod 2^t$. Ein Verfahren, das diese Paritäten liefert, legt damit $t$ Bits von $m$ fest. Innerhalb einer inneren Bell mit Variante~0 ist $t\approx 2d$, und das ist mehr als die $0{,}585\,d$ Binärstellen von $m$: Man braucht also \emph{alle} Bits von $m$, nicht nur die unteren. Bei Variante~1 ist $t\approx d/2$, dort würden etwa 85\,\% der Bits genügen. Das ist eine Ersparnis um einen konstanten Faktor, die den Wettlauf nicht entscheidet.
+
+\textbf{Einschränkung.} Das ist keine echte untere Schranke. $m_d$ ist ja durch den kleinen Startwert vollständig bestimmt; die Information ist von Anfang an vorhanden. Die Frage ist rein rechnerisch: Gibt es ein Verfahren, das die Parität von $m_d$ mit viel weniger als $d$ Bits Speicher findet? Bekannt ist keines.
+
+\subsection{Der Zusammenhang mit Mahlers 3/2-Problem}\label{sec:mahler}
+
+Die Abbildung $m\mapsto\lceil 3m/2\rceil$ ist genau die Abbildung, die Mahler 1968 im Zusammenhang mit seinem 3/2-Problem betrachtet hat (\enquote{Z-Zahlen}: reelle $x>0$, für die die Nachkommastellen von $x(3/2)^n$ für alle $n$ unter $1/2$ bleiben). Mahler vermutete, dass es keine Z-Zahlen gibt; das ist bis heute offen. Er zeigte unter anderem: Liegt eine Z-Zahl in $[n,n+1)$, so trifft die Bahn von $n$ unter dieser Abbildung nie den Rest~3 modulo~4. Aussagen darüber, welche Reste in solchen Bahnen auftreten, sind also seit Jahrzehnten offene Probleme. Ein Beweis, dass bei Nr.~82 irgendwann eine bestimmte Folge von Paritäten erscheint, wäre eine Aussage genau dieser Art, und zwar über Paritäten zu sehr dünn gesäten Zeitpunkten.
+
+\subsection{Die Zeit ist das eigentliche Hindernis}
+
+Selbst wenn man die Paritäten mit wenig Speicher bestimmen könnte: Der Halt liegt typischerweise bei $d\approx10^{330}$ äußeren Bells. Jedes Verfahren, das die äußeren Bells auch nur einzeln abzählt, braucht mindestens so viele Schritte. Der Makro-Simulator überspringt sie zwar in großen Sprüngen, aber nur, weil er mit Zahlen der Länge $\approx 0{,}6\,d$ Bits rechnet. Speicher und Zeit lassen sich hier nicht gleichzeitig klein halten, solange man keine Struktur in den Paritäten kennt.
+
+Konkret:
+\begin{itemize}[nosep]
+\item \textbf{Bis zum frühestmöglichen Halt (innere Bell~34):} etwa $10^{12}$ Byte für $n$ (1~TB, Spanne 14~GB bis 60~TB je nach Varianten), dabei nur 0{,}2\,\% Erfolgschance. Machbar wäre das allenfalls mit Rechnen auf der Festplatte (wie bei \texttt{belldco}) und sehr viel Zeit.
+\item \textbf{Bis zum typischen Halt (etwa 1000 innere Bells):} Zahlen mit etwa $10^{330}$ Binärstellen. Das ist mit keiner denkbaren Technik zu speichern.
+\end{itemize}
+
+\subsection{Gibt es eine Invariante?}
+
+\begin{itemize}
+\item \textbf{Für einen Nicht-Halt-Beweis} wie bei Nr.~75/106 (abgeschlossene Menge von Formen) müsste die Menge alle Variantenfolgen zulassen, die vorkommen können. Mit freien Varianten ist der Halt aber erreichbar (Abschnitt~\ref{sec:E}). Eine solche Invariante müsste also etwas über die Paritäten der Mahler-Bahn aussagen. Und wenn das Zufallsmodell stimmt, hält die Maschine, dann gibt es gar keinen Nicht-Halt-Beweis.
+\item \textbf{Für einen Halt-Beweis ohne Simulation} müsste man zeigen, dass die Bahn irgendwann das Haltemuster liefert. Das ist eine Aussage vom Typ des 3/2-Problems (siehe oben). Kein bekanntes Werkzeug leistet das.
+\item \textbf{Eine Vorhersage der Variante aus $(b,E)$} würde alles lösen: Dann wäre der Lauf ein endliches deterministisches System. Im Makromodell ist $m$ aber ein freier Parameter, und die Variante hängt nach Satz~\ref{s:par} von vielen Bits von $m$ ab. Im echten Lauf sind $m$ und $b$ durch die Vorgeschichte gekoppelt ($b\approx d$, $m\approx c\cdot 1{,}5^d$). Eine Vorhersage würde bedeuten, die Bits von $c\cdot 1{,}5^d$ aus $d$ zu berechnen, wieder das Mahler-Problem.
+\end{itemize}
+
+\subsection{Fazit dieses Abschnitts}
+
+Nach heutigem Wissen gibt es keinen Trick, der den Halt mit wenig Speicher erreichbar macht. Der Speicherbedarf ist kein Mangel unseres Programms, sondern folgt aus der Struktur: Der Lauf wird von den Paritäten einer Mahler-Bahn gesteuert, und für diese ist kein Verfahren bekannt, das schneller oder sparsamer ist als das Ausrechnen. Konstante Faktoren (etwa 15\,\% weniger Bits, Rechnen auf der Festplatte) ändern daran nichts.
+
+Realistisch erreichbar ist etwas anderes: die Regeln~\ref{r:sweep}--\ref{r:inner} formal zu beweisen (Rocq oder Lean). Dann hätte man die exakte Aussage \enquote{Nr.~82 hält genau dann, wenn die (leicht abgewandelte) Mahler-Bahn ab $m_0$ eine haltende Variantenfolge erzeugt}. Damit wäre die Maschine sauber als \emph{Kryptid} dokumentiert, ähnlich wie Antihydra.
+
+%======================================================================
+\section{Bisherige Rechnungen}
+
+\begin{itemize}[nosep]
+\item \textbf{27.~Nov.~2026:} Ereignisfolge mit gelernten Regeln, 1500 Ereignisse, $n\approx10^{137}$, kein Halt; Einschätzung \enquote{wahrscheinlich nie} (\texttt{scan/m82/}). Inzwischen überholt.
+\item \textbf{30.~Dez.~2026:} Suche nach abgeschlossenen Mengen wie bei Nr.~75 (\texttt{close.cpp}): schließt sich nicht. Zweite Bell im Innern gefunden (\texttt{n82.py}, \texttt{s82.py}).
+\item \textbf{30.~Dez.:} echter Lauf mit einer Simulation pro äußerer Bell bis zur inneren Bell~5 (\texttt{real82.py}); Zufallsmodell, etwa ein Halt pro 1000 inneren Bells (\texttt{mc82.py}, \texttt{mc82\_long.py}).
+\item \textbf{30.~Dez.:} Makro-Simulator mit einem Schritt pro innerer Bell (\texttt{inner82.py}): 22 innere Bells, 1{,}47 Milliarden äußere Bells, kein Halt. Frühester möglicher Halt in Bell~34 (\texttt{prob82.py}).
+\item \textbf{30.~Dez.:} direkte Simulation der ersten $4\cdot10^7$ Schritte zur Prüfung der Regeln~\ref{r:sweep} und~\ref{r:reset} und für die Diagramme (\texttt{paper/ev.py}, \texttt{paper/fig.py}).
+\end{itemize}
+
+\section{Offene Fragen}
+\begin{enumerate}[nosep]
+\item Formale Beweise der Regeln~\ref{r:sweep}--\ref{r:inner}, insbesondere der Linearität in $b$ und der vollständigen Endwort-Tabelle.
+\item Wie viele Endwörter $E$ kommen überhaupt vor, und hängt $E'$ wirklich nur vom Anfang von $E$ ab?
+\item Gibt es eine geschlossene Formel für die Variante, etwa über $\lfloor \xi\,(3/2)^d\rfloor$ für eine feste reelle Zahl $\xi$, wie bei Mahler?
+\item Sind die Varianten im echten Lauf statistisch unauffällig? (Bisher nur 22 Werte.)
+\end{enumerate}
+
+\section*{Quellen}
+\begin{itemize}[nosep]
+\item K.~Mahler: \emph{An unsolved problem on the powers of 3/2}. J.~Austral.\ Math.\ Soc.\ 8 (1968), 313--321.
+\item Wikipedia: \emph{Mahler's 3/2 problem}, \url{https://en.wikipedia.org/wiki/Mahler\%27s_3/2_problem}.
+\item E.~Yolcu, S.~Aaronson, M.~Heule: \emph{An Automated Approach to the Collatz Conjecture}, \url{https://arxiv.org/abs/2105.14697}, Anhang~C.1 (Mahlers Abbildung und Z-Zahlen).
+\item R.~Terras: \emph{A stopping time problem on the positive integers}. Acta Arith.\ 30 (1976), 241--252.
+\item busycoq, Beweis für Nr.~75/106: \url{https://github.com/ccz181078/busycoq/blob/BB6/verify/Bell22.v}.
+\item Programme: Repository \texttt{bb6-vampire-family-\ldots}, Ordner \texttt{scan/closed/} und \texttt{scan/m82/}.
+\end{itemize}
+
+\end{document}
