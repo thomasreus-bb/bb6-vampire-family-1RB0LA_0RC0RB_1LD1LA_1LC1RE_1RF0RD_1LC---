@@ -42,6 +42,20 @@ needed to continue, also on another computer (up to about 30 MB). If the program
 * **No. 108, 30 Dec 2026 (Thomas Reus, notebook with i5-1135G7, 4 threads):** level 40,020,093 after 28.34 hours, 5.454·10^14 digits read, **no halt**. Counters and digits of b are
   exactly those of the busy-beaver-explorer, so its first 40 million levels are confirmed by an independent program. The run goes on from there.
 
+## Distance to HALT (30 Dec 2026, question of Thomas Reus)
+
+* *Smallest number of levels to a halt if the digits are free* (as D for the vampires): useless here. From the counter tail S the way is always counter -> tail B(17) -> halt, so this number is about
+  the same at every time and never says anything about the run.
+* *Near misses:* a counter can leave the tail B(u) = `1001111011110 (111100)^u 1111000111`. All odd u >= 17 that were tried halt, u <= 15 does not. The program now counts these tails and prints the
+  largest u so far (second line of each status, file `.near`). It counts from the level where this version was started.
+* No. 108, levels 0 to 977,600 (278,946 counters):
+
+| u | 1 | 3 | 5 | 7 | 9 | 11 | 17 (halt) |
+|---|---|---|---|---|---|---|---|
+| count | 32,005 | 185 | 36 | 11 | 1 | 2 | 0 |
+
+A step of 2 in u costs a factor of about 4 to 5. This tests the model, but it is not a countdown: every counter starts anew, a large u does not bring the halt nearer.
+
 ## Time
 
 The digits to read grow like the square of the level: about 0.34 L^2, that is 5.5·10^14 for 40 million levels and four times as much for 80 million. Measured here on 2 cores (Xeon):
