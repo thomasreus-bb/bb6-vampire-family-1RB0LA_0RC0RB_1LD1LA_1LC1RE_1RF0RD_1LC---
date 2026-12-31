@@ -3,7 +3,7 @@
 //   ./restarts161 test            about 1 minute, must end with ALL OK
 //   ./restarts161 bench           speed and expected total time on this computer
 //   ./restarts161 run             the search; Ctrl-C stops, the same command continues.   -t 8 threads   -s 600 seconds between status lines
-//   ./restarts161 run 0 262144    only the parts 0 .. 262143 of 1048576 (to share the work between computers)
+//   ./restarts161 run 0 4194304    only the parts 0 .. 4194303 of 16777216 (to share the work between computers)
 // Pass (N, q) with p = N-q-2 = 2^j u, u odd: j > q+1 is a restart; else T = u+q+2-j = 2^r w, next (N+2+r, (w+5)/2). For odd p: T = N.
 // So the passes behind an odd p depend on N0 = N alone. The program follows all N0 <= HI until the next odd p; N0 is split by its low digits only
 // as far as the chain needs. It prints every restart (N, q, j) that any N0 leads to, and the largest jump N-N0 of a chain.
@@ -69,7 +69,7 @@ struct W{ Stk t,p; SS s; u64 nodes=0,singles=0,steps=0; V mg=_mm512_setzero_si51
  void add(ll a,int b){ if(a>HI)return; if(a+((ll)1<<b)>HI){ s.a[s.n]=s.N[s.n]=s.T[s.n]=a; s.n++; } else { t.a[t.n]=t.N[t.n]=t.x[t.n]=a;t.y[t.n]=(ll)1<<b;t.b[t.n]=b;t.n++; } }
  void addzero(int B){ add((ll)1<<B,B+1); for(int b=B+1;b<62&&((ll)1<<b)<=HI;b++)add((ll)1<<b,b+1); } };
 
-static const ll TARGET=2270368501379637189ll; static const int B=20; static const ll PARTS=1ll<<B;
+static const ll TARGET=2270368501379637189ll; static const int B=24; static const ll PARTS=1ll<<B;
 static double now(){return chrono::duration<double>(chrono::steady_clock::now().time_since_epoch()).count();}
 static ll cls(ll z,int b){return (ll)(((unsigned __int128)z*0x9E3779B1ull)&((1ull<<b)-1));}
 struct Res{u64 nodes=0,singles=0;ll mg=0;vector<Rec> rec;};
@@ -97,7 +97,7 @@ int main(int c,char**v){ int th=thread::hardware_concurrency(); double ev=600; v
  if(FILE*f=fopen(fn,"r")){ unsigned long long n,s,h; long long g; int k; if(fscanf(f,"%llu %llu %lld %lf %d",&n,&s,&g,&sec,&k)!=5){puts("checkpoint damaged");return 1;} R.nodes=n;R.singles=s;R.mg=g; for(int i=0;i<k;i++){long long a,b,q;int j;if(fscanf(f,"%lld %lld %lld %d",&a,&b,&q,&j)!=4){puts("checkpoint damaged");return 1;}R.rec.push_back({a,b,q,j});} vector<char> bits((to-from+3)/4+2); fscanf(f,"%*1[\n]"); if(fscanf(f,"%s",bits.data())!=1||strlen(bits.data())!=(size_t)((to-from+3)/4)){puts("checkpoint damaged");return 1;} for(ll i=0;i<to-from;i++){char ch=bits[i/4];int x=ch<='9'?ch-'0':ch-'a'+10;done[i]=x>>(i%4)&1;} fclose(f);(void)h; }
  auto save=[&]{ FILE*f=fopen(ft,"w"); if(!f){perror(ft);return;} fprintf(f,"%llu %llu %lld %.1f %zu\n",(unsigned long long)R.nodes,(unsigned long long)R.singles,(long long)R.mg,sec,R.rec.size()); for(auto&r:R.rec)fprintf(f,"%lld %lld %lld %d\n",(long long)r.N0,(long long)r.N,(long long)r.q,r.j); for(ll i=0;i<to-from;i+=4){int x=0;for(int z=0;z<4&&i+z<to-from;z++)x|=done[i+z]<<z;fputc("0123456789abcdef"[x],f);} fputc('\n',f); fclose(f); rename(ft,fn); };
  signal(SIGINT,onsig);signal(SIGTERM,onsig); for(auto&r:R.rec)printf("restart: N0 %lld N %lld q %lld j %d\n",(long long)r.N0,(long long)r.N,(long long)r.q,r.j); atomic<ll> nx{0}; atomic<bool> bad{false}; double t0=now(),s0=sec; ll d0=0; for(char x:done)d0+=x; atomic<ll> nd{d0}; vector<thread> T; atomic<int> live{th};
- for(int i=0;i<th;i++)T.emplace_back([&]{ W*w=new W(); while(!stop_&&!bad){ ll z; do z=nx.fetch_add(1); while(z<to-from&&done[z]); if(z>=to-from)break; Res r; part(*w,from+z,B,r); if(z%500==7){ Res r2; part(*w,from+z,B,r2); if(r2.nodes!=r.nodes||!(r2.rec==r.rec))bad=true; }
+ for(int i=0;i<th;i++)T.emplace_back([&]{ W*w=new W(); while(!stop_&&!bad){ ll z; do z=nx.fetch_add(1); while(z<to-from&&done[z]); if(z>=to-from)break; Res r; part(*w,from+z,B,r); if(z%5000==7){ Res r2; part(*w,from+z,B,r2); if(r2.nodes!=r.nodes||!(r2.rec==r.rec))bad=true; }
     lock_guard<mutex> g(m); R.nodes+=r.nodes;R.singles+=r.singles;R.mg=max(R.mg,r.mg); for(auto&e:r.rec){R.rec.push_back(e);printf("restart: N0 %lld N %lld q %lld j %d\n",(long long)e.N0,(long long)e.N,(long long)e.q,e.j);} done[z]=1;nd++; } live--; });
  double tl=t0; while(live>0){ this_thread::sleep_for(chrono::milliseconds(200)); double t=now(); if(t-tl>=ev||live==0){ lock_guard<mutex> g(m); sec=s0+t-t0; save(); double fr=(double)nd/(to-from); double rate=(nd-d0)/(t-t0); printf("parts %lld of %lld (%.3f %%)  nodes %.4e  restarts %zu  largest jump %lld  time %.2f h  about %.1f h left\n",(long long)nd,(long long)(to-from),100*fr,(double)R.nodes,R.rec.size(),(long long)R.mg,sec/3600,rate>0?(to-from-nd)/rate/3600:0.0); fflush(stdout); tl=t; } }
  for(auto&x:T)x.join(); sec=s0+now()-t0; save(); if(bad){puts("a repeated part gave a DIFFERENT result - hardware problem? stopped");return 1;} if(nd==to-from)printf("COMPLETE: parts %lld..%lld, nodes %llu, %zu restarts, largest jump %lld. Keep %s\n",(long long)from,(long long)to-1,(unsigned long long)R.nodes,R.rec.size(),(long long)R.mg,fn); else printf("stopped and saved: %lld of %lld parts\n",(long long)nd,(long long)(to-from)); return 0; }

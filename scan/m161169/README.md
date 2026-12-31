@@ -23,7 +23,7 @@ A restart on the run that leads past the last one would destroy the prediction.
 Also taken over from the explorer: the rule for the second restart (buffer 1 mod 3), and its Lean theorem that the last restart halts.
 The result would be a computation, not a formal proof.
 
-**The search.** `restarts161.cpp` (AVX-512) does it: about 1.8*10^14 nodes (extrapolated), 10 days on the 2 threads used here. The work is cut into 1,048,576
+**The search.** `restarts161.cpp` (AVX-512) does it: about 1.8*10^14 nodes (extrapolated), 10 days on the 2 threads used here. The work is cut into 16,777,216
 independent parts, so it can be shared between any number of computers.
 
 ```sh
@@ -31,7 +31,7 @@ g++ -O3 -std=c++17 -march=native -pthread -o restarts161 restarts161.cpp
 ./restarts161 test            # must end with ALL OK
 ./restarts161 bench           # 30 s: expected total time on this computer
 ./restarts161 run             # Ctrl-C stops, the same command continues
-./restarts161 run 0 262144    # only a quarter of the parts, for sharing
+./restarts161 run 0 4194304    # only a quarter of the parts, for sharing
 ```
 
 Send or keep the file `restarts161_*.ckpt`; it holds all restarts found and which parts are done.
