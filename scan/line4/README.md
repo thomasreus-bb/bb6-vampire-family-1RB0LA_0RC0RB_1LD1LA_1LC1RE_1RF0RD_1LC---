@@ -24,3 +24,25 @@ meaningful for these two.
 
 `g2.py` compares six more holdouts with id 65140 (busycoq PR #176, `W28.v`): 98225, 140108 and 152797 differ from it in F0 only,
 67116, 70169 and 132322 in F0 and one more transition. None of the six is covered by PR #176.
+
+## The search program `hunt4.cpp` (31 Dec 2026)
+
+Own program for all four machines, one thread per machine (each run is one chain, more threads for one machine do not help).
+It needs a few MB of memory. The leading digits of P/N give the next 6 to 8 rounds as one step, a remainder gives all roundings.
+Close to the halting line it makes single exact rounds. It starts from the states published by busy-beaver-explorer in Dec 2026
+(these states are taken over, not recomputed).
+
+```sh
+g++ -O3 -std=c++17 -march=native -pthread -o hunt4 hunt4.cpp
+./hunt4 test      # about 5 minutes, must end with ALL OK
+./hunt4 bench     # speed and expected halts per week on this computer (about 30 s)
+./hunt4 all       # the run; Ctrl-C stops, the same command continues.  Also single ids: ./hunt4 9516 151878
+```
+
+Files: `hunt4_<id>.ckpt` (state, saved every 10 minutes), `hunt4_<id>.near` (distance to the halting line at most 3), `hunt4_<id>.HALT`.
+In every 2*10^9 rounds the last 5 million are repeated one by one; the program stops if the two results differ.
+
+Tests: states found on the plain Turing machine; tables against single rounds (random starts and the real start states);
+100 halts planted 200 rounds ahead for each machine, all found; published states and near misses of the explorer met.
+Speed on a Xeon 2.1 GHz, one thread alone: 9516 3.9*10^8, 12891 7*10^8, 97525 3.7*10^8, 151878 1.0*10^9 rounds per second.
+The unit "round" is the one of `maps.py`; for 9516 and 97525 it is not the wall or pass of the explorer.
