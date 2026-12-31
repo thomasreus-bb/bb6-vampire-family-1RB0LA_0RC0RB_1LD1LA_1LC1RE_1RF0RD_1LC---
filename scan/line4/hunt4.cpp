@@ -27,7 +27,7 @@ static ll md(LL a,ll m){ll r=(ll)(a%m);return r<0?r+m:r;}
 struct St{int t;ll P,N;bool operator==(const St&o)const{return t==o.t&&P==o.P&&N==o.N;}};
 static const int ID[4]={9516,12891,97525,151878};
 static const ll FARD=1000000000;
-struct Near{ll d;bool isnear;};
+static const ll DW=1000; // distances to the halting line up to this are counted
 // ---------- exact single rounds. return 1 ok, 0 halt. walls: +1 for a wall of 9516 -----------------
 struct Fr{int f;bool c;ll l,j,r;};              // frames of 97525: f 0 z, 1 y, 2 w, 3 u; c = with 1110 in front
 static bool frame(Fr&s){ ll l=s.l,j=s.j,r=s.r; auto S=[&](int f,bool c,ll a,ll b,ll d){s=Fr{f,c,a,b,d};return true;};
@@ -78,7 +78,7 @@ static int step(int M,St&s,ll*d=0,ll*walls=0){ ll P=s.P,N=s.N; if(d)*d=FARD;
   s=St{(int)kk,a,a+bb}; return 1; }
  if(M==1){ ll x=P,c=N-P; if(d)*d=c-2*x+2; if(c>=2*x){s=St{0,3*x+3,N+5};return 1;} if(c>=2*x-2)return 0;
   ll h=c/2,e=c&1; ll x2=x-h-2; s=St{0,x2,x2+3*h+5+3*e}; return 1; }
- if(M==2){ ll a=P,r=N-P; ll q=a/3,e=a%3; if(d)*d=(e==1)?a-3*r+(s.t?8:5):FARD;
+ if(M==2){ ll a=P,r=N-P; ll q=a/3,e=a%3; if(d)*d=(e==1)?(a-3*r+(s.t?8:5))/3:FARD;
   if(a>=3&&r>=2){ if(r<=q-1){s=St{s.t,a-3*r+1,a+r+3};return 1;}
    if(r>=q+7&&!(s.t&&e==2&&r<q+12)){const int*g=GT[s.t][e]; ll a2=4*q+g[1]; s=St{g[0],a2,a2+r-q-g[2]}; return 1;} }
   Fr f{1,(bool)s.t,a,0,r}; for(;;){ if(!jump(f))return 0; if(f.f==1&&f.j==0&&f.l>=3&&f.r>=2){s=St{f.c,f.l,f.l+f.r};return 1;} } }
@@ -131,7 +131,7 @@ struct Run{St s;ll rounds,walls;bool halt;St before;};
 struct NearRec{ll round;St s;ll d;};
 template<int M> static void fastrun(const Tab&T,Run&R,ll maxr,vector<NearRec>&near){
  const int cb=T.cb; const uint16_t*cell=T.cell.data(); const Word*W=T.w.data(); const Ent*E=T.e.data(); St s=R.s; ll left=maxr,walls=R.walls; const ll maxk=64;
- auto slow=[&]()->bool{ ll d; St b=s; int ok=step(M,s,&d,&walls); if(d>=-3&&d<=3)near.push_back({R.rounds+(maxr-left),b,d}); if(!ok){R.halt=true;R.before=b;R.s=b;return false;} left--; return true;};
+ auto slow=[&]()->bool{ ll d; St b=s; int ok=step(M,s,&d,&walls); if(d>=-DW&&d<=DW)near.push_back({R.rounds+(maxr-left),b,d}); if(!ok){R.halt=true;R.before=b;R.s=b;return false;} left--; return true;};
  while(left>0){ if(s.N<NMIN||left<maxk){ if(!slow()){R.rounds+=maxr-left;R.walls=walls;return;} continue; }
   ull inv=(ull)((((ULL)1)<<(64+cb))/(ULL)s.N); ull P=s.P,N=s.N; uint32_t t=s.t; int blocks=1024;
   while(blocks-->0&&left>=maxk){ uint32_t c=(uint32_t)(((ULL)P*inv)>>64); uint32_t wi=cell[c];
@@ -160,7 +160,7 @@ template<int M> static void aheadrun(const Tab&T,Run&R,ll maxr,vector<NearRec>&n
     else { ull zz=(P+w.rho*N)&(w.D-1); const Ent&e=E[w.off+zz]; LL v=(LL)w.A*(ll)P+(LL)w.B*(ll)N+e.K; P=(ull)(ll)(v>>w.g); N+=(ll)e.dN; }
     left-=w.k; }
    RR-=(N-N0)*R2;
-   if(__builtin_expect(dead,0)){ dead=false; s=St{(int)t,(ll)P,(ll)N}; ll d; St b=s; int ok=step(M,s,&d); if(d>=-3&&d<=3)near.push_back({R.rounds+(maxr-left),b,d}); if(!ok){R.halt=true;R.before=R.s=b;R.rounds+=maxr-left;return;} left--; ull n1=N; P=s.P;N=s.N;t=s.t; RR-=(N-n1)*R2; } }
+   if(__builtin_expect(dead,0)){ dead=false; s=St{(int)t,(ll)P,(ll)N}; ll d; St b=s; int ok=step(M,s,&d); if(d>=-DW&&d<=DW)near.push_back({R.rounds+(maxr-left),b,d}); if(!ok){R.halt=true;R.before=R.s=b;R.rounds+=maxr-left;return;} left--; ull n1=N; P=s.P;N=s.N;t=s.t; RR-=(N-n1)*R2; } }
   s=St{(int)t,(ll)P,(ll)N}; }
  R.s=s;R.rounds+=maxr-left; if(left>0)fastrun<M>(T,R,left,near); }
 static void go(const Tab&T,Run&R,ll n,vector<NearRec>&v){ if(R.halt)return; switch(T.M){case 0:fastrun<0>(T,R,n,v);break;case 1:aheadrun<1>(T,R,n,v);break;case 2:fastrun<2>(T,R,n,v);break;default:aheadrun<3>(T,R,n,v);} }
@@ -211,12 +211,17 @@ static const double RATE[4]={0.284,0.354,0.269,0.33}; // expected halts per tenf
 static void save(int M,const Run&r,double sec){ char a[64],b[64];snprintf(a,64,"hunt4_%d.tmp",ID[M]);snprintf(b,64,"hunt4_%d.ckpt",ID[M]); FILE*f=fopen(a,"w"); if(!f){perror(a);return;} ull h=(ull)r.s.P*1000003u^(ull)r.s.N*998244353u^(ull)r.rounds*31u^(ull)r.walls*17u^r.s.t;
  fprintf(f,"%d %lld %lld %lld %lld %.1f %llu\n",r.s.t,(long long)r.s.P,(long long)r.s.N,(long long)r.rounds,(long long)r.walls,sec,(unsigned long long)h); fclose(f); rename(a,b); }
 static bool load(int M,Run&r,double&sec){ char b[64];snprintf(b,64,"hunt4_%d.ckpt",ID[M]); FILE*f=fopen(b,"r"); if(!f)return false; long long P,N,R,W;int t;unsigned long long h; int n=fscanf(f,"%d %lld %lld %lld %lld %lf %llu",&t,&P,&N,&R,&W,&sec,&h); fclose(f); r=Run{};r.s=St{t,P,N};r.rounds=R;r.walls=W; ull k=(ull)P*1000003u^(ull)N*998244353u^(ull)R*31u^(ull)W*17u^t; if(n!=7||k!=h){fprintf(stderr,"%s is damaged\n",b);exit(1);} return true; }
-static void hunt(int M,double every){ Tab T; mk(T,M); Run r; double sec=0; if(!load(M,r,sec))r=farst(M); double t0=now(),tl=t0; ll r0=r.rounds,done0=r.rounds; ll N0=farst(M).s.N; (void)done0; vector<NearRec> v; char nf[64];snprintf(nf,64,"hunt4_%d.near",ID[M]);
+static const double PERD[4]={1,0.5,1,1.5}; // expected passes per distance value, in units of the expected halts
+struct Stat{long long n[3]={0,0,0};long long best=1000000,br=0;double e0=0;};
+static bool loads(int M,Stat&q){ char b[64];snprintf(b,64,"hunt4_%d.dist",ID[M]); FILE*f=fopen(b,"r"); if(!f)return false; int n=fscanf(f,"%lld %lld %lld %lld %lld %lf",q.n,q.n+1,q.n+2,&q.best,&q.br,&q.e0); fclose(f); return n==6; }
+static void saves(int M,const Stat&q){ char a[64],b[64];snprintf(a,64,"hunt4_%d.dtmp",ID[M]);snprintf(b,64,"hunt4_%d.dist",ID[M]); FILE*f=fopen(a,"w"); if(!f)return; fprintf(f,"%lld %lld %lld %lld %lld %.9f\n",q.n[0],q.n[1],q.n[2],q.best,q.br,q.e0); fclose(f); rename(a,b); }
+static void hunt(int M,double every){ Tab T; mk(T,M); Run r; double sec=0; if(!load(M,r,sec))r=farst(M); double t0=now(),tl=t0; ll r0=r.rounds,done0=r.rounds; ll N0=farst(M).s.N; (void)done0; Stat q; if(!loads(M,q))q.e0=log10((double)r.s.N/N0); vector<NearRec> v; char nf[64];snprintf(nf,64,"hunt4_%d.near",ID[M]);
  while(!stop_&&!r.halt){ ll chunk=2000000000ll; // the last 5 million rounds of every chunk are made twice, by tables and one by one
   go(T,r,chunk,v); if(!r.halt){ Run a=r,b=r; vector<NearRec> u; go(T,a,5000000,u); slowrun(M,b,5000000); if(!(a.s==b.s)||a.halt!=b.halt){lock_guard<mutex> g(mu_);printf("%d: tables and single rounds DISAGREE - stopped, please report\n",ID[M]);return;} v.insert(v.end(),u.begin(),u.end()); r=a; }
   if(r.s.N>4000000000000000000ll/1000){printf("%d: limit of the program reached\n",ID[M]);break;}
-  double t=now(); if(t-tl>=every||stop_||r.halt){ lock_guard<mutex> g(mu_); if(!v.empty()){FILE*f=fopen(nf,"a"); for(auto&z:v){fprintf(f,"round %lld t %d P %lld N %lld d %lld\n",(long long)z.round,z.s.t,(long long)z.s.P,(long long)z.s.N,(long long)z.d);printf("%d near miss: d = %lld at round %lld\n",ID[M],(long long)z.d,(long long)z.round);} fclose(f);v.clear();}
-   save(M,r,sec+t-t0); printf("no. %-6d rounds %.6e  length %.6e  time %.2f h  %.2e rounds/s  expected halts since start %.3f%s\n",ID[M],(double)r.rounds,(double)r.s.N,(sec+t-t0)/3600,(r.rounds-r0)/(t-t0),RATE[M]*log10((double)r.s.N/N0),r.halt?"":"  no halt"); fflush(stdout); tl=t; } }
+  double t=now(); if(t-tl>=every||stop_||r.halt){ lock_guard<mutex> g(mu_); if(!v.empty()){FILE*f=fopen(nf,"a"); for(auto&z:v){ ll x=z.d<0?-z.d:z.d; q.n[0]++;q.n[1]+=x<=100;q.n[2]+=x<=10; if(x<(q.best<0?-q.best:q.best)){q.best=z.d;q.br=z.round;} if(x>3)continue; fprintf(f,"round %lld t %d P %lld N %lld d %lld\n",(long long)z.round,z.s.t,(long long)z.s.P,(long long)z.s.N,(long long)z.d);printf("%d near miss: d = %lld at round %lld\n",ID[M],(long long)z.d,(long long)z.round);} fclose(f);v.clear();}
+   save(M,r,sec+t-t0); saves(M,q); printf("no. %-6d rounds %.6e  length %.6e  time %.2f h  %.2e rounds/s  expected halts since start %.3f%s\n",ID[M],(double)r.rounds,(double)r.s.N,(sec+t-t0)/3600,(r.rounds-r0)/(t-t0),RATE[M]*log10((double)r.s.N/N0),r.halt?"":"  no halt");
+   { double e=PERD[M]*RATE[M]*(log10((double)r.s.N/N0)-q.e0); printf("           distance to HALT: <=1000: %lld (expected %.0f)  <=100: %lld (%.1f)  <=10: %lld (%.2f)",q.n[0],2001*e,q.n[1],201*e,q.n[2],21*e); if(q.best!=1000000)printf("  smallest %lld at round %lld",q.best,q.br); puts(""); } fflush(stdout); tl=t; } }
  if(r.halt){ lock_guard<mutex> g(mu_); char h[64];snprintf(h,64,"hunt4_%d.HALT",ID[M]); FILE*f=fopen(h,"w"); for(FILE*o:{f,stdout})if(o)fprintf(o,"*** HALT *** id %d after round %lld (walls %lld): t %d P %lld N %lld\nkeep all files hunt4_%d.*\n",ID[M],(long long)r.rounds,(long long)r.walls,r.before.t,(long long)r.before.P,(long long)r.before.N,ID[M]); if(f)fclose(f); fflush(stdout);} }
 int main(int c,char**v){ if(c<2){puts("use: hunt4 test | bench | all | 9516 12891 97525 151878   [-s seconds between status lines]");return 1;}
  string a=v[1]; if(a=="test")return test()?0:1;

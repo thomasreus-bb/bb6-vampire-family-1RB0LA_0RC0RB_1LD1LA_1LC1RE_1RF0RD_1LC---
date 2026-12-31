@@ -46,3 +46,10 @@ Tests: states found on the plain Turing machine; tables against single rounds (r
 100 halts planted 200 rounds ahead for each machine, all found; published states and near misses of the explorer met.
 Speed on a Xeon 2.1 GHz, one thread alone: 9516 3.9*10^8, 12891 7*10^8, 97525 3.7*10^8, 151878 1.0*10^9 rounds per second.
 The unit "round" is the one of `maps.py`; for 9516 and 97525 it is not the wall or pass of the explorer.
+
+### Distance to HALT
+
+The second status line counts how often the run passed the halting line at a distance of at most 1000, 100 and 10 (0 is the halt),
+next to the number the random model expects, and prints the smallest distance (`hunt4_<id>.dist`). Check on 150 random starts per machine:
+counted / expected at distance <= 1000: 9516 45/48, 12891 78/65, 97525 44/51, 151878 102/98.
+This tests the model. It is not a countdown: the distance is new at every pass, a small one does not bring the halt nearer.
