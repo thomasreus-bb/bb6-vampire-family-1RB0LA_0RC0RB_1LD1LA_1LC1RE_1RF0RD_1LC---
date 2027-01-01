@@ -54,5 +54,5 @@ Bells without a pause at the end (104920, 180047). **Proposal only: none of thes
 | [154700](diagrams/154700.png) | `1RB1RE_0LC1RF_---1LD_1LE0LD_1LA1LB_1RF0RA` | same table as 60575 | no model |
 | [126068](diagrams/126068.png) | `1RB0LC_1RC1RA_1RD0RF_0LE---_1LA1LE_0RA1LD` | same table as 56722, 157718 | no model |
 | [157718](diagrams/157718.png) | `1RB1RE_1RC0RF_0LD---_1LE1LD_1RA0LB_0RE1LC` | as 126068 | no model |
-| [56722](diagrams/56722.png) | `1RB1RA_1LC0RD_1LD1LB_1LE0LF_0RA---_0LB1RE` | as 126068 | no model |
+| [56722](diagrams/56722.png) | `1RB1RA_1LC0RD_1LD1LB_1LE0LF_0RA---_0LB1RE` | as 126068 | **never halts**, merged at busycoq 31 Dec 2026 (`OddReturns.v`) |
 
