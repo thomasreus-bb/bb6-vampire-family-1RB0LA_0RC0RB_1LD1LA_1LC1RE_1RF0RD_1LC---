@@ -213,7 +213,7 @@ Guide statuses used in the table (Holdout Guide, 3 Nov 2026):
 | 80 | `1RB1RE_1RC0RF_0LD---`<br>`1LE1LD_1RA0LB_0RE0RF` | #188: start A, structure<br>#415: start B, structure<br>#426: start D, mirrored, structure<br>#429: start E, structure | Chaotic Bell Class 1 |
 | 81 | `1RB1LE_1RC1LD_1RD0LF`<br>`0LA0RD_---1LB_0LD1LF` | #190: start A, structure, **nonhalting: proof merged (10 Dec, from PR [#134](https://github.com/ccz181078/busycoq/pull/134))**<br>#277: start B, structure, **nonhalting: proof merged (10 Dec, from PR [#135](https://github.com/ccz181078/busycoq/pull/135))** | Shift-overflow counter |
 | 82 | `1RB0LD_0LB1RC_0RD---`<br>`1RE0RF_1LF0RA_0LA0LF` | #201 = [142](#142): start A, lottery<br>#505 = [176](#176): start D, lottery | Skelet 1-like Class 1 |
-| 83 | `1RB1RA_1LC0RD_1LD1LB`<br>`1LE0LF_0RA---_0LB1RE` | #210: start A, structure<br>#439: start B, mirrored, structure<br>#546: start C, mirrored, structure | Unknown |
+| 83 | `1RB1RA_1LC0RD_1LD1LB`<br>`1LE0LF_0RA---_0LB1RE` | #210: start A, **never halts: merged in busycoq 31 Dec 2026**<br>#439 = [189](#189): start B, mirrored, structure<br>#546 = [190](#190): start C, mirrored, structure | Unknown |
 | 84 | `1RB0RC_1LC0RD_0LD0LC`<br>`1RE0LA_0RA0RF_0LA---` | #216 = [145](#145): start A, lottery<br>#219 = [146](#146): start B, mirrored, lottery | Skelet 1-like Class 1 |
 | 85 | `1RB0LE_0RC0RA_1LC1RD`<br>`0LB0LE_1LA0LF_1LE---` | #217: start A<br>#387: start F, mirrored<br>#417: start E, mirrored | Chaotic Ack-like Bell |
 | 86 | `1RB0RA_1RC1RD_1LD1LB`<br>`0RF1LE_1LE0LC_---1RA` | #224: start A, rules known<br>#534: start C, mirrored, rules known | Quadratic Mess |
