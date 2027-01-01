@@ -700,6 +700,8 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t186"></a>[186](#186) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_0RC0RF`<br>`1RD0RE_1LE0RA`<br>`0LA0LE_0LD---` | – | for later analysis; added as a machine similar to no. [119](#119), [121](#121), [126](#126), [127](#127), [128](#128), [123](#123) (30 Nov 2026) | – | **#586 Some structure seen**: Near copy of a proved machine or a Skelet #1 sibling: one table entry differs, and it stops firing after about 1e8 steps. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t187"></a>[187](#187) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1LE_0RC---`<br>`1RD0LA_1RE0RB`<br>`0LA0LF_0LD1LF` | – | for later analysis; added as a machine similar to no. [122](#122) (30 Nov 2026) | – | **#590 Looks like a lottery**: Our experiments suggest the outcome turns on chaotic digits. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t188"></a>[188](#188) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1RF_1LC1LF`<br>`---1LD_1LE0RA`<br>`1RE1LB_1RD0LD` | – | for later analysis; added because its diagram is recursive like no. [177](#177) (22 Dec 2026) | – | **#101 Looks like a lottery**: Short lists of counters, with the main rules known. Reduction to a two-stack map proved in Lean (DeepMind); HALT needs an exact coincidence, not seen up to 1e307 cells. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t189"></a>[189](#189) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_1RC1RA`<br>`1RD0RF_0LE---`<br>`1LA1LE_0RA1LD` | – | for later analysis; added because its table is that of id 56722 (never halts), other start state (1 Jan 2027) | – | **#439 Some structure seen**: The same table from another start is proved in busycoq. That proof fails or runs out of memory from these starts. |
+| <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t190"></a>[190](#190) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1RE_1RC0RF`<br>`0LD---_1LE1LD`<br>`1RA0LB_0RE1LC` | – | for later analysis; added because its table is that of id 56722 (never halts), other start state (1 Jan 2027) | – | **#546 Some structure seen**: Another start of this table is proved in busycoq. That proof does not carry over. |
 
 <a id="1"></a>
 ## 🟩 [1](#t1). `1RB0RF_1LC---_1RD0LC_0RE0RD_1LF1LC_1LE1RA` (class A)
@@ -5579,5 +5581,43 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - longer run and zoom into the pause between two large bells:
 
 <img src="m188/overview188.png" alt="overview and zoom" height="350">
+
+</details>
+
+<a id="189"></a>
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [189](#t189). `1RB0LC_1RC1RA_1RD0RF_0LE---_1LA1LE_0RA1LD` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- **Analysis (1 Jan 2027), programs and details in [`g3/odd/`](g3/odd/).**
+  - *Same table as id 56722 and no. [190](#190), other start state.* Id 56722 `1RB1RA_1LC0RD_1LD1LB_1LE0LF_0RA---_0LB1RE` never halts (busycoq, `verify/OddReturns.v`, merged 31 Dec 2026). This machine is the same table, mirrored, started in B.
+  - *The proof does not carry over directly.* Its rules hold for every start state, but it also needs that the run reaches a certain growing repeating pattern. Id 56722 reaches it between rounds 111,000 and 138,000; this machine has not reached it in 1,212,193 rounds (a round: from left end to left end).
+  - *A second state.* The front of the tape repeats with period 240 rounds, but only over about 70 to 160 numbers, and this part does not grow; behind it the tape is irregular. Of 63 random small start words of this table 38 reached the pattern of the proof, 15 were in the second state at the end, 10 in neither; no run was seen to change from the second state to the pattern.
+  - *Possible way to a proof:* no start halted or met a case without a rule. A pass seems to fail only if the helper form `110` stands at a bad place; a proof that this never happens would settle this machine and no. [190](#190) without any period. A first automatic try did not close.
+- Holdout list of 515: position 372, bbchallenge id 126068; Holdout Guide #439 ("Some structure seen", class "Unknown").
+- Same transition table: group 83 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
+- **Similar machines** (one transition different after renaming, mirroring allowed, any start state; none is a candidate): ids 36364, 50436, 63327, 83242, 99431, 117546, 123029, 123915.
+- diagram: 414,210 steps, tape width 1001 cells
+
+<img src="diagrams/1RB0LC_1RC1RA_1RD0RF_0LE---_1LA1LE_0RA1LD.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="190"></a>
+## <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> [190](#t190). `1RB1RE_1RC0RF_0LD---_1LE1LD_1RA0LB_0RE1LC` (for later analysis)
+
+<details><summary>show / hide</summary>
+
+- **Analysis (1 Jan 2027), programs and details in [`g3/odd/`](g3/odd/).**
+  - *Same table as id 56722 and no. [189](#189), other start state.* Id 56722 `1RB1RA_1LC0RD_1LD1LB_1LE0LF_0RA---_0LB1RE` never halts (busycoq, `verify/OddReturns.v`, merged 31 Dec 2026). This machine is the same table, mirrored, started in C.
+  - *The proof does not carry over directly.* Its rules hold for every start state, but it also needs that the run reaches a certain growing repeating pattern. Id 56722 reaches it between rounds 111,000 and 138,000; this machine has not reached it in 101,822 rounds (a round: from left end to left end).
+  - *A second state.* The front of the tape repeats with period 240 rounds, but only over about 70 to 160 numbers, and this part does not grow; behind it the tape is irregular. Of 63 random small start words of this table 38 reached the pattern of the proof, 15 were in the second state at the end, 10 in neither; no run was seen to change from the second state to the pattern.
+  - *Possible way to a proof:* no start halted or met a case without a rule. A pass seems to fail only if the helper form `110` stands at a bad place; a proof that this never happens would settle this machine and no. [189](#189) without any period. A first automatic try did not close.
+- Holdout list of 515: position 466, bbchallenge id 157718; Holdout Guide #546 ("Some structure seen", class "Unknown").
+- Same transition table: group 83 in the [table of groups](#same-transition-table-the-12-tm-rules-among-the-607-holdouts-13-nov-2026).
+- **Similar machines** (one transition different after renaming, mirroring allowed, any start state; none is a candidate): ids 36364, 50436, 63327, 83242, 99431, 117546, 123029, 123915.
+- diagram: 446,581 steps, tape width 1001 cells
+
+<img src="diagrams/1RB1RE_1RC0RF_0LD---_1LE1LD_1RA0LB_0RE1LC.png" alt="space-time diagram" height="350">
 
 </details>
