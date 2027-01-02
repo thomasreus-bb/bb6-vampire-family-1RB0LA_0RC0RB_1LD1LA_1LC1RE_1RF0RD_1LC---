@@ -702,6 +702,7 @@ Column **Holdout Guide**: status and note from the [BB(6) Holdout Guide](https:/
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t188"></a>[188](#188) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1RF_1LC1LF`<br>`---1LD_1LE0RA`<br>`1RE1LB_1RD0LD` | – | for later analysis; added because its diagram is recursive like no. [177](#177) (22 Dec 2026) | – | **#101 Looks like a lottery**: Short lists of counters, with the main rules known. Reduction to a two-stack map proved in Lean (DeepMind); HALT needs an exact coincidence, not seen up to 1e307 cells. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t189"></a>[189](#189) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB0LC_1RC1RA`<br>`1RD0RF_0LE---`<br>`1LA1LE_0RA1LD` | – | for later analysis; added because its table is that of id 56722 (never halts), other start state (1 Jan 2027) | – | **#439 Some structure seen**: The same table from another start is proved in busycoq. That proof fails or runs out of memory from these starts. |
 | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"> <a id="t190"></a>[190](#190) | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>– | <img src="diagrams/mark_red.png" width="14" height="14" alt="red"><br>`1RB1RE_1RC0RF`<br>`0LD---_1LE1LD`<br>`1RA0LB_0RE1LC` | – | for later analysis; added because its table is that of id 56722 (never halts), other start state (1 Jan 2027) | – | **#546 Some structure seen**: Another start of this table is proved in busycoq. That proof does not carry over. |
+| <a id="t191"></a>[191](#191) | – | `1RB1RD_0RC0RD`<br>`0LD1LE_1LC0RB`<br>`1LF---_1LA0LE` | – | **predicted to halt** after about 6·10^54 steps, not decided; no Bell machine (2 Jan 2027) | – | **#554 Looks like a lottery**: Twin tables in the Cubic Mess class. |
 
 <a id="1"></a>
 ## 🟩 [1](#t1). `1RB0RF_1LC---_1RD0LC_0RE0RD_1LF1LC_1LE1RA` (class A)
@@ -5619,5 +5620,41 @@ The BB(6) machines of the wiki page [User:RobinCodes/Machines at the Edge](https
 - diagram: 446,581 steps, tape width 1001 cells
 
 <img src="diagrams/1RB1RE_1RC0RF_0LD---_1LE1LD_1RA0LB_0RE1LC.png" alt="space-time diagram" height="350">
+
+</details>
+
+<a id="191"></a>
+## [191](#t191). `1RB1RD_0RC0RD_0LD1LE_1LC0RB_1LF---_1LA0LE` (predicted to halt)
+
+<details><summary>show / hide</summary>
+
+- **Analysis (31 Dec 2026), programs and details in [`m161169/`](m161169/). Status: predicted to halt after about 6·10^54 steps, not decided.**
+  - *Shape:* not a Bell machine. The head sweeps back and forth over two growing blocks; the tape width grows like the cube root of the number of steps.
+  - *External work:* busy-beaver-explorer, [folder](https://github.com/fractal-geometry-explorer/busy-beaver-explorer/tree/main/holdouts/1RB1RD_0RC0RD_0LD1LE_1LC0RB_1LF---_1LA0LE) (26 to 28 Dec 2026): the closed form of a pass (Lean), the restarts, the prediction of the halt, and a Lean theorem that the machine halts if the run reaches the predicted restart.
+  - *The map.* After each pass the tape is `(10)^x 0^y`. With N = x + y/2 − 2, q = y/2 and p = N − q − 2 = 2^j·u (u odd):
+    - j ≤ q + 1: T = u + q + 2 − j = 2^r·w (w odd), and the next pair is (N + 2 + r, (w + 5)/2);
+    - j > q + 1: a **restart**. The run leaves a wall and starts again behind it as if from blank tape, with a buffer of zeros that shrinks by 3 per pass.
+  - *Only the buffer of a restart decides:* 0 mod 3: the run goes on; 2 mod 3: **HALT**; 1 mod 3: a new wall with a new buffer, decided again in the same way.
+  - *Restarts on the run:*
+
+    | N | q | buffer | mod 3 | what happens |
+    |---|---|---|---|---|
+    | 2,497,093 | 3 | 156,069 | 0 | goes on |
+    | 164,917,633,293,320 | 6 | 1,288,419,010,105 | 1 | new buffer 164,273,423,788,269 ≡ 0, goes on |
+    | 2,270,368,501,379,637,189 | 3 | 141,898,031,336,227,325 | 2 | **halt predicted** |
+
+  - *Why the run can be predicted that far:* if p is odd, the next pair depends on N alone, so runs from different starts fall together. It is enough to start a little before a restart.
+  - *Own checks:*
+    - the map agrees with the plain machine in 157 passes;
+    - small restarts on the plain machine: buffer 2 mod 3 halted in 82 of 82 cases, buffer 0 mod 3 went on as described in 63 of 63 (25 cases without a result); buffer 1 mod 3: 14 halt, 16 go on;
+    - complete list of the restarts up to N0 = 1.66·10^14: 14 restarts ([list](m161169/restarts_to_1.66e14.txt)), and only the two known ones lie on the run;
+    - every run that enters the window before the predicted restart (3,000, 100,000 and 1,000,000 before it) meets it.
+  - *What is missing:* the complete list of the restarts between 1.66·10^14 and 2.27·10^18. An unknown restart on the run could halt earlier or lead past the predicted one. Two points are taken over from the explorer: the rule for the second restart and the Lean theorem for the last one.
+  - *Next step:* `restarts161.cpp` searches this range: about 1.8·10^14 nodes, 10 days on 2 threads; it can be stopped and shared. Planned to start after the run of no. [108](#108). The result will be a computation, not a formal proof.
+- Holdout list of 515: position 473, bbchallenge id 161169; Holdout Guide #554 ("Looks like a lottery", class "Cubic Mess").
+- Similar machines: none in the list of 608 with the same table or with at most 2 transitions different (after renaming, mirroring allowed, any start state).
+- diagram: 53,489,290 steps, tape width 1001 cells
+
+<img src="diagrams/1RB1RD_0RC0RD_0LD1LE_1LC0RB_1LF---_1LA0LE.png" alt="space-time diagram" height="350">
 
 </details>

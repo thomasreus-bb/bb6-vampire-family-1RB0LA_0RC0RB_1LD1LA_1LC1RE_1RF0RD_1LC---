@@ -1,6 +1,6 @@
 # Holdout 161169 `1RB1RD_0RC0RD_0LD1LE_1LC0RB_1LF---_1LA0LE`: does it halt after about 6*10^54 steps? (31 Dec 2026)
 
-Not a candidate of `bell_candidates.md`. busy-beaver-explorer (26 Dec 2026) read the run as passes on two numbers, found that a halt can only come from a rare
+Candidate no. 191 in [`bell_candidates.md`](../bell_candidates.md#191). busy-beaver-explorer (26 Dec 2026) read the run as passes on two numbers, found that a halt can only come from a rare
 *restart*, and predicted a halt at the restart N = 2,270,368,501,379,637,189, q = 3. **Status: predicted, not decided.** Missing there: the proof that the run
 gets to this point, because an unknown restart could lead it away. Its search covered part of the cases (chains of up to 38 bits).
 
